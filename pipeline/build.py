@@ -13,6 +13,7 @@ import numpy as np
 
 from . import config as C
 from .fetch import JUNK_RE
+from .places import us_states
 from .store import from_blob
 
 CATEGORIES = {
@@ -120,8 +121,8 @@ def build(db, sources):
         src_ids = list(dict.fromkeys(a["source_id"] for a in sorted(arts, key=lambda a: a["published"])))
         srcs = [sources[i] for i in src_ids]
         news = [s for s in srcs if s["kind"] == "news"]
-        if len(news) < 2:
-            continue
+        if not news:
+            continue          # one source: kept for search only (out/index.json), never in feeds
         lang = Counter(a["lang"] for a in arts).most_common(1)[0][0]
         lead = pick_lead(arts, sources, lang)
         image = lead["image"] or next((a["image"] for a in arts if a["image"]), None)
@@ -148,6 +149,8 @@ def build(db, sources):
             "countries": countries,
             "coverage": cov,
             "logos": [s["domain"] for s in news[:4]],
+            "areas": us_states(" ".join([a["title"] for a in arts] + [lead["summary"] or ""]))
+                     if "US" in countries else [],
             "regions": story_regions(news),
             "score": round(score, 4),
             # region rank = how many of that region's sources cover it x how local it is
@@ -155,6 +158,7 @@ def build(db, sources):
                            for r, k in reg_n.items()
                            if k >= 2 or k / n >= 0.5},
             "_reg_n": dict(reg_n),
+            "_single": n < 2,
             "_arts": arts,
             "_srcs": srcs,
         })
@@ -164,6 +168,13 @@ def build(db, sources):
 
 def card(s):
     return {k: v for k, v in s.items() if not k.startswith("_") and k != "regions"}
+
+
+def index_card(s):
+    """Small card for search: enough to list and match (title, summary, topics, place, areas)."""
+    c = card(s)
+    c["summary"] = (c.get("summary") or "")[:200]
+    return c
 
 
 def detail(s, sources):
@@ -200,6 +211,7 @@ def write_json(path, obj):
 def select_feeds(stories):
     """region -> feed stories, and 'blind:<region>' -> one-sided stories."""
     feeds = {}
+    stories = [s for s in stories if not s["_single"]]
     for reg in C.REGIONS:
         # Global is English-first; regional feeds keep local-language stories
         if reg == "global":
@@ -227,6 +239,13 @@ def write_all(stories, sources, run_stats, feeds, recaps):
         rc = dict(rc)
         rc["items"] = [dict(i, **card(used[i["id"]])) for i in rc["items"] if i["id"] in used]
         write_json(out / "recap" / f"{reg}.json", rc)
+    # search index: the newest/biggest stories of every region, not only the feed ones
+    index = list({s["id"]: s for s in list(used.values()) + stories[: C.INDEX_SIZE]}.values())
+    for s in index:
+        if s["id"] not in used:
+            used[s["id"]] = s
+            write_json(out / "story" / f"{s['id']}.json", detail(s, sources))
+    write_json(out / "index.json", [index_card(s) for s in sorted(index, key=lambda s: -s["updated"])])
     write_json(out / "sources.json", list(sources.values()))
     meta = {"generated": int(time.time()), "stories": len(stories), "written": len(used),
             "recaps": sorted(recaps), **run_stats}

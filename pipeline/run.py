@@ -8,6 +8,7 @@ python -m pipeline.run --push-dry    log pushes instead of sending
 import json, sys, time
 
 from . import ai, push
+from . import config as C
 from .build import build, load_sources, select_feeds, write_all
 from .cluster import assign, embed_new
 from .fetch import fetch_all
@@ -31,6 +32,7 @@ def main():
         ai.attach(db, [s for lst in feeds.values() for s in lst], int(time.time()))
     else:
         stats.update(ai.enrich(db, stories, feeds, sources))
+    ai.attach(db, stories[: C.INDEX_SIZE], int(time.time()))   # cached AI text for search-only stories
     if "--build-only" not in sys.argv or "--push-dry" in sys.argv:
         stats.update(push.run(db, feeds, stats.get("recaps_made"), dry="--push-dry" in sys.argv))
     stats["seconds"] = round(time.time() - t0, 1)

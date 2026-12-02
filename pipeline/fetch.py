@@ -89,19 +89,15 @@ def gnews_url(domains, lang, cc):
             f"&hl={lang}-{cc}&gl={cc}&ceid={cc}:{lang}")
 
 
-def fetch_gnews_group(job):
-    """job = (lang, cc, [sources]) -> articles mapped back to their source by <source url>."""
-    lang, cc, srcs = job
-    feed = get_feed(gnews_url([s["domain"] for s in srcs], lang, cc))
-    if not feed:
-        return [s["id"] for s in srcs], []
-    by_host = {host(s["domain"]): s for s in srcs}
+def _gn_entries(feed, by_host):
+    """Google News entries -> articles, keeping only publishers we have rated (matched by <source url>)."""
     out = []
     for e in feed.entries:
         src_href = host((e.get("source") or {}).get("href", ""))
+        if not src_href:
+            continue
         src = by_host.get(src_href) or next(
-            (s for h, s in by_host.items() if src_href and (h.startswith(src_href) or src_href.endswith(h))),
-            None)
+            (s for h, s in by_host.items() if h.startswith(src_href) or src_href.endswith(h)), None)
         if not src:
             continue
         title = e.get("title", "")
@@ -113,11 +109,44 @@ def fetch_gnews_group(job):
         a = make_article(src, e, title)
         if a:
             out.append(a)
-    return [s["id"] for s in srcs], out
+    return out
+
+
+def fetch_gnews_group(job):
+    """job = (lang, cc, [sources]) -> articles mapped back to their source by <source url>."""
+    lang, cc, srcs = job
+    feed = get_feed(gnews_url([s["domain"] for s in srcs], lang, cc))
+    if not feed:
+        return [s["id"] for s in srcs], []
+    return [s["id"] for s in srcs], _gn_entries(feed, {host(s["domain"]): s for s in srcs})
+
+
+def load_sections():
+    """sources/sections.csv: extra section feeds (sports, entertainment, local...) of rated outlets."""
+    if not C.SECTIONS_CSV.exists():
+        return []
+    rows = []
+    for line in C.SECTIONS_CSV.read_text(encoding="utf-8").splitlines()[1:]:
+        sid, _, url = line.strip().partition(",")
+        if sid and url:
+            rows.append((sid, url.strip()))
+    return rows
+
+
+def extra_jobs(sources):
+    """Google News topic + place feeds: whatever rated outlets publish there (sports, showbiz, local)."""
+    jobs = [f"https://news.google.com/rss/headlines/section/topic/{t}?hl=en-{cc}&gl={cc}&ceid={cc}:en"
+            for cc in C.GN_TOPIC_COUNTRIES for t in C.GN_TOPICS]
+    for cc, q in C.GN_PLACES:
+        jobs.append(f"https://news.google.com/rss/search?q={quote_plus(q + ' when:1d')}"
+                    f"&hl=en-{cc}&gl={cc}&ceid={cc}:en")
+    return jobs
 
 
 def fetch_all(sources):
     rss = [s for s in sources if s["feed_type"] == "rss"]
+    by_id = {s["id"]: s for s in sources}
+    rss += [dict(by_id[sid], feed_url=url) for sid, url in load_sections() if sid in by_id]
     gn = [s for s in sources if s["feed_type"] == "gnews"]
     groups = defaultdict(list)
     for s in gn:
@@ -137,9 +166,18 @@ def fetch_all(sources):
         for _ids, arts in ex.map(fetch_gnews_group, jobs):
             ok_src.update(a["source_id"] for a in arts)
             articles += arts
+    by_host = {host(s["domain"]): s for s in sources if s.get("domain")}
+    extra = extra_jobs(sources)
+    with ThreadPoolExecutor(4) as ex:
+        for feed in ex.map(get_feed, extra):
+            if feed:
+                arts = _gn_entries(feed, by_host)
+                ok_src.update(a["source_id"] for a in arts)
+                articles += arts
 
+    articles = list({a["id"]: a for a in articles}.values())
     cutoff = time.time() - C.ARTICLE_MAX_AGE_H * 3600
     fresh = [a for a in articles if a["published"] >= cutoff]
-    stats = {"rss_sources": len(rss), "gnews_queries": len(jobs),
+    stats = {"rss_sources": len(rss), "gnews_queries": len(jobs) + len(extra),
              "sources_with_items": len(ok_src), "articles": len(fresh)}
     return fresh, stats

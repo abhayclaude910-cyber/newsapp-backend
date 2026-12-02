@@ -2,6 +2,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SOURCES_JSON = ROOT / "sources" / "sources.json"
+SECTIONS_CSV = ROOT / "sources" / "sections.csv"   # extra section feeds of rated outlets
 STATE_DIR = ROOT / "state"          # sqlite db kept between runs (R2 later)
 DB_PATH = STATE_DIR / "news.db"
 OUT_DIR = ROOT / "out"              # files the app reads (uploaded to R2 later)
@@ -15,7 +16,8 @@ ARTICLE_MAX_AGE_H = 48      # ignore older feed items
 KEEP_DAYS = 7               # prune db after this
 STORY_ACTIVE_H = 36         # new articles can join stories updated within this window
 FEED_MAX_AGE_H = 48         # stories shown in feeds
-FEED_SIZE = 80              # stories per region feed
+FEED_SIZE = 150             # stories per region feed
+INDEX_SIZE = 3000           # stories in out/index.json (search), one-source stories included
 
 EMBED_MODEL = "minishlab/potion-base-32M"
 SIM_JOIN = 0.60             # article -> story centroid
@@ -23,6 +25,13 @@ SIM_MERGE = 0.84            # story <-> story merge on similarity alone
 SIM_MERGE_MIN = 0.72        # ...or this close AND >= 3 shared headline key words
 
 GNEWS_CHUNK = 6             # domains per Google News "site:a OR site:b" query
+# Google News topic pages + place searches; only articles from rated outlets in sources.json are kept
+GN_TOPICS = ["NATION", "BUSINESS", "TECHNOLOGY", "ENTERTAINMENT", "SPORTS", "SCIENCE", "HEALTH"]
+GN_TOPIC_COUNTRIES = ["US", "GB", "IN", "AU", "CA"]
+GN_PLACES = [("US", "California"), ("US", "Texas"), ("US", "New York"), ("US", "Florida"),
+             ("US", "Los Angeles"), ("US", "Chicago"), ("GB", "London"), ("GB", "Scotland"),
+             ("IN", "Mumbai"), ("IN", "Delhi"), ("AU", "Sydney"), ("AU", "Melbourne"),
+             ("CA", "Toronto"), ("CA", "Ontario")]
 
 # AI switches. Override in state/ai_config.json (later read from Firebase server Remote Config).
 AI_DEFAULTS = {

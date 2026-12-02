@@ -85,7 +85,7 @@ BASIC_PROMPT = """For each story below write:
 - summary: 2-3 factual sentences, max 330 characters
 - category: one of {cats}
 - topics: 1-3 short tags people would follow, most specific first (e.g. "Iran War", "Warren Buffett", "US Politics")
-- place: {{"country": ISO-2 code or null, "name": city/region or null}} where it happened
+- place: {{"country": ISO-2 code or null, "region": state/province or null, "name": city or null}} where it happened
 Write title and summary in the story's lang. Return {{"stories":[{{"id":..., "title":..., "summary":...,
 "category":..., "topics":[...], "place":{{...}}}}]}}
 
