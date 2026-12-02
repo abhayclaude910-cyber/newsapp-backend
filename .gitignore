@@ -1,0 +1,6 @@
+state/
+out/
+__pycache__/
+*.pyc
+.env
+*service-account*.json

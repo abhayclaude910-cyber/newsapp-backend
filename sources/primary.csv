@@ -1,0 +1,32 @@
+name,domain,country,regions,lang,bias,fact,owner_type,owner,paywall,rss
+The White House,whitehouse.gov,US,us;global,en,-,VH,official,US government,N,
+US Department of State,state.gov,US,us;global,en,-,VH,official,US government,N,
+US Department of Defense,defense.gov,US,us,en,-,VH,official,US government,N,
+US Supreme Court,supremecourt.gov,US,us,en,-,VH,official,US government,N,
+Congress.gov,congress.gov,US,us,en,-,VH,official,US government,N,
+Federal Reserve,federalreserve.gov,US,us;global,en,-,VH,official,US government,N,https://www.federalreserve.gov/feeds/press_all.xml
+US SEC,sec.gov,US,us,en,-,VH,official,US government,N,https://www.sec.gov/news/pressreleases.rss
+CDC,cdc.gov,US,us,en,-,VH,official,US government,N,
+NASA,nasa.gov,US,us;global,en,-,VH,official,US government,N,https://www.nasa.gov/news-release/feed/
+GOV.UK,gov.uk,GB,uk,en,-,VH,official,UK government,N,https://www.gov.uk/search/news-and-communications.atom
+UK Parliament,parliament.uk,GB,uk,en,-,VH,official,UK Parliament,N,
+Bank of England,bankofengland.co.uk,GB,uk,en,-,VH,official,UK government,N,
+Government of Canada,canada.ca,CA,ca,en,-,VH,official,Government of Canada,N,
+Prime Minister of Canada,pm.gc.ca,CA,ca,en,-,VH,official,Government of Canada,N,
+Prime Minister of Australia,pm.gov.au,AU,au,en,-,VH,official,Australian government,N,
+Australian Parliament,aph.gov.au,AU,au,en,-,VH,official,Australian Parliament,N,
+PIB India,pib.gov.in,IN,in,en,-,VH,official,Government of India,N,
+Reserve Bank of India,rbi.org.in,IN,in,en,-,VH,official,Government of India,N,
+Supreme Court of India,sci.gov.in,IN,in,en,-,VH,official,Government of India,N,
+European Commission,ec.europa.eu,BE,eu;global,en,-,VH,official,European Union,N,
+European Parliament,europarl.europa.eu,BE,eu,en,-,VH,official,European Union,N,
+European Central Bank,ecb.europa.eu,DE,eu;global,en,-,VH,official,European Union,N,https://www.ecb.europa.eu/rss/press.html
+UN News,news.un.org,US,global,en,-,VH,official,United Nations,N,https://news.un.org/feed/subscribe/en/news/all/rss.xml
+WHO,who.int,CH,global,en,-,VH,official,World Health Organization,N,
+NATO,nato.int,BE,global;eu,en,-,VH,official,NATO,N,
+IMF,imf.org,US,global,en,-,VH,official,International Monetary Fund,N,
+World Bank,worldbank.org,US,global,en,-,VH,official,World Bank,N,
+International Criminal Court,icc-cpi.int,NL,global,en,-,VH,official,ICC,N,
+International Court of Justice,icj-cij.org,NL,global,en,-,VH,official,ICJ,N,
+African Union,au.int,ET,af,en,-,VH,official,African Union,N,
+ASEAN,asean.org,ID,asia,en,-,VH,official,ASEAN,N,

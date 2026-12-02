@@ -1,0 +1,116 @@
+"""Push notifications through FCM topics (free). No user data: the app subscribes to topics.
+
+Topics the app subscribes to:
+  news_<region>_key    "Key issues only"          (app: key)
+  news_<region>_aware  "Aware" (< ~8 a day)       (app: key + aware)
+  news_<region>_all    "Fully up-to-date"         (app: key + aware + all)
+  recap_<region>       daily recap
+  t_<topic-slug>       a followed topic (e.g. t_iran-war)
+A story is sent once, to the highest level it reaches. Daily caps per topic keep it calm.
+Needs env FIREBASE_SERVICE_ACCOUNT (JSON) + FIREBASE_PROJECT_ID; otherwise it only logs."""
+import json, os, re, time
+
+import requests
+
+from . import config as C
+
+SCHEMA = "CREATE TABLE IF NOT EXISTS pushed(key TEXT PRIMARY KEY, topic TEXT, at INTEGER);"
+FCM_URL = "https://fcm.googleapis.com/v1/projects/{pid}/messages:send"
+
+
+def slug(t):
+    return re.sub(r"[^a-z0-9]+", "-", t.lower()).strip("-")[:60]
+
+
+def _token():
+    from google.oauth2 import service_account
+    from google.auth.transport.requests import Request
+    info = json.loads(os.environ["FIREBASE_SERVICE_ACCOUNT"])
+    cred = service_account.Credentials.from_service_account_info(
+        info, scopes=["https://www.googleapis.com/auth/firebase.messaging"])
+    cred.refresh(Request())
+    return cred.token
+
+
+class Sender:
+    def __init__(self, dry):
+        self.dry = dry or not os.environ.get("FIREBASE_SERVICE_ACCOUNT")
+        self.pid = os.environ.get("FIREBASE_PROJECT_ID", "")
+        self.tok = None if self.dry else _token()
+        self.sent, self.log = 0, []
+
+    def send(self, topic, title, body, data):
+        self.log.append(f"{topic}: {title[:60]}")
+        if self.dry:
+            return True
+        msg = {"message": {"topic": topic,
+                           "notification": {"title": title[:110], "body": body[:180]},
+                           "data": {k: str(v) for k, v in data.items()},
+                           "android": {"priority": "high",
+                                       "notification": {"channel_id": "news"}},
+                           "apns": {"payload": {"aps": {"sound": "default"}}}}}
+        r = requests.post(FCM_URL.format(pid=self.pid), json=msg, timeout=20,
+                          headers={"Authorization": f"Bearer {self.tok}"})
+        ok = r.status_code == 200
+        if not ok:
+            print("  push failed", r.status_code, r.text[:150])
+        self.sent += ok
+        return ok
+
+
+def sent_today(db, topic, now):
+    return db.execute("SELECT COUNT(*) FROM pushed WHERE topic=? AND at>?",
+                      (topic, now - 86400)).fetchone()[0]
+
+
+def mark(db, key, topic, now, dry=False):
+    if dry:
+        return
+    db.execute("INSERT OR IGNORE INTO pushed VALUES(?,?,?)", (key, topic, now))
+
+
+def run(db, feeds, recaps_made, dry=False):
+    s = C.PUSH_DEFAULTS
+    if not s["enabled"]:
+        return {}
+    db.executescript(SCHEMA)
+    now = int(time.time())
+    out = Sender(dry)
+    done = {r[0] for r in db.execute("SELECT key FROM pushed WHERE at>?", (now - 3 * 86400,))}
+
+    for reg in C.REGIONS:
+        th = s["levels_global"] if reg == "global" else s["levels_region"]
+        for st in feeds.get(reg, []):
+            if (not st.get("ai") or now - st["first_seen"] > s["max_age_h"] * 3600
+                    or st["category"] in s["skip_categories"]):
+                continue
+            n = st["sources"] if reg == "global" else st["_reg_n"].get(reg, 0)
+            for level, min_src in th.items():               # key -> aware -> all
+                if n < min_src:
+                    continue
+                topic, key = f"news_{reg}_{level}", f"{reg}:{st['id']}"
+                if key in done or sent_today(db, topic, now) >= s["daily_cap"][level]:
+                    break
+                if out.send(topic, st["title"], st["summary"], {"story": st["id"], "region": reg}):
+                    mark(db, key, topic, now, out.dry); done.add(key)
+                break
+
+    # followed topics (global English feed only, to avoid duplicates)
+    for st in feeds.get("global", []):
+        if not st.get("ai") or st["sources"] < s["topic_min_sources"] \
+                or now - st["first_seen"] > s["max_age_h"] * 3600:
+            continue
+        for t in st.get("topics", [])[:2]:
+            topic, key = f"t_{slug(t)}", f"t:{slug(t)}:{st['id']}"
+            if key in done or sent_today(db, topic, now) >= s["topic_daily_cap"]:
+                continue
+            if out.send(topic, st["title"], st["summary"], {"story": st["id"], "topic": t}):
+                mark(db, key, topic, now, out.dry); done.add(key)
+
+    for reg in recaps_made or []:
+        topic = f"recap_{reg}"
+        if out.send(topic, s["recap_title"], s["recap_body"], {"recap": reg}):
+            mark(db, f"recap:{reg}:{now // 86400}", topic, now, out.dry)
+
+    db.commit()
+    return {"push_sent": out.sent, "push_dry": out.dry, "push_log": out.log[:30]}

@@ -1,0 +1,7668 @@
+[
+ {
+  "id": "abc_net_au_news",
+  "kind": "news",
+  "name": "ABC News Australia",
+  "domain": "abc.net.au/news",
+  "country": "AU",
+  "regions": [
+   "au",
+   "global"
+  ],
+  "lang": "en",
+  "bias": "LL",
+  "fact": "VH",
+  "owner_type": "public",
+  "owner": "Australian Broadcasting Corporation",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.abc.net.au/news/feed/51120/rss.xml"
+ },
+ {
+  "id": "sbs_com_au_news",
+  "kind": "news",
+  "name": "SBS News",
+  "domain": "sbs.com.au/news",
+  "country": "AU",
+  "regions": [
+   "au"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "H",
+  "owner_type": "public",
+  "owner": "Special Broadcasting Service",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://sbs.com.au/news/feed"
+ },
+ {
+  "id": "smh_com_au",
+  "kind": "news",
+  "name": "The Sydney Morning Herald",
+  "domain": "smh.com.au",
+  "country": "AU",
+  "regions": [
+   "au"
+  ],
+  "lang": "en",
+  "bias": "LL",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Nine Entertainment",
+  "paywall": true,
+  "feed_type": "rss",
+  "feed_url": "https://www.smh.com.au/rss/feed.xml"
+ },
+ {
+  "id": "theage_com_au",
+  "kind": "news",
+  "name": "The Age",
+  "domain": "theage.com.au",
+  "country": "AU",
+  "regions": [
+   "au"
+  ],
+  "lang": "en",
+  "bias": "LL",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Nine Entertainment",
+  "paywall": true,
+  "feed_type": "rss",
+  "feed_url": "https://www.theage.com.au/rss/feed.xml"
+ },
+ {
+  "id": "brisbanetimes_com_au",
+  "kind": "news",
+  "name": "Brisbane Times",
+  "domain": "brisbanetimes.com.au",
+  "country": "AU",
+  "regions": [
+   "au"
+  ],
+  "lang": "en",
+  "bias": "LL",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Nine Entertainment",
+  "paywall": true,
+  "feed_type": "rss",
+  "feed_url": "https://www.brisbanetimes.com.au/rss/feed.xml"
+ },
+ {
+  "id": "watoday_com_au",
+  "kind": "news",
+  "name": "WAtoday",
+  "domain": "watoday.com.au",
+  "country": "AU",
+  "regions": [
+   "au"
+  ],
+  "lang": "en",
+  "bias": "LL",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Nine Entertainment",
+  "paywall": true,
+  "feed_type": "rss",
+  "feed_url": "https://www.watoday.com.au/rss/feed.xml"
+ },
+ {
+  "id": "afr_com",
+  "kind": "news",
+  "name": "Australian Financial Review",
+  "domain": "afr.com",
+  "country": "AU",
+  "regions": [
+   "au"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Nine Entertainment",
+  "paywall": true,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Aafr.com+when%3A2d&hl=en-AU&gl=AU&ceid=AU:en"
+ },
+ {
+  "id": "7news_com_au",
+  "kind": "news",
+  "name": "7NEWS",
+  "domain": "7news.com.au",
+  "country": "AU",
+  "regions": [
+   "au"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Seven West Media",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://7news.com.au/feed"
+ },
+ {
+  "id": "theaustralian_com_au",
+  "kind": "news",
+  "name": "The Australian",
+  "domain": "theaustralian.com.au",
+  "country": "AU",
+  "regions": [
+   "au"
+  ],
+  "lang": "en",
+  "bias": "R",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "News Corp",
+  "paywall": true,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Atheaustralian.com.au+when%3A2d&hl=en-AU&gl=AU&ceid=AU:en"
+ },
+ {
+  "id": "news_com_au",
+  "kind": "news",
+  "name": "news.com.au",
+  "domain": "news.com.au",
+  "country": "AU",
+  "regions": [
+   "au"
+  ],
+  "lang": "en",
+  "bias": "LR",
+  "fact": "M",
+  "owner_type": "corporate",
+  "owner": "News Corp",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Anews.com.au+when%3A2d&hl=en-AU&gl=AU&ceid=AU:en"
+ },
+ {
+  "id": "dailytelegraph_com_au",
+  "kind": "news",
+  "name": "The Daily Telegraph (Sydney)",
+  "domain": "dailytelegraph.com.au",
+  "country": "AU",
+  "regions": [
+   "au"
+  ],
+  "lang": "en",
+  "bias": "R",
+  "fact": "M",
+  "owner_type": "corporate",
+  "owner": "News Corp",
+  "paywall": true,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Adailytelegraph.com.au+when%3A2d&hl=en-AU&gl=AU&ceid=AU:en"
+ },
+ {
+  "id": "heraldsun_com_au",
+  "kind": "news",
+  "name": "Herald Sun",
+  "domain": "heraldsun.com.au",
+  "country": "AU",
+  "regions": [
+   "au"
+  ],
+  "lang": "en",
+  "bias": "R",
+  "fact": "M",
+  "owner_type": "corporate",
+  "owner": "News Corp",
+  "paywall": true,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Aheraldsun.com.au+when%3A2d&hl=en-AU&gl=AU&ceid=AU:en"
+ },
+ {
+  "id": "couriermail_com_au",
+  "kind": "news",
+  "name": "The Courier-Mail",
+  "domain": "couriermail.com.au",
+  "country": "AU",
+  "regions": [
+   "au"
+  ],
+  "lang": "en",
+  "bias": "R",
+  "fact": "M",
+  "owner_type": "corporate",
+  "owner": "News Corp",
+  "paywall": true,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Acouriermail.com.au+when%3A2d&hl=en-AU&gl=AU&ceid=AU:en"
+ },
+ {
+  "id": "skynews_com_au",
+  "kind": "news",
+  "name": "Sky News Australia",
+  "domain": "skynews.com.au",
+  "country": "AU",
+  "regions": [
+   "au"
+  ],
+  "lang": "en",
+  "bias": "R",
+  "fact": "M",
+  "owner_type": "corporate",
+  "owner": "News Corp",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Askynews.com.au+when%3A2d&hl=en-AU&gl=AU&ceid=AU:en"
+ },
+ {
+  "id": "spectator_com_au",
+  "kind": "news",
+  "name": "The Spectator Australia",
+  "domain": "spectator.com.au",
+  "country": "AU",
+  "regions": [
+   "au"
+  ],
+  "lang": "en",
+  "bias": "R",
+  "fact": "M",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": true,
+  "feed_type": "rss",
+  "feed_url": "https://spectator.com.au/feed"
+ },
+ {
+  "id": "quadrant_org_au",
+  "kind": "news",
+  "name": "Quadrant",
+  "domain": "quadrant.org.au",
+  "country": "AU",
+  "regions": [
+   "au"
+  ],
+  "lang": "en",
+  "bias": "R",
+  "fact": "M",
+  "owner_type": "nonprofit",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://quadrant.org.au/feed"
+ },
+ {
+  "id": "theguardian_com_australia_news",
+  "kind": "news",
+  "name": "Guardian Australia",
+  "domain": "theguardian.com/australia-news",
+  "country": "AU",
+  "regions": [
+   "au"
+  ],
+  "lang": "en",
+  "bias": "L",
+  "fact": "H",
+  "owner_type": "nonprofit",
+  "owner": "Scott Trust",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Atheguardian.com%2Faustralia-news+when%3A2d&hl=en-AU&gl=AU&ceid=AU:en"
+ },
+ {
+  "id": "crikey_com_au",
+  "kind": "news",
+  "name": "Crikey",
+  "domain": "crikey.com.au",
+  "country": "AU",
+  "regions": [
+   "au"
+  ],
+  "lang": "en",
+  "bias": "L",
+  "fact": "H",
+  "owner_type": "independent",
+  "owner": "Private Media",
+  "paywall": true,
+  "feed_type": "rss",
+  "feed_url": "https://crikey.com.au/feed"
+ },
+ {
+  "id": "thesaturdaypaper_com_au",
+  "kind": "news",
+  "name": "The Saturday Paper",
+  "domain": "thesaturdaypaper.com.au",
+  "country": "AU",
+  "regions": [
+   "au"
+  ],
+  "lang": "en",
+  "bias": "L",
+  "fact": "H",
+  "owner_type": "independent",
+  "owner": "Schwartz Media",
+  "paywall": true,
+  "feed_type": "rss",
+  "feed_url": "https://www.thesaturdaypaper.com.au/feed.xml"
+ },
+ {
+  "id": "michaelwest_com_au",
+  "kind": "news",
+  "name": "Michael West Media",
+  "domain": "michaelwest.com.au",
+  "country": "AU",
+  "regions": [
+   "au"
+  ],
+  "lang": "en",
+  "bias": "L",
+  "fact": "M",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://michaelwest.com.au/rss"
+ },
+ {
+  "id": "independentaustralia_net",
+  "kind": "news",
+  "name": "Independent Australia",
+  "domain": "independentaustralia.net",
+  "country": "AU",
+  "regions": [
+   "au"
+  ],
+  "lang": "en",
+  "bias": "L",
+  "fact": "M",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://feeds.feedburner.com/IndependentAustralia"
+ },
+ {
+  "id": "canberratimes_com_au",
+  "kind": "news",
+  "name": "The Canberra Times",
+  "domain": "canberratimes.com.au",
+  "country": "AU",
+  "regions": [
+   "au"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Australian Community Media",
+  "paywall": true,
+  "feed_type": "rss",
+  "feed_url": "https://canberratimes.com.au/rss.xml"
+ },
+ {
+  "id": "rnz_co_nz",
+  "kind": "news",
+  "name": "RNZ",
+  "domain": "rnz.co.nz",
+  "country": "NZ",
+  "regions": [
+   "au"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "VH",
+  "owner_type": "public",
+  "owner": "Radio New Zealand",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Arnz.co.nz+when%3A2d&hl=en-NZ&gl=NZ&ceid=NZ:en"
+ },
+ {
+  "id": "nzherald_co_nz",
+  "kind": "news",
+  "name": "NZ Herald",
+  "domain": "nzherald.co.nz",
+  "country": "NZ",
+  "regions": [
+   "au"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "NZME",
+  "paywall": true,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Anzherald.co.nz+when%3A2d&hl=en-NZ&gl=NZ&ceid=NZ:en"
+ },
+ {
+  "id": "stuff_co_nz",
+  "kind": "news",
+  "name": "Stuff",
+  "domain": "stuff.co.nz",
+  "country": "NZ",
+  "regions": [
+   "au"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://stuff.co.nz/feed"
+ },
+ {
+  "id": "1news_co_nz",
+  "kind": "news",
+  "name": "1News",
+  "domain": "1news.co.nz",
+  "country": "NZ",
+  "regions": [
+   "au"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "public",
+  "owner": "TVNZ",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://1news.co.nz/arc/outboundfeeds/rss/"
+ },
+ {
+  "id": "thespinoff_co_nz",
+  "kind": "news",
+  "name": "The Spinoff",
+  "domain": "thespinoff.co.nz",
+  "country": "NZ",
+  "regions": [
+   "au"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Athespinoff.co.nz+when%3A2d&hl=en-NZ&gl=NZ&ceid=NZ:en"
+ },
+ {
+  "id": "thehindu_com",
+  "kind": "news",
+  "name": "The Hindu",
+  "domain": "thehindu.com",
+  "country": "IN",
+  "regions": [
+   "in",
+   "global"
+  ],
+  "lang": "en",
+  "bias": "LL",
+  "fact": "VH",
+  "owner_type": "independent",
+  "owner": "The Hindu Group",
+  "paywall": true,
+  "feed_type": "rss",
+  "feed_url": "https://www.thehindu.com/feeder/default.rss"
+ },
+ {
+  "id": "indianexpress_com",
+  "kind": "news",
+  "name": "The Indian Express",
+  "domain": "indianexpress.com",
+  "country": "IN",
+  "regions": [
+   "in"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "VH",
+  "owner_type": "independent",
+  "owner": "Indian Express Group",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://indianexpress.com/feed"
+ },
+ {
+  "id": "hindustantimes_com",
+  "kind": "news",
+  "name": "Hindustan Times",
+  "domain": "hindustantimes.com",
+  "country": "IN",
+  "regions": [
+   "in"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "HT Media",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Ahindustantimes.com+when%3A2d&hl=en-IN&gl=IN&ceid=IN:en"
+ },
+ {
+  "id": "timesofindia_indiatimes_com",
+  "kind": "news",
+  "name": "The Times of India",
+  "domain": "timesofindia.indiatimes.com",
+  "country": "IN",
+  "regions": [
+   "in",
+   "global"
+  ],
+  "lang": "en",
+  "bias": "LR",
+  "fact": "M",
+  "owner_type": "corporate",
+  "owner": "Bennett Coleman and Co",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Atimesofindia.indiatimes.com+when%3A2d&hl=en-IN&gl=IN&ceid=IN:en"
+ },
+ {
+  "id": "ndtv_com",
+  "kind": "news",
+  "name": "NDTV",
+  "domain": "ndtv.com",
+  "country": "IN",
+  "regions": [
+   "in"
+  ],
+  "lang": "en",
+  "bias": "LR",
+  "fact": "M",
+  "owner_type": "conglomerate",
+  "owner": "Adani Group",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Andtv.com+when%3A2d&hl=en-IN&gl=IN&ceid=IN:en"
+ },
+ {
+  "id": "indiatoday_in",
+  "kind": "news",
+  "name": "India Today",
+  "domain": "indiatoday.in",
+  "country": "IN",
+  "regions": [
+   "in"
+  ],
+  "lang": "en",
+  "bias": "LR",
+  "fact": "M",
+  "owner_type": "corporate",
+  "owner": "Living Media",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Aindiatoday.in+when%3A2d&hl=en-IN&gl=IN&ceid=IN:en"
+ },
+ {
+  "id": "thewire_in",
+  "kind": "news",
+  "name": "The Wire",
+  "domain": "thewire.in",
+  "country": "IN",
+  "regions": [
+   "in"
+  ],
+  "lang": "en",
+  "bias": "L",
+  "fact": "M",
+  "owner_type": "nonprofit",
+  "owner": "Foundation for Independent Journalism",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Athewire.in+when%3A2d&hl=en-IN&gl=IN&ceid=IN:en"
+ },
+ {
+  "id": "scroll_in",
+  "kind": "news",
+  "name": "Scroll.in",
+  "domain": "scroll.in",
+  "country": "IN",
+  "regions": [
+   "in"
+  ],
+  "lang": "en",
+  "bias": "L",
+  "fact": "H",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://feeds.feedburner.com/ScrollinArticles.rss"
+ },
+ {
+  "id": "thequint_com",
+  "kind": "news",
+  "name": "The Quint",
+  "domain": "thequint.com",
+  "country": "IN",
+  "regions": [
+   "in"
+  ],
+  "lang": "en",
+  "bias": "LL",
+  "fact": "M",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Athequint.com+when%3A2d&hl=en-IN&gl=IN&ceid=IN:en"
+ },
+ {
+  "id": "newslaundry_com",
+  "kind": "news",
+  "name": "Newslaundry",
+  "domain": "newslaundry.com",
+  "country": "IN",
+  "regions": [
+   "in"
+  ],
+  "lang": "en",
+  "bias": "L",
+  "fact": "H",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": true,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Anewslaundry.com+when%3A2d&hl=en-IN&gl=IN&ceid=IN:en"
+ },
+ {
+  "id": "theprint_in",
+  "kind": "news",
+  "name": "ThePrint",
+  "domain": "theprint.in",
+  "country": "IN",
+  "regions": [
+   "in"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "H",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Atheprint.in+when%3A2d&hl=en-IN&gl=IN&ceid=IN:en"
+ },
+ {
+  "id": "thenewsminute_com",
+  "kind": "news",
+  "name": "The News Minute",
+  "domain": "thenewsminute.com",
+  "country": "IN",
+  "regions": [
+   "in"
+  ],
+  "lang": "en",
+  "bias": "LL",
+  "fact": "H",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://thenewsminute.com/feed"
+ },
+ {
+  "id": "caravanmagazine_in",
+  "kind": "news",
+  "name": "The Caravan",
+  "domain": "caravanmagazine.in",
+  "country": "IN",
+  "regions": [
+   "in"
+  ],
+  "lang": "en",
+  "bias": "L",
+  "fact": "H",
+  "owner_type": "independent",
+  "owner": "Delhi Press",
+  "paywall": true,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Acaravanmagazine.in+when%3A2d&hl=en-IN&gl=IN&ceid=IN:en"
+ },
+ {
+  "id": "frontline_thehindu_com",
+  "kind": "news",
+  "name": "Frontline",
+  "domain": "frontline.thehindu.com",
+  "country": "IN",
+  "regions": [
+   "in"
+  ],
+  "lang": "en",
+  "bias": "L",
+  "fact": "H",
+  "owner_type": "independent",
+  "owner": "The Hindu Group",
+  "paywall": true,
+  "feed_type": "rss",
+  "feed_url": "https://frontline.thehindu.com/feeder/default.rss"
+ },
+ {
+  "id": "outlookindia_com",
+  "kind": "news",
+  "name": "Outlook",
+  "domain": "outlookindia.com",
+  "country": "IN",
+  "regions": [
+   "in"
+  ],
+  "lang": "en",
+  "bias": "LL",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Aoutlookindia.com+when%3A2d&hl=en-IN&gl=IN&ceid=IN:en"
+ },
+ {
+  "id": "telegraphindia_com",
+  "kind": "news",
+  "name": "The Telegraph India",
+  "domain": "telegraphindia.com",
+  "country": "IN",
+  "regions": [
+   "in"
+  ],
+  "lang": "en",
+  "bias": "L",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "ABP Group",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Atelegraphindia.com+when%3A2d&hl=en-IN&gl=IN&ceid=IN:en"
+ },
+ {
+  "id": "nationalheraldindia_com",
+  "kind": "news",
+  "name": "National Herald",
+  "domain": "nationalheraldindia.com",
+  "country": "IN",
+  "regions": [
+   "in"
+  ],
+  "lang": "en",
+  "bias": "L",
+  "fact": "M",
+  "owner_type": "corporate",
+  "owner": "Associated Journals",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://nationalheraldindia.com/feed"
+ },
+ {
+  "id": "deccanherald_com",
+  "kind": "news",
+  "name": "Deccan Herald",
+  "domain": "deccanherald.com",
+  "country": "IN",
+  "regions": [
+   "in"
+  ],
+  "lang": "en",
+  "bias": "LL",
+  "fact": "H",
+  "owner_type": "independent",
+  "owner": "The Printers (Mysore)",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://deccanherald.com/feed"
+ },
+ {
+  "id": "newindianexpress_com",
+  "kind": "news",
+  "name": "The New Indian Express",
+  "domain": "newindianexpress.com",
+  "country": "IN",
+  "regions": [
+   "in"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "H",
+  "owner_type": "independent",
+  "owner": "Express Publications (Madurai)",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://newindianexpress.com/feed"
+ },
+ {
+  "id": "tribuneindia_com",
+  "kind": "news",
+  "name": "The Tribune",
+  "domain": "tribuneindia.com",
+  "country": "IN",
+  "regions": [
+   "in"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "H",
+  "owner_type": "nonprofit",
+  "owner": "The Tribune Trust",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Atribuneindia.com+when%3A2d&hl=en-IN&gl=IN&ceid=IN:en"
+ },
+ {
+  "id": "republicworld_com",
+  "kind": "news",
+  "name": "Republic World",
+  "domain": "republicworld.com",
+  "country": "IN",
+  "regions": [
+   "in"
+  ],
+  "lang": "en",
+  "bias": "R",
+  "fact": "L",
+  "owner_type": "independent",
+  "owner": "ARG Outlier Media",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Arepublicworld.com+when%3A2d&hl=en-IN&gl=IN&ceid=IN:en"
+ },
+ {
+  "id": "zeenews_india_com",
+  "kind": "news",
+  "name": "Zee News",
+  "domain": "zeenews.india.com",
+  "country": "IN",
+  "regions": [
+   "in"
+  ],
+  "lang": "en",
+  "bias": "R",
+  "fact": "L",
+  "owner_type": "conglomerate",
+  "owner": "Essel Group",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Azeenews.india.com+when%3A2d&hl=en-IN&gl=IN&ceid=IN:en"
+ },
+ {
+  "id": "wionews_com",
+  "kind": "news",
+  "name": "WION",
+  "domain": "wionews.com",
+  "country": "IN",
+  "regions": [
+   "in",
+   "global"
+  ],
+  "lang": "en",
+  "bias": "R",
+  "fact": "M",
+  "owner_type": "conglomerate",
+  "owner": "Essel Group",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Awionews.com+when%3A2d&hl=en-IN&gl=IN&ceid=IN:en"
+ },
+ {
+  "id": "dnaindia_com",
+  "kind": "news",
+  "name": "DNA India",
+  "domain": "dnaindia.com",
+  "country": "IN",
+  "regions": [
+   "in"
+  ],
+  "lang": "en",
+  "bias": "R",
+  "fact": "M",
+  "owner_type": "conglomerate",
+  "owner": "Essel Group",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Adnaindia.com+when%3A2d&hl=en-IN&gl=IN&ceid=IN:en"
+ },
+ {
+  "id": "news18_com",
+  "kind": "news",
+  "name": "News18",
+  "domain": "news18.com",
+  "country": "IN",
+  "regions": [
+   "in"
+  ],
+  "lang": "en",
+  "bias": "R",
+  "fact": "M",
+  "owner_type": "conglomerate",
+  "owner": "Network18 (Reliance)",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.news18.com/commonfeeds/v1/eng/rss/text.xml"
+ },
+ {
+  "id": "firstpost_com",
+  "kind": "news",
+  "name": "Firstpost",
+  "domain": "firstpost.com",
+  "country": "IN",
+  "regions": [
+   "in"
+  ],
+  "lang": "en",
+  "bias": "LR",
+  "fact": "M",
+  "owner_type": "conglomerate",
+  "owner": "Network18 (Reliance)",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Afirstpost.com+when%3A2d&hl=en-IN&gl=IN&ceid=IN:en"
+ },
+ {
+  "id": "indiatvnews_com",
+  "kind": "news",
+  "name": "India TV",
+  "domain": "indiatvnews.com",
+  "country": "IN",
+  "regions": [
+   "in"
+  ],
+  "lang": "en",
+  "bias": "R",
+  "fact": "M",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://api.indiatvnews.com/v3/en/gp7naGtJSQrs9oi/rss/topstory"
+ },
+ {
+  "id": "opindia_com",
+  "kind": "news",
+  "name": "OpIndia",
+  "domain": "opindia.com",
+  "country": "IN",
+  "regions": [
+   "in"
+  ],
+  "lang": "en",
+  "bias": "FR",
+  "fact": "VL",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.opindia.com/feed/"
+ },
+ {
+  "id": "swarajyamag_com",
+  "kind": "news",
+  "name": "Swarajya",
+  "domain": "swarajyamag.com",
+  "country": "IN",
+  "regions": [
+   "in"
+  ],
+  "lang": "en",
+  "bias": "R",
+  "fact": "M",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Aswarajyamag.com+when%3A2d&hl=en-IN&gl=IN&ceid=IN:en"
+ },
+ {
+  "id": "organiser_org",
+  "kind": "news",
+  "name": "Organiser",
+  "domain": "organiser.org",
+  "country": "IN",
+  "regions": [
+   "in"
+  ],
+  "lang": "en",
+  "bias": "R",
+  "fact": "M",
+  "owner_type": "independent",
+  "owner": "Bharat Prakashan",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://organiser.org/feed/"
+ },
+ {
+  "id": "livemint_com",
+  "kind": "news",
+  "name": "Mint",
+  "domain": "livemint.com",
+  "country": "IN",
+  "regions": [
+   "in"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "HT Media",
+  "paywall": true,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Alivemint.com+when%3A2d&hl=en-IN&gl=IN&ceid=IN:en"
+ },
+ {
+  "id": "economictimes_indiatimes_com",
+  "kind": "news",
+  "name": "The Economic Times",
+  "domain": "economictimes.indiatimes.com",
+  "country": "IN",
+  "regions": [
+   "in"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Bennett Coleman and Co",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Aeconomictimes.indiatimes.com+when%3A2d&hl=en-IN&gl=IN&ceid=IN:en"
+ },
+ {
+  "id": "business_standard_com",
+  "kind": "news",
+  "name": "Business Standard",
+  "domain": "business-standard.com",
+  "country": "IN",
+  "regions": [
+   "in"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "",
+  "paywall": true,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Abusiness-standard.com+when%3A2d&hl=en-IN&gl=IN&ceid=IN:en"
+ },
+ {
+  "id": "moneycontrol_com",
+  "kind": "news",
+  "name": "Moneycontrol",
+  "domain": "moneycontrol.com",
+  "country": "IN",
+  "regions": [
+   "in"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "H",
+  "owner_type": "conglomerate",
+  "owner": "Network18 (Reliance)",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.moneycontrol.com/rss/latestnews.xml"
+ },
+ {
+  "id": "altnews_in",
+  "kind": "news",
+  "name": "Alt News",
+  "domain": "altnews.in",
+  "country": "IN",
+  "regions": [
+   "in"
+  ],
+  "lang": "en",
+  "bias": "L",
+  "fact": "VH",
+  "owner_type": "nonprofit",
+  "owner": "Pravda Media Foundation",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.altnews.in/feed/"
+ },
+ {
+  "id": "boomlive_in",
+  "kind": "news",
+  "name": "BOOM",
+  "domain": "boomlive.in",
+  "country": "IN",
+  "regions": [
+   "in"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "VH",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.boomlive.in/google_feeds.xml"
+ },
+ {
+  "id": "aajtak_in",
+  "kind": "news",
+  "name": "Aaj Tak",
+  "domain": "aajtak.in",
+  "country": "IN",
+  "regions": [
+   "in"
+  ],
+  "lang": "hi",
+  "bias": "R",
+  "fact": "M",
+  "owner_type": "corporate",
+  "owner": "Living Media",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://aajtak.in/rss"
+ },
+ {
+  "id": "bhaskar_com",
+  "kind": "news",
+  "name": "Dainik Bhaskar",
+  "domain": "bhaskar.com",
+  "country": "IN",
+  "regions": [
+   "in"
+  ],
+  "lang": "hi",
+  "bias": "C",
+  "fact": "M",
+  "owner_type": "corporate",
+  "owner": "DB Corp",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Abhaskar.com+when%3A2d&hl=hi-IN&gl=IN&ceid=IN:hi"
+ },
+ {
+  "id": "amarujala_com",
+  "kind": "news",
+  "name": "Amar Ujala",
+  "domain": "amarujala.com",
+  "country": "IN",
+  "regions": [
+   "in"
+  ],
+  "lang": "hi",
+  "bias": "C",
+  "fact": "M",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Aamarujala.com+when%3A2d&hl=hi-IN&gl=IN&ceid=IN:hi"
+ },
+ {
+  "id": "jagran_com",
+  "kind": "news",
+  "name": "Dainik Jagran",
+  "domain": "jagran.com",
+  "country": "IN",
+  "regions": [
+   "in"
+  ],
+  "lang": "hi",
+  "bias": "R",
+  "fact": "M",
+  "owner_type": "corporate",
+  "owner": "Jagran Prakashan",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Ajagran.com+when%3A2d&hl=hi-IN&gl=IN&ceid=IN:hi"
+ },
+ {
+  "id": "navbharattimes_indiatimes_com",
+  "kind": "news",
+  "name": "Navbharat Times",
+  "domain": "navbharattimes.indiatimes.com",
+  "country": "IN",
+  "regions": [
+   "in"
+  ],
+  "lang": "hi",
+  "bias": "LR",
+  "fact": "M",
+  "owner_type": "corporate",
+  "owner": "Bennett Coleman and Co",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://navbharattimes.indiatimes.com/langapi/sitemap/gstandrssfeed.xml"
+ },
+ {
+  "id": "abplive_com",
+  "kind": "news",
+  "name": "ABP Live",
+  "domain": "abplive.com",
+  "country": "IN",
+  "regions": [
+   "in"
+  ],
+  "lang": "hi",
+  "bias": "C",
+  "fact": "M",
+  "owner_type": "corporate",
+  "owner": "ABP Group",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Aabplive.com+when%3A2d&hl=hi-IN&gl=IN&ceid=IN:hi"
+ },
+ {
+  "id": "anandabazar_com",
+  "kind": "news",
+  "name": "Anandabazar Patrika",
+  "domain": "anandabazar.com",
+  "country": "IN",
+  "regions": [
+   "in"
+  ],
+  "lang": "bn",
+  "bias": "C",
+  "fact": "M",
+  "owner_type": "corporate",
+  "owner": "ABP Group",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Aanandabazar.com+when%3A2d&hl=bn-IN&gl=IN&ceid=IN:bn"
+ },
+ {
+  "id": "lokmat_com",
+  "kind": "news",
+  "name": "Lokmat",
+  "domain": "lokmat.com",
+  "country": "IN",
+  "regions": [
+   "in"
+  ],
+  "lang": "mr",
+  "bias": "C",
+  "fact": "M",
+  "owner_type": "corporate",
+  "owner": "Lokmat Media",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Alokmat.com+when%3A2d&hl=mr-IN&gl=IN&ceid=IN:mr"
+ },
+ {
+  "id": "manoramaonline_com",
+  "kind": "news",
+  "name": "Malayala Manorama",
+  "domain": "manoramaonline.com",
+  "country": "IN",
+  "regions": [
+   "in"
+  ],
+  "lang": "ml",
+  "bias": "C",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Malayala Manorama Company",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Amanoramaonline.com+when%3A2d&hl=ml-IN&gl=IN&ceid=IN:ml"
+ },
+ {
+  "id": "mathrubhumi_com",
+  "kind": "news",
+  "name": "Mathrubhumi",
+  "domain": "mathrubhumi.com",
+  "country": "IN",
+  "regions": [
+   "in"
+  ],
+  "lang": "ml",
+  "bias": "C",
+  "fact": "H",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.mathrubhumi.com/sitemaps/mathrubhumi/rss"
+ },
+ {
+  "id": "whitehouse_gov",
+  "kind": "primary",
+  "name": "The White House",
+  "domain": "whitehouse.gov",
+  "country": "US",
+  "regions": [
+   "us",
+   "global"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "VH",
+  "owner_type": "official",
+  "owner": "US government",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Awhitehouse.gov+when%3A2d&hl=en-US&gl=US&ceid=US:en"
+ },
+ {
+  "id": "state_gov",
+  "kind": "primary",
+  "name": "US Department of State",
+  "domain": "state.gov",
+  "country": "US",
+  "regions": [
+   "us",
+   "global"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "VH",
+  "owner_type": "official",
+  "owner": "US government",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Astate.gov+when%3A2d&hl=en-US&gl=US&ceid=US:en"
+ },
+ {
+  "id": "supremecourt_gov",
+  "kind": "primary",
+  "name": "US Supreme Court",
+  "domain": "supremecourt.gov",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "VH",
+  "owner_type": "official",
+  "owner": "US government",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Asupremecourt.gov+when%3A2d&hl=en-US&gl=US&ceid=US:en"
+ },
+ {
+  "id": "congress_gov",
+  "kind": "primary",
+  "name": "Congress.gov",
+  "domain": "congress.gov",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "VH",
+  "owner_type": "official",
+  "owner": "US government",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Acongress.gov+when%3A2d&hl=en-US&gl=US&ceid=US:en"
+ },
+ {
+  "id": "federalreserve_gov",
+  "kind": "primary",
+  "name": "Federal Reserve",
+  "domain": "federalreserve.gov",
+  "country": "US",
+  "regions": [
+   "us",
+   "global"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "VH",
+  "owner_type": "official",
+  "owner": "US government",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.federalreserve.gov/feeds/press_all.xml"
+ },
+ {
+  "id": "sec_gov",
+  "kind": "primary",
+  "name": "US SEC",
+  "domain": "sec.gov",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "VH",
+  "owner_type": "official",
+  "owner": "US government",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.sec.gov/news/pressreleases.rss"
+ },
+ {
+  "id": "cdc_gov",
+  "kind": "primary",
+  "name": "CDC",
+  "domain": "cdc.gov",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "VH",
+  "owner_type": "official",
+  "owner": "US government",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Acdc.gov+when%3A2d&hl=en-US&gl=US&ceid=US:en"
+ },
+ {
+  "id": "nasa_gov",
+  "kind": "primary",
+  "name": "NASA",
+  "domain": "nasa.gov",
+  "country": "US",
+  "regions": [
+   "us",
+   "global"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "VH",
+  "owner_type": "official",
+  "owner": "US government",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.nasa.gov/news-release/feed/"
+ },
+ {
+  "id": "gov_uk",
+  "kind": "primary",
+  "name": "GOV.UK",
+  "domain": "gov.uk",
+  "country": "GB",
+  "regions": [
+   "uk"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "VH",
+  "owner_type": "official",
+  "owner": "UK government",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.gov.uk/search/news-and-communications.atom"
+ },
+ {
+  "id": "parliament_uk",
+  "kind": "primary",
+  "name": "UK Parliament",
+  "domain": "parliament.uk",
+  "country": "GB",
+  "regions": [
+   "uk"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "VH",
+  "owner_type": "official",
+  "owner": "UK Parliament",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Aparliament.uk+when%3A2d&hl=en-GB&gl=GB&ceid=GB:en"
+ },
+ {
+  "id": "bankofengland_co_uk",
+  "kind": "primary",
+  "name": "Bank of England",
+  "domain": "bankofengland.co.uk",
+  "country": "GB",
+  "regions": [
+   "uk"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "VH",
+  "owner_type": "official",
+  "owner": "UK government",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Abankofengland.co.uk+when%3A2d&hl=en-GB&gl=GB&ceid=GB:en"
+ },
+ {
+  "id": "canada_ca",
+  "kind": "primary",
+  "name": "Government of Canada",
+  "domain": "canada.ca",
+  "country": "CA",
+  "regions": [
+   "ca"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "VH",
+  "owner_type": "official",
+  "owner": "Government of Canada",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Acanada.ca+when%3A2d&hl=en-CA&gl=CA&ceid=CA:en"
+ },
+ {
+  "id": "pm_gc_ca",
+  "kind": "primary",
+  "name": "Prime Minister of Canada",
+  "domain": "pm.gc.ca",
+  "country": "CA",
+  "regions": [
+   "ca"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "VH",
+  "owner_type": "official",
+  "owner": "Government of Canada",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://pm.gc.ca/rss.xml"
+ },
+ {
+  "id": "pm_gov_au",
+  "kind": "primary",
+  "name": "Prime Minister of Australia",
+  "domain": "pm.gov.au",
+  "country": "AU",
+  "regions": [
+   "au"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "VH",
+  "owner_type": "official",
+  "owner": "Australian government",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://pm.gov.au/rss.xml"
+ },
+ {
+  "id": "aph_gov_au",
+  "kind": "primary",
+  "name": "Australian Parliament",
+  "domain": "aph.gov.au",
+  "country": "AU",
+  "regions": [
+   "au"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "VH",
+  "owner_type": "official",
+  "owner": "Australian Parliament",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Aaph.gov.au+when%3A2d&hl=en-AU&gl=AU&ceid=AU:en"
+ },
+ {
+  "id": "pib_gov_in",
+  "kind": "primary",
+  "name": "PIB India",
+  "domain": "pib.gov.in",
+  "country": "IN",
+  "regions": [
+   "in"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "VH",
+  "owner_type": "official",
+  "owner": "Government of India",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Apib.gov.in+when%3A2d&hl=en-IN&gl=IN&ceid=IN:en"
+ },
+ {
+  "id": "rbi_org_in",
+  "kind": "primary",
+  "name": "Reserve Bank of India",
+  "domain": "rbi.org.in",
+  "country": "IN",
+  "regions": [
+   "in"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "VH",
+  "owner_type": "official",
+  "owner": "Government of India",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Arbi.org.in+when%3A2d&hl=en-IN&gl=IN&ceid=IN:en"
+ },
+ {
+  "id": "sci_gov_in",
+  "kind": "primary",
+  "name": "Supreme Court of India",
+  "domain": "sci.gov.in",
+  "country": "IN",
+  "regions": [
+   "in"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "VH",
+  "owner_type": "official",
+  "owner": "Government of India",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Asci.gov.in+when%3A2d&hl=en-IN&gl=IN&ceid=IN:en"
+ },
+ {
+  "id": "ec_europa_eu",
+  "kind": "primary",
+  "name": "European Commission",
+  "domain": "ec.europa.eu",
+  "country": "BE",
+  "regions": [
+   "eu",
+   "global"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "VH",
+  "owner_type": "official",
+  "owner": "European Union",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Aec.europa.eu+when%3A2d&hl=en-BE&gl=BE&ceid=BE:en"
+ },
+ {
+  "id": "europarl_europa_eu",
+  "kind": "primary",
+  "name": "European Parliament",
+  "domain": "europarl.europa.eu",
+  "country": "BE",
+  "regions": [
+   "eu"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "VH",
+  "owner_type": "official",
+  "owner": "European Union",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Aeuroparl.europa.eu+when%3A2d&hl=en-BE&gl=BE&ceid=BE:en"
+ },
+ {
+  "id": "ecb_europa_eu",
+  "kind": "primary",
+  "name": "European Central Bank",
+  "domain": "ecb.europa.eu",
+  "country": "DE",
+  "regions": [
+   "eu",
+   "global"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "VH",
+  "owner_type": "official",
+  "owner": "European Union",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.ecb.europa.eu/rss/press.html"
+ },
+ {
+  "id": "news_un_org",
+  "kind": "primary",
+  "name": "UN News",
+  "domain": "news.un.org",
+  "country": "US",
+  "regions": [
+   "global"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "VH",
+  "owner_type": "official",
+  "owner": "United Nations",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Anews.un.org+when%3A2d&hl=en-US&gl=US&ceid=US:en"
+ },
+ {
+  "id": "who_int",
+  "kind": "primary",
+  "name": "WHO",
+  "domain": "who.int",
+  "country": "CH",
+  "regions": [
+   "global"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "VH",
+  "owner_type": "official",
+  "owner": "World Health Organization",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Awho.int+when%3A2d&hl=en-CH&gl=CH&ceid=CH:en"
+ },
+ {
+  "id": "nato_int",
+  "kind": "primary",
+  "name": "NATO",
+  "domain": "nato.int",
+  "country": "BE",
+  "regions": [
+   "global",
+   "eu"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "VH",
+  "owner_type": "official",
+  "owner": "NATO",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Anato.int+when%3A2d&hl=en-BE&gl=BE&ceid=BE:en"
+ },
+ {
+  "id": "imf_org",
+  "kind": "primary",
+  "name": "IMF",
+  "domain": "imf.org",
+  "country": "US",
+  "regions": [
+   "global"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "VH",
+  "owner_type": "official",
+  "owner": "International Monetary Fund",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Aimf.org+when%3A2d&hl=en-US&gl=US&ceid=US:en"
+ },
+ {
+  "id": "worldbank_org",
+  "kind": "primary",
+  "name": "World Bank",
+  "domain": "worldbank.org",
+  "country": "US",
+  "regions": [
+   "global"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "VH",
+  "owner_type": "official",
+  "owner": "World Bank",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Aworldbank.org+when%3A2d&hl=en-US&gl=US&ceid=US:en"
+ },
+ {
+  "id": "icc_cpi_int",
+  "kind": "primary",
+  "name": "International Criminal Court",
+  "domain": "icc-cpi.int",
+  "country": "NL",
+  "regions": [
+   "global"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "VH",
+  "owner_type": "official",
+  "owner": "ICC",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://icc-cpi.int/rss.xml"
+ },
+ {
+  "id": "au_int",
+  "kind": "primary",
+  "name": "African Union",
+  "domain": "au.int",
+  "country": "ET",
+  "regions": [
+   "af"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "VH",
+  "owner_type": "official",
+  "owner": "African Union",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://au.int/rss.xml"
+ },
+ {
+  "id": "asean_org",
+  "kind": "primary",
+  "name": "ASEAN",
+  "domain": "asean.org",
+  "country": "ID",
+  "regions": [
+   "asia"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "VH",
+  "owner_type": "official",
+  "owner": "ASEAN",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://asean.org/feed"
+ },
+ {
+  "id": "bbc_com",
+  "kind": "news",
+  "name": "BBC News",
+  "domain": "bbc.com",
+  "country": "GB",
+  "regions": [
+   "uk",
+   "global"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "VH",
+  "owner_type": "public",
+  "owner": "BBC",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://feeds.bbci.co.uk/news/rss.xml"
+ },
+ {
+  "id": "bbc_com_news_world",
+  "kind": "news",
+  "name": "BBC World",
+  "domain": "bbc.com/news/world",
+  "country": "GB",
+  "regions": [
+   "global"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "VH",
+  "owner_type": "public",
+  "owner": "BBC",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+ },
+ {
+  "id": "theguardian_com",
+  "kind": "news",
+  "name": "The Guardian",
+  "domain": "theguardian.com",
+  "country": "GB",
+  "regions": [
+   "uk",
+   "global"
+  ],
+  "lang": "en",
+  "bias": "L",
+  "fact": "H",
+  "owner_type": "nonprofit",
+  "owner": "Scott Trust",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Atheguardian.com+when%3A2d&hl=en-GB&gl=GB&ceid=GB:en"
+ },
+ {
+  "id": "reuters_com",
+  "kind": "news",
+  "name": "Reuters",
+  "domain": "reuters.com",
+  "country": "GB",
+  "regions": [
+   "uk",
+   "us",
+   "global"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "VH",
+  "owner_type": "corporate",
+  "owner": "Thomson Reuters",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Areuters.com+when%3A2d&hl=en-GB&gl=GB&ceid=GB:en"
+ },
+ {
+  "id": "independent_co_uk",
+  "kind": "news",
+  "name": "The Independent",
+  "domain": "independent.co.uk",
+  "country": "GB",
+  "regions": [
+   "uk",
+   "global"
+  ],
+  "lang": "en",
+  "bias": "LL",
+  "fact": "H",
+  "owner_type": "billionaire",
+  "owner": "Evgeny Lebedev",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.independent.co.uk/news/rss"
+ },
+ {
+  "id": "telegraph_co_uk",
+  "kind": "news",
+  "name": "The Telegraph",
+  "domain": "telegraph.co.uk",
+  "country": "GB",
+  "regions": [
+   "uk"
+  ],
+  "lang": "en",
+  "bias": "R",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Telegraph Media Group",
+  "paywall": true,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Atelegraph.co.uk+when%3A2d&hl=en-GB&gl=GB&ceid=GB:en"
+ },
+ {
+  "id": "thetimes_com",
+  "kind": "news",
+  "name": "The Times",
+  "domain": "thetimes.com",
+  "country": "GB",
+  "regions": [
+   "uk"
+  ],
+  "lang": "en",
+  "bias": "LR",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "News Corp",
+  "paywall": true,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Athetimes.com+when%3A2d&hl=en-GB&gl=GB&ceid=GB:en"
+ },
+ {
+  "id": "ft_com",
+  "kind": "news",
+  "name": "Financial Times",
+  "domain": "ft.com",
+  "country": "GB",
+  "regions": [
+   "uk",
+   "global"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "VH",
+  "owner_type": "corporate",
+  "owner": "Nikkei",
+  "paywall": true,
+  "feed_type": "rss",
+  "feed_url": "https://ft.com/rss/"
+ },
+ {
+  "id": "economist_com",
+  "kind": "news",
+  "name": "The Economist",
+  "domain": "economist.com",
+  "country": "GB",
+  "regions": [
+   "uk",
+   "global"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "VH",
+  "owner_type": "corporate",
+  "owner": "The Economist Group",
+  "paywall": true,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Aeconomist.com+when%3A2d&hl=en-GB&gl=GB&ceid=GB:en"
+ },
+ {
+  "id": "dailymail_co_uk",
+  "kind": "news",
+  "name": "Daily Mail",
+  "domain": "dailymail.co.uk",
+  "country": "GB",
+  "regions": [
+   "uk"
+  ],
+  "lang": "en",
+  "bias": "R",
+  "fact": "M",
+  "owner_type": "billionaire",
+  "owner": "DMG Media (Rothermere family)",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.dailymail.com/home/index.rss"
+ },
+ {
+  "id": "thesun_co_uk",
+  "kind": "news",
+  "name": "The Sun",
+  "domain": "thesun.co.uk",
+  "country": "GB",
+  "regions": [
+   "uk"
+  ],
+  "lang": "en",
+  "bias": "R",
+  "fact": "M",
+  "owner_type": "corporate",
+  "owner": "News Corp",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Athesun.co.uk+when%3A2d&hl=en-GB&gl=GB&ceid=GB:en"
+ },
+ {
+  "id": "mirror_co_uk",
+  "kind": "news",
+  "name": "Daily Mirror",
+  "domain": "mirror.co.uk",
+  "country": "GB",
+  "regions": [
+   "uk"
+  ],
+  "lang": "en",
+  "bias": "L",
+  "fact": "M",
+  "owner_type": "corporate",
+  "owner": "Reach plc",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.mirror.co.uk/rss.xml"
+ },
+ {
+  "id": "express_co_uk",
+  "kind": "news",
+  "name": "Daily Express",
+  "domain": "express.co.uk",
+  "country": "GB",
+  "regions": [
+   "uk"
+  ],
+  "lang": "en",
+  "bias": "R",
+  "fact": "M",
+  "owner_type": "corporate",
+  "owner": "Reach plc",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Aexpress.co.uk+when%3A2d&hl=en-GB&gl=GB&ceid=GB:en"
+ },
+ {
+  "id": "dailystar_co_uk",
+  "kind": "news",
+  "name": "Daily Star",
+  "domain": "dailystar.co.uk",
+  "country": "GB",
+  "regions": [
+   "uk"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "M",
+  "owner_type": "corporate",
+  "owner": "Reach plc",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.dailystar.co.uk/rss.xml"
+ },
+ {
+  "id": "inews_co_uk",
+  "kind": "news",
+  "name": "The i Paper",
+  "domain": "inews.co.uk",
+  "country": "GB",
+  "regions": [
+   "uk"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "DMG Media",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://inews.co.uk/feed"
+ },
+ {
+  "id": "standard_co_uk",
+  "kind": "news",
+  "name": "Evening Standard",
+  "domain": "standard.co.uk",
+  "country": "GB",
+  "regions": [
+   "uk"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "H",
+  "owner_type": "billionaire",
+  "owner": "Evgeny Lebedev",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.standard.co.uk/rss"
+ },
+ {
+  "id": "news_sky_com",
+  "kind": "news",
+  "name": "Sky News",
+  "domain": "news.sky.com",
+  "country": "GB",
+  "regions": [
+   "uk",
+   "global"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "H",
+  "owner_type": "telecom",
+  "owner": "Comcast",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://feeds.skynews.com/feeds/rss/home.xml"
+ },
+ {
+  "id": "itv_com_news",
+  "kind": "news",
+  "name": "ITV News",
+  "domain": "itv.com/news",
+  "country": "GB",
+  "regions": [
+   "uk"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "ITV plc",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Aitv.com%2Fnews+when%3A2d&hl=en-GB&gl=GB&ceid=GB:en"
+ },
+ {
+  "id": "channel4_com_news",
+  "kind": "news",
+  "name": "Channel 4 News",
+  "domain": "channel4.com/news",
+  "country": "GB",
+  "regions": [
+   "uk"
+  ],
+  "lang": "en",
+  "bias": "LL",
+  "fact": "H",
+  "owner_type": "public",
+  "owner": "Channel Four Television Corporation",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.channel4.com/news/feed"
+ },
+ {
+  "id": "gbnews_com",
+  "kind": "news",
+  "name": "GB News",
+  "domain": "gbnews.com",
+  "country": "GB",
+  "regions": [
+   "uk"
+  ],
+  "lang": "en",
+  "bias": "R",
+  "fact": "M",
+  "owner_type": "billionaire",
+  "owner": "Paul Marshall",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Agbnews.com+when%3A2d&hl=en-GB&gl=GB&ceid=GB:en"
+ },
+ {
+  "id": "spectator_co_uk",
+  "kind": "news",
+  "name": "The Spectator",
+  "domain": "spectator.co.uk",
+  "country": "GB",
+  "regions": [
+   "uk"
+  ],
+  "lang": "en",
+  "bias": "R",
+  "fact": "H",
+  "owner_type": "billionaire",
+  "owner": "Paul Marshall",
+  "paywall": true,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Aspectator.co.uk+when%3A2d&hl=en-GB&gl=GB&ceid=GB:en"
+ },
+ {
+  "id": "unherd_com",
+  "kind": "news",
+  "name": "UnHerd",
+  "domain": "unherd.com",
+  "country": "GB",
+  "regions": [
+   "uk"
+  ],
+  "lang": "en",
+  "bias": "LR",
+  "fact": "H",
+  "owner_type": "billionaire",
+  "owner": "Paul Marshall",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://unherd.com/feed"
+ },
+ {
+  "id": "newstatesman_com",
+  "kind": "news",
+  "name": "New Statesman",
+  "domain": "newstatesman.com",
+  "country": "GB",
+  "regions": [
+   "uk"
+  ],
+  "lang": "en",
+  "bias": "L",
+  "fact": "H",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": true,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Anewstatesman.com+when%3A2d&hl=en-GB&gl=GB&ceid=GB:en"
+ },
+ {
+  "id": "prospectmagazine_co_uk",
+  "kind": "news",
+  "name": "Prospect",
+  "domain": "prospectmagazine.co.uk",
+  "country": "GB",
+  "regions": [
+   "uk"
+  ],
+  "lang": "en",
+  "bias": "LL",
+  "fact": "H",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": true,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Aprospectmagazine.co.uk+when%3A2d&hl=en-GB&gl=GB&ceid=GB:en"
+ },
+ {
+  "id": "morningstaronline_co_uk",
+  "kind": "news",
+  "name": "Morning Star",
+  "domain": "morningstaronline.co.uk",
+  "country": "GB",
+  "regions": [
+   "uk"
+  ],
+  "lang": "en",
+  "bias": "FL",
+  "fact": "M",
+  "owner_type": "cooperative",
+  "owner": "People's Press Printing Society",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://morningstaronline.co.uk/rss.xml"
+ },
+ {
+  "id": "novaramedia_com",
+  "kind": "news",
+  "name": "Novara Media",
+  "domain": "novaramedia.com",
+  "country": "GB",
+  "regions": [
+   "uk"
+  ],
+  "lang": "en",
+  "bias": "L",
+  "fact": "M",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://novaramedia.com/feed/"
+ },
+ {
+  "id": "thecanary_co",
+  "kind": "news",
+  "name": "The Canary",
+  "domain": "thecanary.co",
+  "country": "GB",
+  "regions": [
+   "uk"
+  ],
+  "lang": "en",
+  "bias": "FL",
+  "fact": "L",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.thecanary.co/feed/"
+ },
+ {
+  "id": "opendemocracy_net",
+  "kind": "news",
+  "name": "openDemocracy",
+  "domain": "opendemocracy.net",
+  "country": "GB",
+  "regions": [
+   "uk",
+   "global"
+  ],
+  "lang": "en",
+  "bias": "L",
+  "fact": "H",
+  "owner_type": "nonprofit",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.opendemocracy.net/rss/"
+ },
+ {
+  "id": "labourlist_org",
+  "kind": "news",
+  "name": "LabourList",
+  "domain": "labourlist.org",
+  "country": "GB",
+  "regions": [
+   "uk"
+  ],
+  "lang": "en",
+  "bias": "L",
+  "fact": "M",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Alabourlist.org+when%3A2d&hl=en-GB&gl=GB&ceid=GB:en"
+ },
+ {
+  "id": "spiked_online_com",
+  "kind": "news",
+  "name": "spiked",
+  "domain": "spiked-online.com",
+  "country": "GB",
+  "regions": [
+   "uk"
+  ],
+  "lang": "en",
+  "bias": "LR",
+  "fact": "M",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://spiked-online.com/feed"
+ },
+ {
+  "id": "conservativehome_com",
+  "kind": "news",
+  "name": "ConservativeHome",
+  "domain": "conservativehome.com",
+  "country": "GB",
+  "regions": [
+   "uk"
+  ],
+  "lang": "en",
+  "bias": "R",
+  "fact": "M",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://conservativehome.com/feed/"
+ },
+ {
+  "id": "order_order_com",
+  "kind": "news",
+  "name": "Guido Fawkes",
+  "domain": "order-order.com",
+  "country": "GB",
+  "regions": [
+   "uk"
+  ],
+  "lang": "en",
+  "bias": "R",
+  "fact": "M",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://order-order.com/feed/"
+ },
+ {
+  "id": "cityam_com",
+  "kind": "news",
+  "name": "City AM",
+  "domain": "cityam.com",
+  "country": "GB",
+  "regions": [
+   "uk"
+  ],
+  "lang": "en",
+  "bias": "LR",
+  "fact": "H",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.cityam.com/feed/"
+ },
+ {
+  "id": "politics_co_uk",
+  "kind": "news",
+  "name": "Politics.co.uk",
+  "domain": "politics.co.uk",
+  "country": "GB",
+  "regions": [
+   "uk"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "H",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.politics.co.uk/feed/"
+ },
+ {
+  "id": "private_eye_co_uk",
+  "kind": "news",
+  "name": "Private Eye",
+  "domain": "private-eye.co.uk",
+  "country": "GB",
+  "regions": [
+   "uk"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "H",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": true,
+  "feed_type": "rss",
+  "feed_url": "https://private-eye.co.uk/rss"
+ },
+ {
+  "id": "newscientist_com",
+  "kind": "news",
+  "name": "New Scientist",
+  "domain": "newscientist.com",
+  "country": "GB",
+  "regions": [
+   "uk",
+   "global"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Daily Mail and General Trust",
+  "paywall": true,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Anewscientist.com+when%3A2d&hl=en-GB&gl=GB&ceid=GB:en"
+ },
+ {
+  "id": "scotsman_com",
+  "kind": "news",
+  "name": "The Scotsman",
+  "domain": "scotsman.com",
+  "country": "GB",
+  "regions": [
+   "uk"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "National World",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.scotsman.com/rss"
+ },
+ {
+  "id": "heraldscotland_com",
+  "kind": "news",
+  "name": "The Herald",
+  "domain": "heraldscotland.com",
+  "country": "GB",
+  "regions": [
+   "uk"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Newsquest",
+  "paywall": true,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Aheraldscotland.com+when%3A2d&hl=en-GB&gl=GB&ceid=GB:en"
+ },
+ {
+  "id": "thenational_scot",
+  "kind": "news",
+  "name": "The National (Scotland)",
+  "domain": "thenational.scot",
+  "country": "GB",
+  "regions": [
+   "uk"
+  ],
+  "lang": "en",
+  "bias": "L",
+  "fact": "M",
+  "owner_type": "corporate",
+  "owner": "Newsquest",
+  "paywall": true,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Athenational.scot+when%3A2d&hl=en-GB&gl=GB&ceid=GB:en"
+ },
+ {
+  "id": "walesonline_co_uk",
+  "kind": "news",
+  "name": "WalesOnline",
+  "domain": "walesonline.co.uk",
+  "country": "GB",
+  "regions": [
+   "uk"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Reach plc",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.walesonline.co.uk/rss.xml"
+ },
+ {
+  "id": "belfasttelegraph_co_uk",
+  "kind": "news",
+  "name": "Belfast Telegraph",
+  "domain": "belfasttelegraph.co.uk",
+  "country": "GB",
+  "regions": [
+   "uk"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Mediahuis",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.belfasttelegraph.co.uk/rss"
+ },
+ {
+  "id": "manchestereveningnews_co_uk",
+  "kind": "news",
+  "name": "Manchester Evening News",
+  "domain": "manchestereveningnews.co.uk",
+  "country": "GB",
+  "regions": [
+   "uk"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Reach plc",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.manchestereveningnews.co.uk/rss.xml"
+ },
+ {
+  "id": "cbc_ca",
+  "kind": "news",
+  "name": "CBC News",
+  "domain": "cbc.ca",
+  "country": "CA",
+  "regions": [
+   "ca",
+   "global"
+  ],
+  "lang": "en",
+  "bias": "LL",
+  "fact": "VH",
+  "owner_type": "public",
+  "owner": "Canadian Broadcasting Corporation",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.cbc.ca/webfeed/rss/rss-topstories"
+ },
+ {
+  "id": "ctvnews_ca",
+  "kind": "news",
+  "name": "CTV News",
+  "domain": "ctvnews.ca",
+  "country": "CA",
+  "regions": [
+   "ca"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "H",
+  "owner_type": "telecom",
+  "owner": "Bell Media",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://ctvnews.ca/arc/outboundfeeds/rss/"
+ },
+ {
+  "id": "globalnews_ca",
+  "kind": "news",
+  "name": "Global News",
+  "domain": "globalnews.ca",
+  "country": "CA",
+  "regions": [
+   "ca"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Corus Entertainment",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://globalnews.ca/feed/"
+ },
+ {
+  "id": "cp24_com",
+  "kind": "news",
+  "name": "CP24",
+  "domain": "cp24.com",
+  "country": "CA",
+  "regions": [
+   "ca"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "H",
+  "owner_type": "telecom",
+  "owner": "Bell Media",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://cp24.com/arc/outboundfeeds/rss/"
+ },
+ {
+  "id": "theglobeandmail_com",
+  "kind": "news",
+  "name": "The Globe and Mail",
+  "domain": "theglobeandmail.com",
+  "country": "CA",
+  "regions": [
+   "ca"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "H",
+  "owner_type": "billionaire",
+  "owner": "Woodbridge (Thomson family)",
+  "paywall": true,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Atheglobeandmail.com+when%3A2d&hl=en-CA&gl=CA&ceid=CA:en"
+ },
+ {
+  "id": "nationalpost_com",
+  "kind": "news",
+  "name": "National Post",
+  "domain": "nationalpost.com",
+  "country": "CA",
+  "regions": [
+   "ca"
+  ],
+  "lang": "en",
+  "bias": "LR",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Postmedia",
+  "paywall": true,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Anationalpost.com+when%3A2d&hl=en-CA&gl=CA&ceid=CA:en"
+ },
+ {
+  "id": "thestar_com",
+  "kind": "news",
+  "name": "Toronto Star",
+  "domain": "thestar.com",
+  "country": "CA",
+  "regions": [
+   "ca"
+  ],
+  "lang": "en",
+  "bias": "LL",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Nordstar Capital",
+  "paywall": true,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Athestar.com+when%3A2d&hl=en-CA&gl=CA&ceid=CA:en"
+ },
+ {
+  "id": "torontosun_com",
+  "kind": "news",
+  "name": "Toronto Sun",
+  "domain": "torontosun.com",
+  "country": "CA",
+  "regions": [
+   "ca"
+  ],
+  "lang": "en",
+  "bias": "R",
+  "fact": "M",
+  "owner_type": "corporate",
+  "owner": "Postmedia",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://torontosun.com/feed"
+ },
+ {
+  "id": "ottawacitizen_com",
+  "kind": "news",
+  "name": "Ottawa Citizen",
+  "domain": "ottawacitizen.com",
+  "country": "CA",
+  "regions": [
+   "ca"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Postmedia",
+  "paywall": true,
+  "feed_type": "rss",
+  "feed_url": "https://ottawacitizen.com/feed"
+ },
+ {
+  "id": "montrealgazette_com",
+  "kind": "news",
+  "name": "Montreal Gazette",
+  "domain": "montrealgazette.com",
+  "country": "CA",
+  "regions": [
+   "ca"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Postmedia",
+  "paywall": true,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Amontrealgazette.com+when%3A2d&hl=en-CA&gl=CA&ceid=CA:en"
+ },
+ {
+  "id": "vancouversun_com",
+  "kind": "news",
+  "name": "Vancouver Sun",
+  "domain": "vancouversun.com",
+  "country": "CA",
+  "regions": [
+   "ca"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Postmedia",
+  "paywall": true,
+  "feed_type": "rss",
+  "feed_url": "https://vancouversun.com/feed"
+ },
+ {
+  "id": "calgaryherald_com",
+  "kind": "news",
+  "name": "Calgary Herald",
+  "domain": "calgaryherald.com",
+  "country": "CA",
+  "regions": [
+   "ca"
+  ],
+  "lang": "en",
+  "bias": "LR",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Postmedia",
+  "paywall": true,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Acalgaryherald.com+when%3A2d&hl=en-CA&gl=CA&ceid=CA:en"
+ },
+ {
+  "id": "macleans_ca",
+  "kind": "news",
+  "name": "Maclean's",
+  "domain": "macleans.ca",
+  "country": "CA",
+  "regions": [
+   "ca"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "St. Joseph Communications",
+  "paywall": true,
+  "feed_type": "rss",
+  "feed_url": "https://macleans.ca/feed"
+ },
+ {
+  "id": "thewalrus_ca",
+  "kind": "news",
+  "name": "The Walrus",
+  "domain": "thewalrus.ca",
+  "country": "CA",
+  "regions": [
+   "ca"
+  ],
+  "lang": "en",
+  "bias": "LL",
+  "fact": "H",
+  "owner_type": "nonprofit",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://thewalrus.ca/feed/"
+ },
+ {
+  "id": "thetyee_ca",
+  "kind": "news",
+  "name": "The Tyee",
+  "domain": "thetyee.ca",
+  "country": "CA",
+  "regions": [
+   "ca"
+  ],
+  "lang": "en",
+  "bias": "L",
+  "fact": "H",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Athetyee.ca+when%3A2d&hl=en-CA&gl=CA&ceid=CA:en"
+ },
+ {
+  "id": "nationalobserver_com",
+  "kind": "news",
+  "name": "Canada's National Observer",
+  "domain": "nationalobserver.com",
+  "country": "CA",
+  "regions": [
+   "ca"
+  ],
+  "lang": "en",
+  "bias": "L",
+  "fact": "H",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": true,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Anationalobserver.com+when%3A2d&hl=en-CA&gl=CA&ceid=CA:en"
+ },
+ {
+  "id": "thehub_ca",
+  "kind": "news",
+  "name": "The Hub",
+  "domain": "thehub.ca",
+  "country": "CA",
+  "regions": [
+   "ca"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "H",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://thehub.ca/feed"
+ },
+ {
+  "id": "westernstandard_news",
+  "kind": "news",
+  "name": "Western Standard",
+  "domain": "westernstandard.news",
+  "country": "CA",
+  "regions": [
+   "ca"
+  ],
+  "lang": "en",
+  "bias": "R",
+  "fact": "M",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Awesternstandard.news+when%3A2d&hl=en-CA&gl=CA&ceid=CA:en"
+ },
+ {
+  "id": "rebelnews_com",
+  "kind": "news",
+  "name": "Rebel News",
+  "domain": "rebelnews.com",
+  "country": "CA",
+  "regions": [
+   "ca"
+  ],
+  "lang": "en",
+  "bias": "FR",
+  "fact": "L",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Arebelnews.com+when%3A2d&hl=en-CA&gl=CA&ceid=CA:en"
+ },
+ {
+  "id": "ici_radio_canada_ca",
+  "kind": "news",
+  "name": "Radio-Canada",
+  "domain": "ici.radio-canada.ca",
+  "country": "CA",
+  "regions": [
+   "ca"
+  ],
+  "lang": "fr",
+  "bias": "C",
+  "fact": "VH",
+  "owner_type": "public",
+  "owner": "Canadian Broadcasting Corporation",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Aici.radio-canada.ca+when%3A2d&hl=fr-CA&gl=CA&ceid=CA:fr"
+ },
+ {
+  "id": "lapresse_ca",
+  "kind": "news",
+  "name": "La Presse",
+  "domain": "lapresse.ca",
+  "country": "CA",
+  "regions": [
+   "ca"
+  ],
+  "lang": "fr",
+  "bias": "C",
+  "fact": "H",
+  "owner_type": "nonprofit",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Alapresse.ca+when%3A2d&hl=fr-CA&gl=CA&ceid=CA:fr"
+ },
+ {
+  "id": "ledevoir_com",
+  "kind": "news",
+  "name": "Le Devoir",
+  "domain": "ledevoir.com",
+  "country": "CA",
+  "regions": [
+   "ca"
+  ],
+  "lang": "fr",
+  "bias": "LL",
+  "fact": "H",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": true,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Aledevoir.com+when%3A2d&hl=fr-CA&gl=CA&ceid=CA:fr"
+ },
+ {
+  "id": "journaldemontreal_com",
+  "kind": "news",
+  "name": "Journal de Montreal",
+  "domain": "journaldemontreal.com",
+  "country": "CA",
+  "regions": [
+   "ca"
+  ],
+  "lang": "fr",
+  "bias": "LR",
+  "fact": "M",
+  "owner_type": "corporate",
+  "owner": "Quebecor",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://journaldemontreal.com/rss.xml"
+ },
+ {
+  "id": "nytimes_com",
+  "kind": "news",
+  "name": "The New York Times",
+  "domain": "nytimes.com",
+  "country": "US",
+  "regions": [
+   "us",
+   "global"
+  ],
+  "lang": "en",
+  "bias": "LL",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "The New York Times Company",
+  "paywall": true,
+  "feed_type": "rss",
+  "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+ },
+ {
+  "id": "washingtonpost_com",
+  "kind": "news",
+  "name": "The Washington Post",
+  "domain": "washingtonpost.com",
+  "country": "US",
+  "regions": [
+   "us",
+   "global"
+  ],
+  "lang": "en",
+  "bias": "LL",
+  "fact": "H",
+  "owner_type": "billionaire",
+  "owner": "Nash Holdings (Jeff Bezos)",
+  "paywall": true,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Awashingtonpost.com+when%3A2d&hl=en-US&gl=US&ceid=US:en"
+ },
+ {
+  "id": "wsj_com",
+  "kind": "news",
+  "name": "The Wall Street Journal",
+  "domain": "wsj.com",
+  "country": "US",
+  "regions": [
+   "us",
+   "global"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "VH",
+  "owner_type": "corporate",
+  "owner": "News Corp",
+  "paywall": true,
+  "feed_type": "rss",
+  "feed_url": "https://feeds.a.dj.com/rss/RSSWorldNews.xml"
+ },
+ {
+  "id": "usatoday_com",
+  "kind": "news",
+  "name": "USA Today",
+  "domain": "usatoday.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "LL",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Gannett",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Ausatoday.com+when%3A2d&hl=en-US&gl=US&ceid=US:en"
+ },
+ {
+  "id": "cnn_com",
+  "kind": "news",
+  "name": "CNN",
+  "domain": "cnn.com",
+  "country": "US",
+  "regions": [
+   "us",
+   "global"
+  ],
+  "lang": "en",
+  "bias": "LL",
+  "fact": "M",
+  "owner_type": "conglomerate",
+  "owner": "Warner Bros. Discovery",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Acnn.com+when%3A2d&hl=en-US&gl=US&ceid=US:en"
+ },
+ {
+  "id": "foxnews_com",
+  "kind": "news",
+  "name": "Fox News",
+  "domain": "foxnews.com",
+  "country": "US",
+  "regions": [
+   "us",
+   "global"
+  ],
+  "lang": "en",
+  "bias": "R",
+  "fact": "M",
+  "owner_type": "corporate",
+  "owner": "Fox Corporation",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://moxie.foxnews.com/google-publisher/latest.xml"
+ },
+ {
+  "id": "msnbc_com",
+  "kind": "news",
+  "name": "MS NOW (MSNBC)",
+  "domain": "msnbc.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "L",
+  "fact": "M",
+  "owner_type": "corporate",
+  "owner": "Versant Media",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.ms.now/feed"
+ },
+ {
+  "id": "nbcnews_com",
+  "kind": "news",
+  "name": "NBC News",
+  "domain": "nbcnews.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "LL",
+  "fact": "H",
+  "owner_type": "telecom",
+  "owner": "Comcast",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://nbcnews.com/feed"
+ },
+ {
+  "id": "abcnews_go_com",
+  "kind": "news",
+  "name": "ABC News",
+  "domain": "abcnews.go.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "LL",
+  "fact": "H",
+  "owner_type": "conglomerate",
+  "owner": "The Walt Disney Company",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://abcnews.go.com/abcnews/topstories"
+ },
+ {
+  "id": "cbsnews_com",
+  "kind": "news",
+  "name": "CBS News",
+  "domain": "cbsnews.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "LL",
+  "fact": "H",
+  "owner_type": "conglomerate",
+  "owner": "Paramount Skydance",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.cbsnews.com/latest/rss/main"
+ },
+ {
+  "id": "npr_org",
+  "kind": "news",
+  "name": "NPR",
+  "domain": "npr.org",
+  "country": "US",
+  "regions": [
+   "us",
+   "global"
+  ],
+  "lang": "en",
+  "bias": "LL",
+  "fact": "VH",
+  "owner_type": "public",
+  "owner": "National Public Radio",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://feeds.npr.org/1001/rss.xml"
+ },
+ {
+  "id": "pbs_org_newshour",
+  "kind": "news",
+  "name": "PBS NewsHour",
+  "domain": "pbs.org/newshour",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "VH",
+  "owner_type": "nonprofit",
+  "owner": "WETA",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.pbs.org/newshour/feeds/rss/headlines"
+ },
+ {
+  "id": "apnews_com",
+  "kind": "news",
+  "name": "Associated Press",
+  "domain": "apnews.com",
+  "country": "US",
+  "regions": [
+   "us",
+   "global"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "VH",
+  "owner_type": "cooperative",
+  "owner": "Associated Press",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Aapnews.com+when%3A2d&hl=en-US&gl=US&ceid=US:en"
+ },
+ {
+  "id": "bloomberg_com",
+  "kind": "news",
+  "name": "Bloomberg",
+  "domain": "bloomberg.com",
+  "country": "US",
+  "regions": [
+   "us",
+   "global"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "VH",
+  "owner_type": "billionaire",
+  "owner": "Michael Bloomberg",
+  "paywall": true,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Abloomberg.com+when%3A2d&hl=en-US&gl=US&ceid=US:en"
+ },
+ {
+  "id": "axios_com",
+  "kind": "news",
+  "name": "Axios",
+  "domain": "axios.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "VH",
+  "owner_type": "corporate",
+  "owner": "Cox Enterprises",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Aaxios.com+when%3A2d&hl=en-US&gl=US&ceid=US:en"
+ },
+ {
+  "id": "politico_com",
+  "kind": "news",
+  "name": "Politico",
+  "domain": "politico.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "LL",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Axel Springer",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://rss.politico.com/politics-news.xml"
+ },
+ {
+  "id": "thehill_com",
+  "kind": "news",
+  "name": "The Hill",
+  "domain": "thehill.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Nexstar Media Group",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://thehill.com/feed"
+ },
+ {
+  "id": "newsnationnow_com",
+  "kind": "news",
+  "name": "NewsNation",
+  "domain": "newsnationnow.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Nexstar Media Group",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://newsnationnow.com/feed"
+ },
+ {
+  "id": "newsweek_com",
+  "kind": "news",
+  "name": "Newsweek",
+  "domain": "newsweek.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "M",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Anewsweek.com+when%3A2d&hl=en-US&gl=US&ceid=US:en"
+ },
+ {
+  "id": "time_com",
+  "kind": "news",
+  "name": "TIME",
+  "domain": "time.com",
+  "country": "US",
+  "regions": [
+   "us",
+   "global"
+  ],
+  "lang": "en",
+  "bias": "LL",
+  "fact": "H",
+  "owner_type": "billionaire",
+  "owner": "Marc Benioff",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://time.com/feed"
+ },
+ {
+  "id": "upi_com",
+  "kind": "news",
+  "name": "UPI",
+  "domain": "upi.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "News World Communications",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://rss.upi.com/news/news.rss"
+ },
+ {
+  "id": "semafor_com",
+  "kind": "news",
+  "name": "Semafor",
+  "domain": "semafor.com",
+  "country": "US",
+  "regions": [
+   "us",
+   "global"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "H",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://semafor.com/rss.xml"
+ },
+ {
+  "id": "c_span_org",
+  "kind": "news",
+  "name": "C-SPAN",
+  "domain": "c-span.org",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "VH",
+  "owner_type": "nonprofit",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Ac-span.org+when%3A2d&hl=en-US&gl=US&ceid=US:en"
+ },
+ {
+  "id": "news_yahoo_com",
+  "kind": "news",
+  "name": "Yahoo News",
+  "domain": "news.yahoo.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "LL",
+  "fact": "M",
+  "owner_type": "private_equity",
+  "owner": "Apollo Global Management",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://news.yahoo.com/rss"
+ },
+ {
+  "id": "csmonitor_com",
+  "kind": "news",
+  "name": "Christian Science Monitor",
+  "domain": "csmonitor.com",
+  "country": "US",
+  "regions": [
+   "us",
+   "global"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "VH",
+  "owner_type": "nonprofit",
+  "owner": "Church of Christ Scientist",
+  "paywall": true,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Acsmonitor.com+when%3A2d&hl=en-US&gl=US&ceid=US:en"
+ },
+ {
+  "id": "propublica_org",
+  "kind": "news",
+  "name": "ProPublica",
+  "domain": "propublica.org",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "LL",
+  "fact": "VH",
+  "owner_type": "nonprofit",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.propublica.org/feeds/propublica/main"
+ },
+ {
+  "id": "theatlantic_com",
+  "kind": "news",
+  "name": "The Atlantic",
+  "domain": "theatlantic.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "L",
+  "fact": "H",
+  "owner_type": "billionaire",
+  "owner": "Emerson Collective (Laurene Powell Jobs)",
+  "paywall": true,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Atheatlantic.com+when%3A2d&hl=en-US&gl=US&ceid=US:en"
+ },
+ {
+  "id": "newyorker_com",
+  "kind": "news",
+  "name": "The New Yorker",
+  "domain": "newyorker.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "L",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Conde Nast",
+  "paywall": true,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Anewyorker.com+when%3A2d&hl=en-US&gl=US&ceid=US:en"
+ },
+ {
+  "id": "vox_com",
+  "kind": "news",
+  "name": "Vox",
+  "domain": "vox.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "L",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Vox Media",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.vox.com/rss/index.xml"
+ },
+ {
+  "id": "huffpost_com",
+  "kind": "news",
+  "name": "HuffPost",
+  "domain": "huffpost.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "L",
+  "fact": "M",
+  "owner_type": "corporate",
+  "owner": "BuzzFeed Inc.",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Ahuffpost.com+when%3A2d&hl=en-US&gl=US&ceid=US:en"
+ },
+ {
+  "id": "motherjones_com",
+  "kind": "news",
+  "name": "Mother Jones",
+  "domain": "motherjones.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "L",
+  "fact": "H",
+  "owner_type": "nonprofit",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.motherjones.com/feed/"
+ },
+ {
+  "id": "thenation_com",
+  "kind": "news",
+  "name": "The Nation",
+  "domain": "thenation.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "L",
+  "fact": "M",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Athenation.com+when%3A2d&hl=en-US&gl=US&ceid=US:en"
+ },
+ {
+  "id": "slate_com",
+  "kind": "news",
+  "name": "Slate",
+  "domain": "slate.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "L",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Graham Holdings",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://slate.com/feeds/all.rss"
+ },
+ {
+  "id": "theintercept_com",
+  "kind": "news",
+  "name": "The Intercept",
+  "domain": "theintercept.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "L",
+  "fact": "M",
+  "owner_type": "nonprofit",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://theintercept.com/feed"
+ },
+ {
+  "id": "democracynow_org",
+  "kind": "news",
+  "name": "Democracy Now",
+  "domain": "democracynow.org",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "FL",
+  "fact": "M",
+  "owner_type": "nonprofit",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Ademocracynow.org+when%3A2d&hl=en-US&gl=US&ceid=US:en"
+ },
+ {
+  "id": "salon_com",
+  "kind": "news",
+  "name": "Salon",
+  "domain": "salon.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "L",
+  "fact": "M",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://salon.com/feed"
+ },
+ {
+  "id": "thedailybeast_com",
+  "kind": "news",
+  "name": "The Daily Beast",
+  "domain": "thedailybeast.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "L",
+  "fact": "M",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://thedailybeast.com/arc/outboundfeeds/rss/"
+ },
+ {
+  "id": "rawstory_com",
+  "kind": "news",
+  "name": "Raw Story",
+  "domain": "rawstory.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "L",
+  "fact": "M",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.rawstory.com/feeds/feed.rss"
+ },
+ {
+  "id": "newrepublic_com",
+  "kind": "news",
+  "name": "The New Republic",
+  "domain": "newrepublic.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "L",
+  "fact": "H",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": true,
+  "feed_type": "rss",
+  "feed_url": "https://newrepublic.com/rss.xml"
+ },
+ {
+  "id": "jacobin_com",
+  "kind": "news",
+  "name": "Jacobin",
+  "domain": "jacobin.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "FL",
+  "fact": "M",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://jacobin.com/feed"
+ },
+ {
+  "id": "commondreams_org",
+  "kind": "news",
+  "name": "Common Dreams",
+  "domain": "commondreams.org",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "FL",
+  "fact": "M",
+  "owner_type": "nonprofit",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.commondreams.org/feeds/feed.rss"
+ },
+ {
+  "id": "alternet_org",
+  "kind": "news",
+  "name": "AlterNet",
+  "domain": "alternet.org",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "L",
+  "fact": "M",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.alternet.org/feeds/feed.rss"
+ },
+ {
+  "id": "truthout_org",
+  "kind": "news",
+  "name": "Truthout",
+  "domain": "truthout.org",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "FL",
+  "fact": "M",
+  "owner_type": "nonprofit",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://truthout.org/feed/?withoutcomments=1"
+ },
+ {
+  "id": "thebulwark_com",
+  "kind": "news",
+  "name": "The Bulwark",
+  "domain": "thebulwark.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "LL",
+  "fact": "H",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.thebulwark.com/feed"
+ },
+ {
+  "id": "mediaite_com",
+  "kind": "news",
+  "name": "Mediaite",
+  "domain": "mediaite.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "LL",
+  "fact": "M",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://mediaite.com/feed"
+ },
+ {
+  "id": "nationalreview_com",
+  "kind": "news",
+  "name": "National Review",
+  "domain": "nationalreview.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "R",
+  "fact": "H",
+  "owner_type": "independent",
+  "owner": "National Review Inc.",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.nationalreview.com/feed/"
+ },
+ {
+  "id": "washingtonexaminer_com",
+  "kind": "news",
+  "name": "Washington Examiner",
+  "domain": "washingtonexaminer.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "R",
+  "fact": "M",
+  "owner_type": "billionaire",
+  "owner": "Clarity Media (Philip Anschutz)",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Awashingtonexaminer.com+when%3A2d&hl=en-US&gl=US&ceid=US:en"
+ },
+ {
+  "id": "nypost_com",
+  "kind": "news",
+  "name": "New York Post",
+  "domain": "nypost.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "LR",
+  "fact": "M",
+  "owner_type": "corporate",
+  "owner": "News Corp",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://nypost.com/feed/"
+ },
+ {
+  "id": "dailywire_com",
+  "kind": "news",
+  "name": "The Daily Wire",
+  "domain": "dailywire.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "R",
+  "fact": "M",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Adailywire.com+when%3A2d&hl=en-US&gl=US&ceid=US:en"
+ },
+ {
+  "id": "breitbart_com",
+  "kind": "news",
+  "name": "Breitbart",
+  "domain": "breitbart.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "FR",
+  "fact": "L",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://feeds.feedburner.com/breitbart"
+ },
+ {
+  "id": "newsmax_com",
+  "kind": "news",
+  "name": "Newsmax",
+  "domain": "newsmax.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "FR",
+  "fact": "M",
+  "owner_type": "corporate",
+  "owner": "Newsmax Media",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Anewsmax.com+when%3A2d&hl=en-US&gl=US&ceid=US:en"
+ },
+ {
+  "id": "thefederalist_com",
+  "kind": "news",
+  "name": "The Federalist",
+  "domain": "thefederalist.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "R",
+  "fact": "M",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://thefederalist.com/feed"
+ },
+ {
+  "id": "dailycaller_com",
+  "kind": "news",
+  "name": "The Daily Caller",
+  "domain": "dailycaller.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "R",
+  "fact": "M",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://api.dailycaller.com/?feed=full&key=abad8678eeda58de4efcc7e9a704d008"
+ },
+ {
+  "id": "townhall_com",
+  "kind": "news",
+  "name": "Townhall",
+  "domain": "townhall.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "R",
+  "fact": "M",
+  "owner_type": "corporate",
+  "owner": "Salem Media Group",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://townhall.com/feed"
+ },
+ {
+  "id": "pjmedia_com",
+  "kind": "news",
+  "name": "PJ Media",
+  "domain": "pjmedia.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "R",
+  "fact": "M",
+  "owner_type": "corporate",
+  "owner": "Salem Media Group",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://pjmedia.com/feed"
+ },
+ {
+  "id": "redstate_com",
+  "kind": "news",
+  "name": "RedState",
+  "domain": "redstate.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "R",
+  "fact": "M",
+  "owner_type": "corporate",
+  "owner": "Salem Media Group",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Aredstate.com+when%3A2d&hl=en-US&gl=US&ceid=US:en"
+ },
+ {
+  "id": "foxbusiness_com",
+  "kind": "news",
+  "name": "Fox Business",
+  "domain": "foxbusiness.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "R",
+  "fact": "M",
+  "owner_type": "corporate",
+  "owner": "Fox Corporation",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://moxie.foxbusiness.com/google-publisher/latest.xml"
+ },
+ {
+  "id": "theblaze_com",
+  "kind": "news",
+  "name": "TheBlaze",
+  "domain": "theblaze.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "R",
+  "fact": "M",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.theblaze.com/feeds/feed.rss"
+ },
+ {
+  "id": "washingtontimes_com",
+  "kind": "news",
+  "name": "The Washington Times",
+  "domain": "washingtontimes.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "R",
+  "fact": "M",
+  "owner_type": "corporate",
+  "owner": "Operations Holdings",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Awashingtontimes.com+when%3A2d&hl=en-US&gl=US&ceid=US:en"
+ },
+ {
+  "id": "freebeacon_com",
+  "kind": "news",
+  "name": "Washington Free Beacon",
+  "domain": "freebeacon.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "R",
+  "fact": "M",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://freebeacon.com/feed/"
+ },
+ {
+  "id": "theepochtimes_com",
+  "kind": "news",
+  "name": "The Epoch Times",
+  "domain": "theepochtimes.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "FR",
+  "fact": "L",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": true,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Atheepochtimes.com+when%3A2d&hl=en-US&gl=US&ceid=US:en"
+ },
+ {
+  "id": "oann_com",
+  "kind": "news",
+  "name": "One America News",
+  "domain": "oann.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "FR",
+  "fact": "VL",
+  "owner_type": "independent",
+  "owner": "Herring Networks",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.oann.com/feed/"
+ },
+ {
+  "id": "thegatewaypundit_com",
+  "kind": "news",
+  "name": "The Gateway Pundit",
+  "domain": "thegatewaypundit.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "FR",
+  "fact": "VL",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.thegatewaypundit.com/feed/"
+ },
+ {
+  "id": "justthenews_com",
+  "kind": "news",
+  "name": "Just the News",
+  "domain": "justthenews.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "R",
+  "fact": "M",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://justthenews.com/rss.xml"
+ },
+ {
+  "id": "reason_com",
+  "kind": "news",
+  "name": "Reason",
+  "domain": "reason.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "LR",
+  "fact": "H",
+  "owner_type": "nonprofit",
+  "owner": "Reason Foundation",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://reason.com/feed/"
+ },
+ {
+  "id": "thedispatch_com",
+  "kind": "news",
+  "name": "The Dispatch",
+  "domain": "thedispatch.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "LR",
+  "fact": "H",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": true,
+  "feed_type": "rss",
+  "feed_url": "https://thedispatch.com/feed"
+ },
+ {
+  "id": "thefp_com",
+  "kind": "news",
+  "name": "The Free Press",
+  "domain": "thefp.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "LR",
+  "fact": "H",
+  "owner_type": "conglomerate",
+  "owner": "Paramount Skydance",
+  "paywall": true,
+  "feed_type": "rss",
+  "feed_url": "https://www.thefp.com/feed"
+ },
+ {
+  "id": "realclearpolitics_com",
+  "kind": "news",
+  "name": "RealClearPolitics",
+  "domain": "realclearpolitics.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "LR",
+  "fact": "M",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://realclearpolitics.com/index.xml"
+ },
+ {
+  "id": "forbes_com",
+  "kind": "news",
+  "name": "Forbes",
+  "domain": "forbes.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "H",
+  "owner_type": "private_equity",
+  "owner": "Integrated Whale Media",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Aforbes.com+when%3A2d&hl=en-US&gl=US&ceid=US:en"
+ },
+ {
+  "id": "businessinsider_com",
+  "kind": "news",
+  "name": "Business Insider",
+  "domain": "businessinsider.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "LL",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Axel Springer",
+  "paywall": true,
+  "feed_type": "rss",
+  "feed_url": "https://feeds.businessinsider.com/custom/all"
+ },
+ {
+  "id": "cnbc_com",
+  "kind": "news",
+  "name": "CNBC",
+  "domain": "cnbc.com",
+  "country": "US",
+  "regions": [
+   "us",
+   "global"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Versant Media",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.cnbc.com/id/100003114/device/rss/rss.html"
+ },
+ {
+  "id": "marketwatch_com",
+  "kind": "news",
+  "name": "MarketWatch",
+  "domain": "marketwatch.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "News Corp",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Amarketwatch.com+when%3A2d&hl=en-US&gl=US&ceid=US:en"
+ },
+ {
+  "id": "fortune_com",
+  "kind": "news",
+  "name": "Fortune",
+  "domain": "fortune.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "H",
+  "owner_type": "billionaire",
+  "owner": "Chatchaval Jiaravanon",
+  "paywall": true,
+  "feed_type": "rss",
+  "feed_url": "https://fortune.com/feed"
+ },
+ {
+  "id": "latimes_com",
+  "kind": "news",
+  "name": "Los Angeles Times",
+  "domain": "latimes.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "LL",
+  "fact": "H",
+  "owner_type": "billionaire",
+  "owner": "Patrick Soon-Shiong",
+  "paywall": true,
+  "feed_type": "rss",
+  "feed_url": "https://www.latimes.com/index.rss"
+ },
+ {
+  "id": "chicagotribune_com",
+  "kind": "news",
+  "name": "Chicago Tribune",
+  "domain": "chicagotribune.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "H",
+  "owner_type": "private_equity",
+  "owner": "Alden Global Capital",
+  "paywall": true,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Achicagotribune.com+when%3A2d&hl=en-US&gl=US&ceid=US:en"
+ },
+ {
+  "id": "bostonglobe_com",
+  "kind": "news",
+  "name": "The Boston Globe",
+  "domain": "bostonglobe.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "LL",
+  "fact": "H",
+  "owner_type": "billionaire",
+  "owner": "John Henry",
+  "paywall": true,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Abostonglobe.com+when%3A2d&hl=en-US&gl=US&ceid=US:en"
+ },
+ {
+  "id": "sfchronicle_com",
+  "kind": "news",
+  "name": "San Francisco Chronicle",
+  "domain": "sfchronicle.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "LL",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Hearst",
+  "paywall": true,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Asfchronicle.com+when%3A2d&hl=en-US&gl=US&ceid=US:en"
+ },
+ {
+  "id": "houstonchronicle_com",
+  "kind": "news",
+  "name": "Houston Chronicle",
+  "domain": "houstonchronicle.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "LL",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Hearst",
+  "paywall": true,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Ahoustonchronicle.com+when%3A2d&hl=en-US&gl=US&ceid=US:en"
+ },
+ {
+  "id": "miamiherald_com",
+  "kind": "news",
+  "name": "Miami Herald",
+  "domain": "miamiherald.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "LL",
+  "fact": "H",
+  "owner_type": "private_equity",
+  "owner": "McClatchy",
+  "paywall": true,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Amiamiherald.com+when%3A2d&hl=en-US&gl=US&ceid=US:en"
+ },
+ {
+  "id": "startribune_com",
+  "kind": "news",
+  "name": "Star Tribune",
+  "domain": "startribune.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "LL",
+  "fact": "H",
+  "owner_type": "billionaire",
+  "owner": "Glen Taylor",
+  "paywall": true,
+  "feed_type": "rss",
+  "feed_url": "https://startribune.com/rss"
+ },
+ {
+  "id": "wired_com",
+  "kind": "news",
+  "name": "Wired",
+  "domain": "wired.com",
+  "country": "US",
+  "regions": [
+   "us",
+   "global"
+  ],
+  "lang": "en",
+  "bias": "LL",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Conde Nast",
+  "paywall": true,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Awired.com+when%3A2d&hl=en-US&gl=US&ceid=US:en"
+ },
+ {
+  "id": "theverge_com",
+  "kind": "news",
+  "name": "The Verge",
+  "domain": "theverge.com",
+  "country": "US",
+  "regions": [
+   "us",
+   "global"
+  ],
+  "lang": "en",
+  "bias": "LL",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Vox Media",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.theverge.com/rss/index.xml"
+ },
+ {
+  "id": "arstechnica_com",
+  "kind": "news",
+  "name": "Ars Technica",
+  "domain": "arstechnica.com",
+  "country": "US",
+  "regions": [
+   "us",
+   "global"
+  ],
+  "lang": "en",
+  "bias": "LL",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Conde Nast",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://arstechnica.com/feed"
+ },
+ {
+  "id": "techcrunch_com",
+  "kind": "news",
+  "name": "TechCrunch",
+  "domain": "techcrunch.com",
+  "country": "US",
+  "regions": [
+   "us",
+   "global"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "H",
+  "owner_type": "private_equity",
+  "owner": "Regent",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://techcrunch.com/feed/"
+ },
+ {
+  "id": "scientificamerican_com",
+  "kind": "news",
+  "name": "Scientific American",
+  "domain": "scientificamerican.com",
+  "country": "US",
+  "regions": [
+   "us",
+   "global"
+  ],
+  "lang": "en",
+  "bias": "LL",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Springer Nature",
+  "paywall": true,
+  "feed_type": "rss",
+  "feed_url": "https://www.scientificamerican.com/platform/syndication/rss/"
+ },
+ {
+  "id": "espn_com",
+  "kind": "news",
+  "name": "ESPN",
+  "domain": "espn.com",
+  "country": "US",
+  "regions": [
+   "us"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "H",
+  "owner_type": "conglomerate",
+  "owner": "The Walt Disney Company",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Aespn.com+when%3A2d&hl=en-US&gl=US&ceid=US:en"
+ },
+ {
+  "id": "foreignpolicy_com",
+  "kind": "news",
+  "name": "Foreign Policy",
+  "domain": "foreignpolicy.com",
+  "country": "US",
+  "regions": [
+   "us",
+   "global"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Graham Holdings",
+  "paywall": true,
+  "feed_type": "rss",
+  "feed_url": "https://foreignpolicy.com/feed"
+ },
+ {
+  "id": "afp_com",
+  "kind": "news",
+  "name": "AFP",
+  "domain": "afp.com",
+  "country": "FR",
+  "regions": [
+   "global",
+   "eu"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "VH",
+  "owner_type": "public",
+  "owner": "Agence France-Presse",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Aafp.com+when%3A2d&hl=en-FR&gl=FR&ceid=FR:en"
+ },
+ {
+  "id": "france24_com",
+  "kind": "news",
+  "name": "France 24",
+  "domain": "france24.com",
+  "country": "FR",
+  "regions": [
+   "eu",
+   "global",
+   "af"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "public",
+  "owner": "France Medias Monde",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.france24.com/en/rss"
+ },
+ {
+  "id": "dw_com",
+  "kind": "news",
+  "name": "Deutsche Welle",
+  "domain": "dw.com",
+  "country": "DE",
+  "regions": [
+   "eu",
+   "global"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "VH",
+  "owner_type": "public",
+  "owner": "Deutsche Welle",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://rss.dw.com/rdf/rss-en-all"
+ },
+ {
+  "id": "euronews_com",
+  "kind": "news",
+  "name": "Euronews",
+  "domain": "euronews.com",
+  "country": "FR",
+  "regions": [
+   "eu",
+   "global"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Alpac Capital",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Aeuronews.com+when%3A2d&hl=en-FR&gl=FR&ceid=FR:en"
+ },
+ {
+  "id": "politico_eu",
+  "kind": "news",
+  "name": "Politico Europe",
+  "domain": "politico.eu",
+  "country": "BE",
+  "regions": [
+   "eu"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Axel Springer",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.politico.eu/feed/"
+ },
+ {
+  "id": "euobserver_com",
+  "kind": "news",
+  "name": "EUobserver",
+  "domain": "euobserver.com",
+  "country": "BE",
+  "regions": [
+   "eu"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": true,
+  "feed_type": "rss",
+  "feed_url": "https://euobserver.com/feed/"
+ },
+ {
+  "id": "rte_ie",
+  "kind": "news",
+  "name": "RTE News",
+  "domain": "rte.ie",
+  "country": "IE",
+  "regions": [
+   "eu"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "public",
+  "owner": "RTE",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.rte.ie/feeds/rss/?index=/news/"
+ },
+ {
+  "id": "irishtimes_com",
+  "kind": "news",
+  "name": "The Irish Times",
+  "domain": "irishtimes.com",
+  "country": "IE",
+  "regions": [
+   "eu"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "nonprofit",
+  "owner": "The Irish Times Trust",
+  "paywall": true,
+  "feed_type": "rss",
+  "feed_url": "https://irishtimes.com/arc/outboundfeeds/rss/"
+ },
+ {
+  "id": "independent_ie",
+  "kind": "news",
+  "name": "Irish Independent",
+  "domain": "independent.ie",
+  "country": "IE",
+  "regions": [
+   "eu"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Mediahuis",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://independent.ie/rss"
+ },
+ {
+  "id": "thejournal_ie",
+  "kind": "news",
+  "name": "TheJournal.ie",
+  "domain": "thejournal.ie",
+  "country": "IE",
+  "regions": [
+   "eu"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.thejournal.ie/feed/"
+ },
+ {
+  "id": "lemonde_fr",
+  "kind": "news",
+  "name": "Le Monde",
+  "domain": "lemonde.fr",
+  "country": "FR",
+  "regions": [
+   "eu"
+  ],
+  "lang": "fr",
+  "bias": "-",
+  "fact": "VH",
+  "owner_type": "billionaire",
+  "owner": "Le Monde Group",
+  "paywall": true,
+  "feed_type": "rss",
+  "feed_url": "https://www.lemonde.fr/en/rss/une.xml"
+ },
+ {
+  "id": "lefigaro_fr",
+  "kind": "news",
+  "name": "Le Figaro",
+  "domain": "lefigaro.fr",
+  "country": "FR",
+  "regions": [
+   "eu"
+  ],
+  "lang": "fr",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "billionaire",
+  "owner": "Dassault Group",
+  "paywall": true,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Alefigaro.fr+when%3A2d&hl=fr-FR&gl=FR&ceid=FR:fr"
+ },
+ {
+  "id": "liberation_fr",
+  "kind": "news",
+  "name": "Liberation",
+  "domain": "liberation.fr",
+  "country": "FR",
+  "regions": [
+   "eu"
+  ],
+  "lang": "fr",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "nonprofit",
+  "owner": "",
+  "paywall": true,
+  "feed_type": "rss",
+  "feed_url": "https://liberation.fr/arc/outboundfeeds/rss/"
+ },
+ {
+  "id": "spiegel_de",
+  "kind": "news",
+  "name": "Der Spiegel",
+  "domain": "spiegel.de",
+  "country": "DE",
+  "regions": [
+   "eu"
+  ],
+  "lang": "de",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Spiegel Group",
+  "paywall": true,
+  "feed_type": "rss",
+  "feed_url": "https://www.spiegel.de/schlagzeilen/index.rss"
+ },
+ {
+  "id": "zeit_de",
+  "kind": "news",
+  "name": "Die Zeit",
+  "domain": "zeit.de",
+  "country": "DE",
+  "regions": [
+   "eu"
+  ],
+  "lang": "de",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Holtzbrinck",
+  "paywall": true,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Azeit.de+when%3A2d&hl=de-DE&gl=DE&ceid=DE:de"
+ },
+ {
+  "id": "faz_net",
+  "kind": "news",
+  "name": "Frankfurter Allgemeine",
+  "domain": "faz.net",
+  "country": "DE",
+  "regions": [
+   "eu"
+  ],
+  "lang": "de",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "nonprofit",
+  "owner": "FAZIT Foundation",
+  "paywall": true,
+  "feed_type": "rss",
+  "feed_url": "https://www.faz.net/rss/aktuell/"
+ },
+ {
+  "id": "sueddeutsche_de",
+  "kind": "news",
+  "name": "Sueddeutsche Zeitung",
+  "domain": "sueddeutsche.de",
+  "country": "DE",
+  "regions": [
+   "eu"
+  ],
+  "lang": "de",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Suedwestdeutsche Medien Holding",
+  "paywall": true,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Asueddeutsche.de+when%3A2d&hl=de-DE&gl=DE&ceid=DE:de"
+ },
+ {
+  "id": "tagesschau_de",
+  "kind": "news",
+  "name": "Tagesschau",
+  "domain": "tagesschau.de",
+  "country": "DE",
+  "regions": [
+   "eu"
+  ],
+  "lang": "de",
+  "bias": "-",
+  "fact": "VH",
+  "owner_type": "public",
+  "owner": "ARD",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.tagesschau.de/index~atom.xml"
+ },
+ {
+  "id": "bild_de",
+  "kind": "news",
+  "name": "Bild",
+  "domain": "bild.de",
+  "country": "DE",
+  "regions": [
+   "eu"
+  ],
+  "lang": "de",
+  "bias": "-",
+  "fact": "M",
+  "owner_type": "corporate",
+  "owner": "Axel Springer",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "http://www.bild.de/rss-feeds/rss-16725492,feed=home.bild.html"
+ },
+ {
+  "id": "elpais_com",
+  "kind": "news",
+  "name": "El Pais",
+  "domain": "elpais.com",
+  "country": "ES",
+  "regions": [
+   "eu",
+   "latam"
+  ],
+  "lang": "es",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "PRISA",
+  "paywall": true,
+  "feed_type": "rss",
+  "feed_url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada"
+ },
+ {
+  "id": "elmundo_es",
+  "kind": "news",
+  "name": "El Mundo",
+  "domain": "elmundo.es",
+  "country": "ES",
+  "regions": [
+   "eu"
+  ],
+  "lang": "es",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Unidad Editorial",
+  "paywall": true,
+  "feed_type": "rss",
+  "feed_url": "https://www.elmundo.es/rss/googlenews/portada.xml"
+ },
+ {
+  "id": "lavanguardia_com",
+  "kind": "news",
+  "name": "La Vanguardia",
+  "domain": "lavanguardia.com",
+  "country": "ES",
+  "regions": [
+   "eu"
+  ],
+  "lang": "es",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Grupo Godo",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.lavanguardia.com/rss/home.xml"
+ },
+ {
+  "id": "efe_com",
+  "kind": "news",
+  "name": "EFE",
+  "domain": "efe.com",
+  "country": "ES",
+  "regions": [
+   "eu",
+   "latam"
+  ],
+  "lang": "es",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "state",
+  "owner": "Agencia EFE",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Aefe.com+when%3A2d&hl=es-ES&gl=ES&ceid=ES:es"
+ },
+ {
+  "id": "corriere_it",
+  "kind": "news",
+  "name": "Corriere della Sera",
+  "domain": "corriere.it",
+  "country": "IT",
+  "regions": [
+   "eu"
+  ],
+  "lang": "it",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "RCS MediaGroup",
+  "paywall": true,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Acorriere.it+when%3A2d&hl=it-IT&gl=IT&ceid=IT:it"
+ },
+ {
+  "id": "repubblica_it",
+  "kind": "news",
+  "name": "La Repubblica",
+  "domain": "repubblica.it",
+  "country": "IT",
+  "regions": [
+   "eu"
+  ],
+  "lang": "it",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "GEDI",
+  "paywall": true,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Arepubblica.it+when%3A2d&hl=it-IT&gl=IT&ceid=IT:it"
+ },
+ {
+  "id": "ansa_it",
+  "kind": "news",
+  "name": "ANSA",
+  "domain": "ansa.it",
+  "country": "IT",
+  "regions": [
+   "eu"
+  ],
+  "lang": "it",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "cooperative",
+  "owner": "ANSA",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://ansa.it/rss.xml"
+ },
+ {
+  "id": "nos_nl",
+  "kind": "news",
+  "name": "NOS",
+  "domain": "nos.nl",
+  "country": "NL",
+  "regions": [
+   "eu"
+  ],
+  "lang": "nl",
+  "bias": "-",
+  "fact": "VH",
+  "owner_type": "public",
+  "owner": "NOS",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://nos.nl/rss.xml"
+ },
+ {
+  "id": "nrc_nl",
+  "kind": "news",
+  "name": "NRC",
+  "domain": "nrc.nl",
+  "country": "NL",
+  "regions": [
+   "eu"
+  ],
+  "lang": "nl",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Mediahuis",
+  "paywall": true,
+  "feed_type": "rss",
+  "feed_url": "https://www.nrc.nl/rss/"
+ },
+ {
+  "id": "swissinfo_ch",
+  "kind": "news",
+  "name": "SWI swissinfo",
+  "domain": "swissinfo.ch",
+  "country": "CH",
+  "regions": [
+   "eu"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "VH",
+  "owner_type": "public",
+  "owner": "SRG SSR",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Aswissinfo.ch+when%3A2d&hl=en-CH&gl=CH&ceid=CH:en"
+ },
+ {
+  "id": "nzz_ch",
+  "kind": "news",
+  "name": "Neue Zuercher Zeitung",
+  "domain": "nzz.ch",
+  "country": "CH",
+  "regions": [
+   "eu"
+  ],
+  "lang": "de",
+  "bias": "-",
+  "fact": "VH",
+  "owner_type": "corporate",
+  "owner": "NZZ",
+  "paywall": true,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Anzz.ch+when%3A2d&hl=de-CH&gl=CH&ceid=CH:de"
+ },
+ {
+  "id": "derstandard_at",
+  "kind": "news",
+  "name": "Der Standard",
+  "domain": "derstandard.at",
+  "country": "AT",
+  "regions": [
+   "eu"
+  ],
+  "lang": "de",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://derstandard.at/rss"
+ },
+ {
+  "id": "publico_pt",
+  "kind": "news",
+  "name": "Publico",
+  "domain": "publico.pt",
+  "country": "PT",
+  "regions": [
+   "eu"
+  ],
+  "lang": "pt",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "conglomerate",
+  "owner": "Sonae",
+  "paywall": true,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Apublico.pt+when%3A2d&hl=pt-PT&gl=PT&ceid=PT:pt"
+ },
+ {
+  "id": "ekathimerini_com",
+  "kind": "news",
+  "name": "Kathimerini",
+  "domain": "ekathimerini.com",
+  "country": "GR",
+  "regions": [
+   "eu"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Aekathimerini.com+when%3A2d&hl=en-GR&gl=GR&ceid=GR:en"
+ },
+ {
+  "id": "yle_fi",
+  "kind": "news",
+  "name": "Yle News",
+  "domain": "yle.fi",
+  "country": "FI",
+  "regions": [
+   "eu"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "VH",
+  "owner_type": "public",
+  "owner": "Yle",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Ayle.fi+when%3A2d&hl=en-FI&gl=FI&ceid=FI:en"
+ },
+ {
+  "id": "thelocal_se",
+  "kind": "news",
+  "name": "The Local Sweden",
+  "domain": "thelocal.se",
+  "country": "SE",
+  "regions": [
+   "eu"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": true,
+  "feed_type": "rss",
+  "feed_url": "https://feeds.thelocal.com/rss/builder/se"
+ },
+ {
+  "id": "notesfrompoland_com",
+  "kind": "news",
+  "name": "Notes from Poland",
+  "domain": "notesfrompoland.com",
+  "country": "PL",
+  "regions": [
+   "eu"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://notesfrompoland.com/feed"
+ },
+ {
+  "id": "balkaninsight_com",
+  "kind": "news",
+  "name": "Balkan Insight",
+  "domain": "balkaninsight.com",
+  "country": "RS",
+  "regions": [
+   "eu"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "nonprofit",
+  "owner": "BIRN",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://balkaninsight.com/feed/"
+ },
+ {
+  "id": "kyivindependent_com",
+  "kind": "news",
+  "name": "The Kyiv Independent",
+  "domain": "kyivindependent.com",
+  "country": "UA",
+  "regions": [
+   "eu",
+   "global"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://kyivindependent.com/news-archive/rss/"
+ },
+ {
+  "id": "pravda_com_ua",
+  "kind": "news",
+  "name": "Ukrainska Pravda",
+  "domain": "pravda.com.ua",
+  "country": "UA",
+  "regions": [
+   "eu"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Apravda.com.ua+when%3A2d&hl=en-UA&gl=UA&ceid=UA:en"
+ },
+ {
+  "id": "meduza_io",
+  "kind": "news",
+  "name": "Meduza",
+  "domain": "meduza.io",
+  "country": "LV",
+  "regions": [
+   "eu"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://meduza.io/rss/all"
+ },
+ {
+  "id": "themoscowtimes_com",
+  "kind": "news",
+  "name": "The Moscow Times",
+  "domain": "themoscowtimes.com",
+  "country": "NL",
+  "regions": [
+   "eu"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.themoscowtimes.com/rss/news"
+ },
+ {
+  "id": "tass_com",
+  "kind": "news",
+  "name": "TASS",
+  "domain": "tass.com",
+  "country": "RU",
+  "regions": [
+   "eu"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "L",
+  "owner_type": "state",
+  "owner": "Russian government",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Atass.com+when%3A2d&hl=en-RU&gl=RU&ceid=RU:en"
+ },
+ {
+  "id": "rt_com",
+  "kind": "news",
+  "name": "RT",
+  "domain": "rt.com",
+  "country": "RU",
+  "regions": [
+   "eu",
+   "global"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "VL",
+  "owner_type": "state",
+  "owner": "Russian government",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://rt.com/feed"
+ },
+ {
+  "id": "aljazeera_com",
+  "kind": "news",
+  "name": "Al Jazeera",
+  "domain": "aljazeera.com",
+  "country": "QA",
+  "regions": [
+   "me",
+   "global"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "M",
+  "owner_type": "state",
+  "owner": "Qatar government",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.aljazeera.com/xml/rss/all.xml"
+ },
+ {
+  "id": "english_alarabiya_net",
+  "kind": "news",
+  "name": "Al Arabiya",
+  "domain": "english.alarabiya.net",
+  "country": "SA",
+  "regions": [
+   "me"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "M",
+  "owner_type": "state",
+  "owner": "MBC Group",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Aenglish.alarabiya.net+when%3A2d&hl=en-SA&gl=SA&ceid=SA:en"
+ },
+ {
+  "id": "arabnews_com",
+  "kind": "news",
+  "name": "Arab News",
+  "domain": "arabnews.com",
+  "country": "SA",
+  "regions": [
+   "me"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "M",
+  "owner_type": "state",
+  "owner": "Saudi Research and Media Group",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://arabnews.com/rss"
+ },
+ {
+  "id": "thenationalnews_com",
+  "kind": "news",
+  "name": "The National (UAE)",
+  "domain": "thenationalnews.com",
+  "country": "AE",
+  "regions": [
+   "me"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "M",
+  "owner_type": "state",
+  "owner": "Abu Dhabi government",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Athenationalnews.com+when%3A2d&hl=en-AE&gl=AE&ceid=AE:en"
+ },
+ {
+  "id": "gulfnews_com",
+  "kind": "news",
+  "name": "Gulf News",
+  "domain": "gulfnews.com",
+  "country": "AE",
+  "regions": [
+   "me"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "M",
+  "owner_type": "corporate",
+  "owner": "Al Nisr Publishing",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://gulfnews.com/feed"
+ },
+ {
+  "id": "khaleejtimes_com",
+  "kind": "news",
+  "name": "Khaleej Times",
+  "domain": "khaleejtimes.com",
+  "country": "AE",
+  "regions": [
+   "me"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "M",
+  "owner_type": "corporate",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.khaleejtimes.com/api/v1/collections/top-section.rss"
+ },
+ {
+  "id": "gulf_times_com",
+  "kind": "news",
+  "name": "Gulf Times",
+  "domain": "gulf-times.com",
+  "country": "QA",
+  "regions": [
+   "me"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "M",
+  "owner_type": "corporate",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Agulf-times.com+when%3A2d&hl=en-QA&gl=QA&ceid=QA:en"
+ },
+ {
+  "id": "kuwaittimes_com",
+  "kind": "news",
+  "name": "Kuwait Times",
+  "domain": "kuwaittimes.com",
+  "country": "KW",
+  "regions": [
+   "me"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "M",
+  "owner_type": "corporate",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Akuwaittimes.com+when%3A2d&hl=en-KW&gl=KW&ceid=KW:en"
+ },
+ {
+  "id": "haaretz_com",
+  "kind": "news",
+  "name": "Haaretz",
+  "domain": "haaretz.com",
+  "country": "IL",
+  "regions": [
+   "me"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "independent",
+  "owner": "Schocken family",
+  "paywall": true,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Ahaaretz.com+when%3A2d&hl=en-IL&gl=IL&ceid=IL:en"
+ },
+ {
+  "id": "timesofisrael_com",
+  "kind": "news",
+  "name": "The Times of Israel",
+  "domain": "timesofisrael.com",
+  "country": "IL",
+  "regions": [
+   "me"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.timesofisrael.com/feed/"
+ },
+ {
+  "id": "jpost_com",
+  "kind": "news",
+  "name": "The Jerusalem Post",
+  "domain": "jpost.com",
+  "country": "IL",
+  "regions": [
+   "me"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "M",
+  "owner_type": "corporate",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Ajpost.com+when%3A2d&hl=en-IL&gl=IL&ceid=IL:en"
+ },
+ {
+  "id": "ynetnews_com",
+  "kind": "news",
+  "name": "Ynetnews",
+  "domain": "ynetnews.com",
+  "country": "IL",
+  "regions": [
+   "me"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Yedioth Ahronoth Group",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Aynetnews.com+when%3A2d&hl=en-IL&gl=IL&ceid=IL:en"
+ },
+ {
+  "id": "middleeasteye_net",
+  "kind": "news",
+  "name": "Middle East Eye",
+  "domain": "middleeasteye.net",
+  "country": "GB",
+  "regions": [
+   "me"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "M",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://middleeasteye.net/rss"
+ },
+ {
+  "id": "al_monitor_com",
+  "kind": "news",
+  "name": "Al-Monitor",
+  "domain": "al-monitor.com",
+  "country": "US",
+  "regions": [
+   "me"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": true,
+  "feed_type": "rss",
+  "feed_url": "https://al-monitor.com/feed"
+ },
+ {
+  "id": "newarab_com",
+  "kind": "news",
+  "name": "The New Arab",
+  "domain": "newarab.com",
+  "country": "GB",
+  "regions": [
+   "me"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "M",
+  "owner_type": "corporate",
+  "owner": "Fadaat Media",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Anewarab.com+when%3A2d&hl=en-GB&gl=GB&ceid=GB:en"
+ },
+ {
+  "id": "today_lorientlejour_com",
+  "kind": "news",
+  "name": "L'Orient Today",
+  "domain": "today.lorientlejour.com",
+  "country": "LB",
+  "regions": [
+   "me"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Atoday.lorientlejour.com+when%3A2d&hl=en-LB&gl=LB&ceid=LB:en"
+ },
+ {
+  "id": "jordantimes_com",
+  "kind": "news",
+  "name": "Jordan Times",
+  "domain": "jordantimes.com",
+  "country": "JO",
+  "regions": [
+   "me"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "M",
+  "owner_type": "state",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Ajordantimes.com+when%3A2d&hl=en-JO&gl=JO&ceid=JO:en"
+ },
+ {
+  "id": "english_ahram_org_eg",
+  "kind": "news",
+  "name": "Ahram Online",
+  "domain": "english.ahram.org.eg",
+  "country": "EG",
+  "regions": [
+   "me",
+   "af"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "M",
+  "owner_type": "state",
+  "owner": "Al-Ahram Establishment",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Aenglish.ahram.org.eg+when%3A2d&hl=en-EG&gl=EG&ceid=EG:en"
+ },
+ {
+  "id": "madamasr_com",
+  "kind": "news",
+  "name": "Mada Masr",
+  "domain": "madamasr.com",
+  "country": "EG",
+  "regions": [
+   "me",
+   "af"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://madamasr.com/feed"
+ },
+ {
+  "id": "dailysabah_com",
+  "kind": "news",
+  "name": "Daily Sabah",
+  "domain": "dailysabah.com",
+  "country": "TR",
+  "regions": [
+   "me",
+   "eu"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "M",
+  "owner_type": "corporate",
+  "owner": "Turkuvaz Media",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Adailysabah.com+when%3A2d&hl=en-TR&gl=TR&ceid=TR:en"
+ },
+ {
+  "id": "aa_com_tr",
+  "kind": "news",
+  "name": "Anadolu Agency",
+  "domain": "aa.com.tr",
+  "country": "TR",
+  "regions": [
+   "me",
+   "eu"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "M",
+  "owner_type": "state",
+  "owner": "Turkish government",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Aaa.com.tr+when%3A2d&hl=en-TR&gl=TR&ceid=TR:en"
+ },
+ {
+  "id": "trtworld_com",
+  "kind": "news",
+  "name": "TRT World",
+  "domain": "trtworld.com",
+  "country": "TR",
+  "regions": [
+   "me",
+   "global"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "M",
+  "owner_type": "state",
+  "owner": "Turkish Radio and Television",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.trtworld.com/feed/rss.xml"
+ },
+ {
+  "id": "hurriyetdailynews_com",
+  "kind": "news",
+  "name": "Hurriyet Daily News",
+  "domain": "hurriyetdailynews.com",
+  "country": "TR",
+  "regions": [
+   "me",
+   "eu"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "M",
+  "owner_type": "corporate",
+  "owner": "Demiroren Holding",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Ahurriyetdailynews.com+when%3A2d&hl=en-TR&gl=TR&ceid=TR:en"
+ },
+ {
+  "id": "iranintl_com",
+  "kind": "news",
+  "name": "Iran International",
+  "domain": "iranintl.com",
+  "country": "GB",
+  "regions": [
+   "me"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "M",
+  "owner_type": "corporate",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://iranintl.com/feed"
+ },
+ {
+  "id": "presstv_ir",
+  "kind": "news",
+  "name": "Press TV",
+  "domain": "presstv.ir",
+  "country": "IR",
+  "regions": [
+   "me"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "VL",
+  "owner_type": "state",
+  "owner": "Iranian government",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://presstv.ir/rss.xml"
+ },
+ {
+  "id": "tehrantimes_com",
+  "kind": "news",
+  "name": "Tehran Times",
+  "domain": "tehrantimes.com",
+  "country": "IR",
+  "regions": [
+   "me"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "L",
+  "owner_type": "state",
+  "owner": "Iranian government",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://tehrantimes.com/rss"
+ },
+ {
+  "id": "news24_com",
+  "kind": "news",
+  "name": "News24",
+  "domain": "news24.com",
+  "country": "ZA",
+  "regions": [
+   "af"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Media24 (Naspers)",
+  "paywall": true,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Anews24.com+when%3A2d&hl=en-ZA&gl=ZA&ceid=ZA:en"
+ },
+ {
+  "id": "dailymaverick_co_za",
+  "kind": "news",
+  "name": "Daily Maverick",
+  "domain": "dailymaverick.co.za",
+  "country": "ZA",
+  "regions": [
+   "af",
+   "global"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://dailymaverick.co.za/rss"
+ },
+ {
+  "id": "iol_co_za",
+  "kind": "news",
+  "name": "IOL",
+  "domain": "iol.co.za",
+  "country": "ZA",
+  "regions": [
+   "af"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "M",
+  "owner_type": "corporate",
+  "owner": "Independent Media",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://iol.co.za/rss/"
+ },
+ {
+  "id": "timeslive_co_za",
+  "kind": "news",
+  "name": "TimesLIVE",
+  "domain": "timeslive.co.za",
+  "country": "ZA",
+  "regions": [
+   "af"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Arena Holdings",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Atimeslive.co.za+when%3A2d&hl=en-ZA&gl=ZA&ceid=ZA:en"
+ },
+ {
+  "id": "mg_co_za",
+  "kind": "news",
+  "name": "Mail and Guardian",
+  "domain": "mg.co.za",
+  "country": "ZA",
+  "regions": [
+   "af"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": true,
+  "feed_type": "rss",
+  "feed_url": "https://mg.co.za/atom/"
+ },
+ {
+  "id": "sabcnews_com",
+  "kind": "news",
+  "name": "SABC News",
+  "domain": "sabcnews.com",
+  "country": "ZA",
+  "regions": [
+   "af"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "public",
+  "owner": "SABC",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Asabcnews.com+when%3A2d&hl=en-ZA&gl=ZA&ceid=ZA:en"
+ },
+ {
+  "id": "ewn_co_za",
+  "kind": "news",
+  "name": "EWN",
+  "domain": "ewn.co.za",
+  "country": "ZA",
+  "regions": [
+   "af"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Primedia",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Aewn.co.za+when%3A2d&hl=en-ZA&gl=ZA&ceid=ZA:en"
+ },
+ {
+  "id": "nation_africa",
+  "kind": "news",
+  "name": "Daily Nation",
+  "domain": "nation.africa",
+  "country": "KE",
+  "regions": [
+   "af"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Nation Media Group",
+  "paywall": true,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Anation.africa+when%3A2d&hl=en-KE&gl=KE&ceid=KE:en"
+ },
+ {
+  "id": "standardmedia_co_ke",
+  "kind": "news",
+  "name": "The Standard (Kenya)",
+  "domain": "standardmedia.co.ke",
+  "country": "KE",
+  "regions": [
+   "af"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "M",
+  "owner_type": "corporate",
+  "owner": "Standard Group",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Astandardmedia.co.ke+when%3A2d&hl=en-KE&gl=KE&ceid=KE:en"
+ },
+ {
+  "id": "the_star_co_ke",
+  "kind": "news",
+  "name": "The Star (Kenya)",
+  "domain": "the-star.co.ke",
+  "country": "KE",
+  "regions": [
+   "af"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "M",
+  "owner_type": "corporate",
+  "owner": "Radio Africa Group",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Athe-star.co.ke+when%3A2d&hl=en-KE&gl=KE&ceid=KE:en"
+ },
+ {
+  "id": "premiumtimesng_com",
+  "kind": "news",
+  "name": "Premium Times",
+  "domain": "premiumtimesng.com",
+  "country": "NG",
+  "regions": [
+   "af"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.premiumtimesng.com/feed"
+ },
+ {
+  "id": "punchng_com",
+  "kind": "news",
+  "name": "Punch",
+  "domain": "punchng.com",
+  "country": "NG",
+  "regions": [
+   "af"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "M",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://punchng.com/feed/"
+ },
+ {
+  "id": "vanguardngr_com",
+  "kind": "news",
+  "name": "Vanguard",
+  "domain": "vanguardngr.com",
+  "country": "NG",
+  "regions": [
+   "af"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "M",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Avanguardngr.com+when%3A2d&hl=en-NG&gl=NG&ceid=NG:en"
+ },
+ {
+  "id": "guardian_ng",
+  "kind": "news",
+  "name": "The Guardian Nigeria",
+  "domain": "guardian.ng",
+  "country": "NG",
+  "regions": [
+   "af"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "M",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Aguardian.ng+when%3A2d&hl=en-NG&gl=NG&ceid=NG:en"
+ },
+ {
+  "id": "thecable_ng",
+  "kind": "news",
+  "name": "TheCable",
+  "domain": "thecable.ng",
+  "country": "NG",
+  "regions": [
+   "af"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Athecable.ng+when%3A2d&hl=en-NG&gl=NG&ceid=NG:en"
+ },
+ {
+  "id": "channelstv_com",
+  "kind": "news",
+  "name": "Channels TV",
+  "domain": "channelstv.com",
+  "country": "NG",
+  "regions": [
+   "af"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://channelstv.com/feed"
+ },
+ {
+  "id": "myjoyonline_com",
+  "kind": "news",
+  "name": "MyJoyOnline",
+  "domain": "myjoyonline.com",
+  "country": "GH",
+  "regions": [
+   "af"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "M",
+  "owner_type": "corporate",
+  "owner": "Multimedia Group",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.myjoyonline.com/feed/"
+ },
+ {
+  "id": "graphic_com_gh",
+  "kind": "news",
+  "name": "Graphic Online",
+  "domain": "graphic.com.gh",
+  "country": "GH",
+  "regions": [
+   "af"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "M",
+  "owner_type": "state",
+  "owner": "Graphic Communications Group",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Agraphic.com.gh+when%3A2d&hl=en-GH&gl=GH&ceid=GH:en"
+ },
+ {
+  "id": "citinewsroom_com",
+  "kind": "news",
+  "name": "Citi Newsroom",
+  "domain": "citinewsroom.com",
+  "country": "GH",
+  "regions": [
+   "af"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "M",
+  "owner_type": "corporate",
+  "owner": "Omni Media",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Acitinewsroom.com+when%3A2d&hl=en-GH&gl=GH&ceid=GH:en"
+ },
+ {
+  "id": "monitor_co_ug",
+  "kind": "news",
+  "name": "Daily Monitor",
+  "domain": "monitor.co.ug",
+  "country": "UG",
+  "regions": [
+   "af"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Nation Media Group",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Amonitor.co.ug+when%3A2d&hl=en-UG&gl=UG&ceid=UG:en"
+ },
+ {
+  "id": "thecitizen_co_tz",
+  "kind": "news",
+  "name": "The Citizen (Tanzania)",
+  "domain": "thecitizen.co.tz",
+  "country": "TZ",
+  "regions": [
+   "af"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Nation Media Group",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://thecitizen.co.tz/rss.xml"
+ },
+ {
+  "id": "newtimes_co_rw",
+  "kind": "news",
+  "name": "The New Times",
+  "domain": "newtimes.co.rw",
+  "country": "RW",
+  "regions": [
+   "af"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "M",
+  "owner_type": "state",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Anewtimes.co.rw+when%3A2d&hl=en-RW&gl=RW&ceid=RW:en"
+ },
+ {
+  "id": "addisstandard_com",
+  "kind": "news",
+  "name": "Addis Standard",
+  "domain": "addisstandard.com",
+  "country": "ET",
+  "regions": [
+   "af"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Aaddisstandard.com+when%3A2d&hl=en-ET&gl=ET&ceid=ET:en"
+ },
+ {
+  "id": "newzimbabwe_com",
+  "kind": "news",
+  "name": "NewZimbabwe",
+  "domain": "newzimbabwe.com",
+  "country": "ZW",
+  "regions": [
+   "af"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "M",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Anewzimbabwe.com+when%3A2d&hl=en-ZW&gl=ZW&ceid=ZW:en"
+ },
+ {
+  "id": "africanews_com",
+  "kind": "news",
+  "name": "Africanews",
+  "domain": "africanews.com",
+  "country": "CG",
+  "regions": [
+   "af",
+   "global"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Euronews",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Aafricanews.com+when%3A2d&hl=en-CG&gl=CG&ceid=CG:en"
+ },
+ {
+  "id": "theafricareport_com",
+  "kind": "news",
+  "name": "The Africa Report",
+  "domain": "theafricareport.com",
+  "country": "FR",
+  "regions": [
+   "af"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Jeune Afrique Media Group",
+  "paywall": true,
+  "feed_type": "rss",
+  "feed_url": "https://theafricareport.com/feed"
+ },
+ {
+  "id": "moroccoworldnews_com",
+  "kind": "news",
+  "name": "Morocco World News",
+  "domain": "moroccoworldnews.com",
+  "country": "MA",
+  "regions": [
+   "af",
+   "me"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "M",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Amoroccoworldnews.com+when%3A2d&hl=en-MA&gl=MA&ceid=MA:en"
+ },
+ {
+  "id": "egyptindependent_com",
+  "kind": "news",
+  "name": "Egypt Independent",
+  "domain": "egyptindependent.com",
+  "country": "EG",
+  "regions": [
+   "af",
+   "me"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "M",
+  "owner_type": "corporate",
+  "owner": "Al-Masry Al-Youm",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.egyptindependent.com/feed/"
+ },
+ {
+  "id": "scmp_com",
+  "kind": "news",
+  "name": "South China Morning Post",
+  "domain": "scmp.com",
+  "country": "HK",
+  "regions": [
+   "asia",
+   "global"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "conglomerate",
+  "owner": "Alibaba Group",
+  "paywall": true,
+  "feed_type": "rss",
+  "feed_url": "https://www.scmp.com/rss/91/feed"
+ },
+ {
+  "id": "hongkongfp_com",
+  "kind": "news",
+  "name": "Hong Kong Free Press",
+  "domain": "hongkongfp.com",
+  "country": "HK",
+  "regions": [
+   "asia"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "nonprofit",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://hongkongfp.com/feed/"
+ },
+ {
+  "id": "asia_nikkei_com",
+  "kind": "news",
+  "name": "Nikkei Asia",
+  "domain": "asia.nikkei.com",
+  "country": "JP",
+  "regions": [
+   "asia",
+   "global"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "VH",
+  "owner_type": "corporate",
+  "owner": "Nikkei Inc.",
+  "paywall": true,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Aasia.nikkei.com+when%3A2d&hl=en-JP&gl=JP&ceid=JP:en"
+ },
+ {
+  "id": "japantimes_co_jp",
+  "kind": "news",
+  "name": "The Japan Times",
+  "domain": "japantimes.co.jp",
+  "country": "JP",
+  "regions": [
+   "asia"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "News2u Holdings",
+  "paywall": true,
+  "feed_type": "rss",
+  "feed_url": "https://japantimes.co.jp/feed/"
+ },
+ {
+  "id": "www3_nhk_or_jp_nhkworld",
+  "kind": "news",
+  "name": "NHK World",
+  "domain": "www3.nhk.or.jp/nhkworld",
+  "country": "JP",
+  "regions": [
+   "asia"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "public",
+  "owner": "NHK",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Awww3.nhk.or.jp%2Fnhkworld+when%3A2d&hl=en-JP&gl=JP&ceid=JP:en"
+ },
+ {
+  "id": "english_kyodonews_net",
+  "kind": "news",
+  "name": "Kyodo News",
+  "domain": "english.kyodonews.net",
+  "country": "JP",
+  "regions": [
+   "asia"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "VH",
+  "owner_type": "cooperative",
+  "owner": "Kyodo News",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Aenglish.kyodonews.net+when%3A2d&hl=en-JP&gl=JP&ceid=JP:en"
+ },
+ {
+  "id": "en_yna_co_kr",
+  "kind": "news",
+  "name": "Yonhap",
+  "domain": "en.yna.co.kr",
+  "country": "KR",
+  "regions": [
+   "asia"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "state",
+  "owner": "Yonhap News Agency",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Aen.yna.co.kr+when%3A2d&hl=en-KR&gl=KR&ceid=KR:en"
+ },
+ {
+  "id": "koreaherald_com",
+  "kind": "news",
+  "name": "The Korea Herald",
+  "domain": "koreaherald.com",
+  "country": "KR",
+  "regions": [
+   "asia"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Herald Corporation",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.koreaherald.com/rss/newsAll"
+ },
+ {
+  "id": "koreatimes_co_kr",
+  "kind": "news",
+  "name": "The Korea Times",
+  "domain": "koreatimes.co.kr",
+  "country": "KR",
+  "regions": [
+   "asia"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://feed.koreatimes.co.kr/k/allnews.xml"
+ },
+ {
+  "id": "koreajoongangdaily_com",
+  "kind": "news",
+  "name": "Korea JoongAng Daily",
+  "domain": "koreajoongangdaily.com",
+  "country": "KR",
+  "regions": [
+   "asia"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "JoongAng Group",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Akoreajoongangdaily.com+when%3A2d&hl=en-KR&gl=KR&ceid=KR:en"
+ },
+ {
+  "id": "taipeitimes_com",
+  "kind": "news",
+  "name": "Taipei Times",
+  "domain": "taipeitimes.com",
+  "country": "TW",
+  "regions": [
+   "asia"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Liberty Times Group",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Ataipeitimes.com+when%3A2d&hl=en-TW&gl=TW&ceid=TW:en"
+ },
+ {
+  "id": "focustaiwan_tw",
+  "kind": "news",
+  "name": "Focus Taiwan",
+  "domain": "focustaiwan.tw",
+  "country": "TW",
+  "regions": [
+   "asia"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "state",
+  "owner": "Central News Agency",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Afocustaiwan.tw+when%3A2d&hl=en-TW&gl=TW&ceid=TW:en"
+ },
+ {
+  "id": "english_news_cn",
+  "kind": "news",
+  "name": "Xinhua",
+  "domain": "english.news.cn",
+  "country": "CN",
+  "regions": [
+   "asia",
+   "global"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "L",
+  "owner_type": "state",
+  "owner": "Chinese government",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Aenglish.news.cn+when%3A2d&hl=en-CN&gl=CN&ceid=CN:en"
+ },
+ {
+  "id": "cgtn_com",
+  "kind": "news",
+  "name": "CGTN",
+  "domain": "cgtn.com",
+  "country": "CN",
+  "regions": [
+   "asia",
+   "global"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "L",
+  "owner_type": "state",
+  "owner": "Chinese government",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Acgtn.com+when%3A2d&hl=en-CN&gl=CN&ceid=CN:en"
+ },
+ {
+  "id": "globaltimes_cn",
+  "kind": "news",
+  "name": "Global Times",
+  "domain": "globaltimes.cn",
+  "country": "CN",
+  "regions": [
+   "asia"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "VL",
+  "owner_type": "state",
+  "owner": "People's Daily",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Aglobaltimes.cn+when%3A2d&hl=en-CN&gl=CN&ceid=CN:en"
+ },
+ {
+  "id": "chinadaily_com_cn",
+  "kind": "news",
+  "name": "China Daily",
+  "domain": "chinadaily.com.cn",
+  "country": "CN",
+  "regions": [
+   "asia"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "L",
+  "owner_type": "state",
+  "owner": "Chinese government",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Achinadaily.com.cn+when%3A2d&hl=en-CN&gl=CN&ceid=CN:en"
+ },
+ {
+  "id": "sixthtone_com",
+  "kind": "news",
+  "name": "Sixth Tone",
+  "domain": "sixthtone.com",
+  "country": "CN",
+  "regions": [
+   "asia"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "M",
+  "owner_type": "state",
+  "owner": "Shanghai United Media Group",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Asixthtone.com+when%3A2d&hl=en-CN&gl=CN&ceid=CN:en"
+ },
+ {
+  "id": "caixinglobal_com",
+  "kind": "news",
+  "name": "Caixin Global",
+  "domain": "caixinglobal.com",
+  "country": "CN",
+  "regions": [
+   "asia"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Caixin Media",
+  "paywall": true,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Acaixinglobal.com+when%3A2d&hl=en-CN&gl=CN&ceid=CN:en"
+ },
+ {
+  "id": "straitstimes_com",
+  "kind": "news",
+  "name": "The Straits Times",
+  "domain": "straitstimes.com",
+  "country": "SG",
+  "regions": [
+   "asia",
+   "global"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "nonprofit",
+  "owner": "SPH Media Trust",
+  "paywall": true,
+  "feed_type": "rss",
+  "feed_url": "https://straitstimes.com/rss.xml"
+ },
+ {
+  "id": "channelnewsasia_com",
+  "kind": "news",
+  "name": "CNA",
+  "domain": "channelnewsasia.com",
+  "country": "SG",
+  "regions": [
+   "asia",
+   "global"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "state",
+  "owner": "Mediacorp",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Achannelnewsasia.com+when%3A2d&hl=en-SG&gl=SG&ceid=SG:en"
+ },
+ {
+  "id": "todayonline_com",
+  "kind": "news",
+  "name": "TODAY",
+  "domain": "todayonline.com",
+  "country": "SG",
+  "regions": [
+   "asia"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "state",
+  "owner": "Mediacorp",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Atodayonline.com+when%3A2d&hl=en-SG&gl=SG&ceid=SG:en"
+ },
+ {
+  "id": "thestar_com_my",
+  "kind": "news",
+  "name": "The Star (Malaysia)",
+  "domain": "thestar.com.my",
+  "country": "MY",
+  "regions": [
+   "asia"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "M",
+  "owner_type": "corporate",
+  "owner": "Star Media Group",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Athestar.com.my+when%3A2d&hl=en-MY&gl=MY&ceid=MY:en"
+ },
+ {
+  "id": "malaysiakini_com",
+  "kind": "news",
+  "name": "Malaysiakini",
+  "domain": "malaysiakini.com",
+  "country": "MY",
+  "regions": [
+   "asia"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": true,
+  "feed_type": "rss",
+  "feed_url": "https://www.malaysiakini.com/rss/en/news.rss"
+ },
+ {
+  "id": "bangkokpost_com",
+  "kind": "news",
+  "name": "Bangkok Post",
+  "domain": "bangkokpost.com",
+  "country": "TH",
+  "regions": [
+   "asia"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Post Publishing",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Abangkokpost.com+when%3A2d&hl=en-TH&gl=TH&ceid=TH:en"
+ },
+ {
+  "id": "rappler_com",
+  "kind": "news",
+  "name": "Rappler",
+  "domain": "rappler.com",
+  "country": "PH",
+  "regions": [
+   "asia"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.rappler.com/feed/"
+ },
+ {
+  "id": "inquirer_net",
+  "kind": "news",
+  "name": "Philippine Daily Inquirer",
+  "domain": "inquirer.net",
+  "country": "PH",
+  "regions": [
+   "asia"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Ainquirer.net+when%3A2d&hl=en-PH&gl=PH&ceid=PH:en"
+ },
+ {
+  "id": "philstar_com",
+  "kind": "news",
+  "name": "Philstar",
+  "domain": "philstar.com",
+  "country": "PH",
+  "regions": [
+   "asia"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "M",
+  "owner_type": "corporate",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Aphilstar.com+when%3A2d&hl=en-PH&gl=PH&ceid=PH:en"
+ },
+ {
+  "id": "thejakartapost_com",
+  "kind": "news",
+  "name": "The Jakarta Post",
+  "domain": "thejakartapost.com",
+  "country": "ID",
+  "regions": [
+   "asia"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "",
+  "paywall": true,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Athejakartapost.com+when%3A2d&hl=en-ID&gl=ID&ceid=ID:en"
+ },
+ {
+  "id": "en_tempo_co",
+  "kind": "news",
+  "name": "Tempo English",
+  "domain": "en.tempo.co",
+  "country": "ID",
+  "regions": [
+   "asia"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Tempo Inti Media",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://rss.tempo.co/en"
+ },
+ {
+  "id": "e_vnexpress_net",
+  "kind": "news",
+  "name": "VnExpress International",
+  "domain": "e.vnexpress.net",
+  "country": "VN",
+  "regions": [
+   "asia"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "M",
+  "owner_type": "state",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Ae.vnexpress.net+when%3A2d&hl=en-VN&gl=VN&ceid=VN:en"
+ },
+ {
+  "id": "thediplomat_com",
+  "kind": "news",
+  "name": "The Diplomat",
+  "domain": "thediplomat.com",
+  "country": "US",
+  "regions": [
+   "asia",
+   "global"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": true,
+  "feed_type": "rss",
+  "feed_url": "https://thediplomat.com/feed"
+ },
+ {
+  "id": "dawn_com",
+  "kind": "news",
+  "name": "Dawn",
+  "domain": "dawn.com",
+  "country": "PK",
+  "regions": [
+   "asia"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Dawn Media Group",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Adawn.com+when%3A2d&hl=en-PK&gl=PK&ceid=PK:en"
+ },
+ {
+  "id": "tribune_com_pk",
+  "kind": "news",
+  "name": "The Express Tribune",
+  "domain": "tribune.com.pk",
+  "country": "PK",
+  "regions": [
+   "asia"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "M",
+  "owner_type": "corporate",
+  "owner": "Lakson Group",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Atribune.com.pk+when%3A2d&hl=en-PK&gl=PK&ceid=PK:en"
+ },
+ {
+  "id": "geo_tv",
+  "kind": "news",
+  "name": "Geo News",
+  "domain": "geo.tv",
+  "country": "PK",
+  "regions": [
+   "asia"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "M",
+  "owner_type": "corporate",
+  "owner": "Jang Group",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Ageo.tv+when%3A2d&hl=en-PK&gl=PK&ceid=PK:en"
+ },
+ {
+  "id": "thedailystar_net",
+  "kind": "news",
+  "name": "The Daily Star (Bangladesh)",
+  "domain": "thedailystar.net",
+  "country": "BD",
+  "regions": [
+   "asia"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://thedailystar.net/rss.xml"
+ },
+ {
+  "id": "kathmandupost_com",
+  "kind": "news",
+  "name": "The Kathmandu Post",
+  "domain": "kathmandupost.com",
+  "country": "NP",
+  "regions": [
+   "asia"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Kantipur Media Group",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://kathmandupost.com/rss"
+ },
+ {
+  "id": "dailymirror_lk",
+  "kind": "news",
+  "name": "Daily Mirror (Sri Lanka)",
+  "domain": "dailymirror.lk",
+  "country": "LK",
+  "regions": [
+   "asia"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "M",
+  "owner_type": "corporate",
+  "owner": "Wijeya Newspapers",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Adailymirror.lk+when%3A2d&hl=en-LK&gl=LK&ceid=LK:en"
+ },
+ {
+  "id": "tolonews_com",
+  "kind": "news",
+  "name": "TOLOnews",
+  "domain": "tolonews.com",
+  "country": "AF",
+  "regions": [
+   "asia"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "M",
+  "owner_type": "corporate",
+  "owner": "Moby Group",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Atolonews.com+when%3A2d&hl=en-AF&gl=AF&ceid=AF:en"
+ },
+ {
+  "id": "eurasianet_org",
+  "kind": "news",
+  "name": "Eurasianet",
+  "domain": "eurasianet.org",
+  "country": "US",
+  "regions": [
+   "asia"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "nonprofit",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://eurasianet.org/rss"
+ },
+ {
+  "id": "batimes_com_ar",
+  "kind": "news",
+  "name": "Buenos Aires Times",
+  "domain": "batimes.com.ar",
+  "country": "AR",
+  "regions": [
+   "latam"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Perfil",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://batimes.com.ar/feed"
+ },
+ {
+  "id": "clarin_com",
+  "kind": "news",
+  "name": "Clarin",
+  "domain": "clarin.com",
+  "country": "AR",
+  "regions": [
+   "latam"
+  ],
+  "lang": "es",
+  "bias": "-",
+  "fact": "M",
+  "owner_type": "corporate",
+  "owner": "Grupo Clarin",
+  "paywall": true,
+  "feed_type": "rss",
+  "feed_url": "https://clarin.com/rss"
+ },
+ {
+  "id": "lanacion_com_ar",
+  "kind": "news",
+  "name": "La Nacion",
+  "domain": "lanacion.com.ar",
+  "country": "AR",
+  "regions": [
+   "latam"
+  ],
+  "lang": "es",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "",
+  "paywall": true,
+  "feed_type": "rss",
+  "feed_url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/"
+ },
+ {
+  "id": "infobae_com",
+  "kind": "news",
+  "name": "Infobae",
+  "domain": "infobae.com",
+  "country": "AR",
+  "regions": [
+   "latam"
+  ],
+  "lang": "es",
+  "bias": "-",
+  "fact": "M",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.infobae.com/arc/outboundfeeds/rss/category/america/mundo/"
+ },
+ {
+  "id": "folha_uol_com_br",
+  "kind": "news",
+  "name": "Folha de S.Paulo",
+  "domain": "folha.uol.com.br",
+  "country": "BR",
+  "regions": [
+   "latam"
+  ],
+  "lang": "pt",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Grupo Folha",
+  "paywall": true,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Afolha.uol.com.br+when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt"
+ },
+ {
+  "id": "oglobo_globo_com",
+  "kind": "news",
+  "name": "O Globo",
+  "domain": "oglobo.globo.com",
+  "country": "BR",
+  "regions": [
+   "latam"
+  ],
+  "lang": "pt",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Grupo Globo",
+  "paywall": true,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Aoglobo.globo.com+when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt"
+ },
+ {
+  "id": "g1_globo_com",
+  "kind": "news",
+  "name": "g1",
+  "domain": "g1.globo.com",
+  "country": "BR",
+  "regions": [
+   "latam"
+  ],
+  "lang": "pt",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Grupo Globo",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Ag1.globo.com+when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt"
+ },
+ {
+  "id": "estadao_com_br",
+  "kind": "news",
+  "name": "Estadao",
+  "domain": "estadao.com.br",
+  "country": "BR",
+  "regions": [
+   "latam"
+  ],
+  "lang": "pt",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Grupo Estado",
+  "paywall": true,
+  "feed_type": "rss",
+  "feed_url": "https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/geral/?body=%7B%22layout%22:%22google-news%22%7D"
+ },
+ {
+  "id": "agenciabrasil_ebc_com_br",
+  "kind": "news",
+  "name": "Agencia Brasil",
+  "domain": "agenciabrasil.ebc.com.br",
+  "country": "BR",
+  "regions": [
+   "latam"
+  ],
+  "lang": "pt",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "public",
+  "owner": "EBC",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://agenciabrasil.ebc.com.br/rss.xml"
+ },
+ {
+  "id": "riotimesonline_com",
+  "kind": "news",
+  "name": "The Rio Times",
+  "domain": "riotimesonline.com",
+  "country": "BR",
+  "regions": [
+   "latam"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "M",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.riotimesonline.com/feed/"
+ },
+ {
+  "id": "eluniversal_com_mx",
+  "kind": "news",
+  "name": "El Universal",
+  "domain": "eluniversal.com.mx",
+  "country": "MX",
+  "regions": [
+   "latam"
+  ],
+  "lang": "es",
+  "bias": "-",
+  "fact": "M",
+  "owner_type": "corporate",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://eluniversal.com.mx/arc/outboundfeeds/rss/"
+ },
+ {
+  "id": "milenio_com",
+  "kind": "news",
+  "name": "Milenio",
+  "domain": "milenio.com",
+  "country": "MX",
+  "regions": [
+   "latam"
+  ],
+  "lang": "es",
+  "bias": "-",
+  "fact": "M",
+  "owner_type": "corporate",
+  "owner": "Grupo Multimedios",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Amilenio.com+when%3A2d&hl=es-MX&gl=MX&ceid=MX:es"
+ },
+ {
+  "id": "jornada_com_mx",
+  "kind": "news",
+  "name": "La Jornada",
+  "domain": "jornada.com.mx",
+  "country": "MX",
+  "regions": [
+   "latam"
+  ],
+  "lang": "es",
+  "bias": "-",
+  "fact": "M",
+  "owner_type": "cooperative",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Ajornada.com.mx+when%3A2d&hl=es-MX&gl=MX&ceid=MX:es"
+ },
+ {
+  "id": "mexiconewsdaily_com",
+  "kind": "news",
+  "name": "Mexico News Daily",
+  "domain": "mexiconewsdaily.com",
+  "country": "MX",
+  "regions": [
+   "latam"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": true,
+  "feed_type": "rss",
+  "feed_url": "https://mexiconewsdaily.com/feed/"
+ },
+ {
+  "id": "eltiempo_com",
+  "kind": "news",
+  "name": "El Tiempo",
+  "domain": "eltiempo.com",
+  "country": "CO",
+  "regions": [
+   "latam"
+  ],
+  "lang": "es",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "conglomerate",
+  "owner": "Grupo Aval",
+  "paywall": true,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Aeltiempo.com+when%3A2d&hl=es-CO&gl=CO&ceid=CO:es"
+ },
+ {
+  "id": "semana_com",
+  "kind": "news",
+  "name": "Semana",
+  "domain": "semana.com",
+  "country": "CO",
+  "regions": [
+   "latam"
+  ],
+  "lang": "es",
+  "bias": "-",
+  "fact": "M",
+  "owner_type": "conglomerate",
+  "owner": "Grupo Gilinski",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://semana.com/arc/outboundfeeds/rss/"
+ },
+ {
+  "id": "elcomercio_pe",
+  "kind": "news",
+  "name": "El Comercio",
+  "domain": "elcomercio.pe",
+  "country": "PE",
+  "regions": [
+   "latam"
+  ],
+  "lang": "es",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Grupo El Comercio",
+  "paywall": true,
+  "feed_type": "rss",
+  "feed_url": "https://elcomercio.pe/arcio/rss/"
+ },
+ {
+  "id": "latercera_com",
+  "kind": "news",
+  "name": "La Tercera",
+  "domain": "latercera.com",
+  "country": "CL",
+  "regions": [
+   "latam"
+  ],
+  "lang": "es",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Grupo Copesa",
+  "paywall": true,
+  "feed_type": "rss",
+  "feed_url": "https://latercera.com/rss"
+ },
+ {
+  "id": "biobiochile_cl",
+  "kind": "news",
+  "name": "BioBioChile",
+  "domain": "biobiochile.cl",
+  "country": "CL",
+  "regions": [
+   "latam"
+  ],
+  "lang": "es",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://feeds.feedburner.com/radiobiobio/NNeJ"
+ },
+ {
+  "id": "eluniverso_com",
+  "kind": "news",
+  "name": "El Universo",
+  "domain": "eluniverso.com",
+  "country": "EC",
+  "regions": [
+   "latam"
+  ],
+  "lang": "es",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.eluniverso.com/arc/outboundfeeds/rss/?outputType=xml"
+ },
+ {
+  "id": "efectococuyo_com",
+  "kind": "news",
+  "name": "Efecto Cocuyo",
+  "domain": "efectococuyo.com",
+  "country": "VE",
+  "regions": [
+   "latam"
+  ],
+  "lang": "es",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Aefectococuyo.com+when%3A2d&hl=es-VE&gl=VE&ceid=VE:es"
+ },
+ {
+  "id": "telesurenglish_net",
+  "kind": "news",
+  "name": "teleSUR English",
+  "domain": "telesurenglish.net",
+  "country": "VE",
+  "regions": [
+   "latam"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "L",
+  "owner_type": "state",
+  "owner": "Venezuelan government",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.telesurenglish.net/feed/"
+ },
+ {
+  "id": "en_mercopress_com",
+  "kind": "news",
+  "name": "MercoPress",
+  "domain": "en.mercopress.com",
+  "country": "UY",
+  "regions": [
+   "latam"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://en.mercopress.com/rss/"
+ },
+ {
+  "id": "ticotimes_net",
+  "kind": "news",
+  "name": "The Tico Times",
+  "domain": "ticotimes.net",
+  "country": "CR",
+  "regions": [
+   "latam"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "independent",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://ticotimes.net/feed"
+ },
+ {
+  "id": "americasquarterly_org",
+  "kind": "news",
+  "name": "Americas Quarterly",
+  "domain": "americasquarterly.org",
+  "country": "US",
+  "regions": [
+   "latam"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "nonprofit",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Aamericasquarterly.org+when%3A2d&hl=en-US&gl=US&ceid=US:en"
+ },
+ {
+  "id": "theconversation_com",
+  "kind": "news",
+  "name": "The Conversation",
+  "domain": "theconversation.com",
+  "country": "AU",
+  "regions": [
+   "global"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "VH",
+  "owner_type": "nonprofit",
+  "owner": "The Conversation Trust",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Atheconversation.com+when%3A2d&hl=en-AU&gl=AU&ceid=AU:en"
+ },
+ {
+  "id": "thenewhumanitarian_org",
+  "kind": "news",
+  "name": "The New Humanitarian",
+  "domain": "thenewhumanitarian.org",
+  "country": "CH",
+  "regions": [
+   "global",
+   "af",
+   "me"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "nonprofit",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Athenewhumanitarian.org+when%3A2d&hl=en-CH&gl=CH&ceid=CH:en"
+ },
+ {
+  "id": "globalvoices_org",
+  "kind": "news",
+  "name": "Global Voices",
+  "domain": "globalvoices.org",
+  "country": "NL",
+  "regions": [
+   "global"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "nonprofit",
+  "owner": "",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://globalvoices.org/feed/"
+ },
+ {
+  "id": "nature_com",
+  "kind": "news",
+  "name": "Nature News",
+  "domain": "nature.com",
+  "country": "GB",
+  "regions": [
+   "global"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "VH",
+  "owner_type": "corporate",
+  "owner": "Springer Nature",
+  "paywall": true,
+  "feed_type": "rss",
+  "feed_url": "https://www.nature.com/nature.rss"
+ },
+ {
+  "id": "science_org",
+  "kind": "news",
+  "name": "Science",
+  "domain": "science.org",
+  "country": "US",
+  "regions": [
+   "global"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "VH",
+  "owner_type": "nonprofit",
+  "owner": "AAAS",
+  "paywall": true,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Ascience.org+when%3A2d&hl=en-US&gl=US&ceid=US:en"
+ },
+ {
+  "id": "engadget_com",
+  "kind": "news",
+  "name": "Engadget",
+  "domain": "engadget.com",
+  "country": "US",
+  "regions": [
+   "global"
+  ],
+  "lang": "en",
+  "bias": "-",
+  "fact": "H",
+  "owner_type": "corporate",
+  "owner": "Yahoo",
+  "paywall": false,
+  "feed_type": "rss",
+  "feed_url": "https://www.engadget.com/category/news/feed/"
+ },
+ {
+  "id": "skysports_com",
+  "kind": "news",
+  "name": "Sky Sports",
+  "domain": "skysports.com",
+  "country": "GB",
+  "regions": [
+   "global",
+   "uk"
+  ],
+  "lang": "en",
+  "bias": "C",
+  "fact": "H",
+  "owner_type": "telecom",
+  "owner": "Comcast",
+  "paywall": false,
+  "feed_type": "gnews",
+  "feed_url": "https://news.google.com/rss/search?q=site%3Askysports.com+when%3A2d&hl=en-GB&gl=GB&ceid=GB:en"
+ }
+]
