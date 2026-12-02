@@ -30,8 +30,9 @@ AI_DEFAULTS = {
     "providers": ["gemini", "groq"],          # tried in this order; 429 -> next one
     "gemini_model": "gemini-flash-lite-latest",
     "groq_model": "openai/gpt-oss-120b",
-    "gemini_rpm": 12,                          # pacing, stays under free per-minute limits
+    "gemini_rpm": 8,                           # pacing, stays under free per-minute limits
     "groq_rpm": 2,                             # Groq free: 8K tokens/min
+    "groq_max_requests": 10,                   # backup only: keeps a run short
     "batch_basic": 8,                          # stories per request
     "batch_sides": 4,
     "max_requests_per_run": 40,                # protects the daily quota

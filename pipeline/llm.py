@@ -35,14 +35,21 @@ class LLM:
         for prov in self.s["providers"]:
             if prov in self.dead or not os.environ.get(f"{prov.upper()}_API_KEY"):
                 continue
+            cap = self.s.get(f"{prov}_max_requests")
+            if cap and self.usage.get(prov, {}).get("requests", 0) >= cap:
+                continue
             for attempt in range(2):
                 self._throttle(prov)
                 try:
                     text, tokens = getattr(self, f"_{prov}")(system, user)
                     self._count(prov, tokens)
                     return parse_json(text)
-                except QuotaError:
+                except QuotaError as q:
                     self._count(prov, 0, error=True)
+                    # per-minute limit: wait and retry once; daily limit: skip provider this run
+                    if not q.daily and attempt == 0 and q.retry <= 65:
+                        time.sleep(q.retry + 2)
+                        continue
                     self.dead.add(prov)
                     break
                 except Exception as e:  # noqa: BLE001  (bad JSON, 5xx, timeout)
@@ -66,7 +73,7 @@ class LLM:
                   "generationConfig": {"responseMimeType": "application/json", "temperature": 0.3}},
             timeout=120)
         if r.status_code == 429:
-            raise QuotaError()
+            raise QuotaError.from_gemini(r)
         r.raise_for_status()
         j = r.json()
         text = j["candidates"][0]["content"]["parts"][0]["text"]
@@ -102,7 +109,20 @@ class LLM:
 
 
 class QuotaError(Exception):
-    pass
+    def __init__(self, daily=False, retry=60.0):
+        super().__init__(f"quota daily={daily} retry={retry}")
+        self.daily, self.retry = daily, retry
+
+    @classmethod
+    def from_gemini(cls, r):
+        try:
+            err = r.json().get("error", {})
+            details = err.get("details", [])
+            ids = " ".join(v.get("quotaId", "") for d in details for v in d.get("violations", []))
+            delay = next((d["retryDelay"] for d in details if d.get("retryDelay")), "60s")
+            return cls(daily="PerDay" in ids, retry=float(str(delay).rstrip("s") or 60))
+        except Exception:  # noqa: BLE001
+            return cls()
 
 
 def parse_json(text):
