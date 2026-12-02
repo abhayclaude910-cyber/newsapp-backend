@@ -1,4 +1,8 @@
 # Runs the news pipeline every 30 minutes and publishes out/ to GitHub Pages.
+# GitHub's cron is unreliable (new repos can go hours without a scheduled run, and schedules
+# stop after 60 days without commits), so each run also starts the next one itself: the
+# "next" job waits until 30 min after this run started, then dispatches news.yml again.
+# The cron stays as a backup that restarts the chain if it ever breaks.
 # Secrets (repo Settings > Secrets and variables > Actions):
 #   GEMINI_API_KEY, GROQ_API_KEY, FIREBASE_SERVICE_ACCOUNT (full JSON), FIREBASE_PROJECT_ID
 name: news
@@ -12,6 +16,7 @@ permissions:
   contents: read
   pages: write
   id-token: write
+  actions: write      # lets the "next" job dispatch the following run
 
 concurrency:
   group: news
@@ -20,7 +25,7 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 45   # the first runs after a quiet spell take ~16 min (many new articles + all recaps)
     environment:
       name: github-pages
     steps:
@@ -69,3 +74,23 @@ jobs:
           path: out
       - id: deploy
         uses: actions/deploy-pages@v4
+
+  # Keeps the 30-minute rhythm without relying on the cron. Runs even when "run" failed.
+  next:
+    needs: run
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - name: Wait, then start the next run
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          STARTED: ${{ github.run_started_at }}
+        run: |
+          start=$(date -d "$STARTED" +%s)
+          wait=$(( start + 1800 - $(date +%s) ))
+          if [ "$wait" -gt 0 ]; then echo "sleeping ${wait}s"; sleep "$wait"; fi
+          # Skip when another run is already queued or running (for example a cron run).
+          busy=$(gh run list --workflow news.yml --json databaseId,status                  -q "[.[] | select(.databaseId != ${{ github.run_id }}) | select(.status != \"completed\")] | length")
+          if [ "$busy" = "0" ]; then gh workflow run news.yml --ref main; else echo "a run is already waiting"; fi
