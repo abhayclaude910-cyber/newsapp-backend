@@ -13,9 +13,9 @@ STATES = ["Alabama", "Alaska", "Arizona", "Arkansas", "California", "Colorado", 
 # city / team / landmark -> state
 _BY_STATE = {
     "California": "Los Angeles|San Francisco|San Diego|San Jose|Sacramento|Oakland|Fresno|Long Beach|"
-                  "Anaheim|Berkeley|Palo Alto|Silicon Valley|Bay Area|Hollywood|Malibu|Pasadena|Santa Monica|"
+                  "Anaheim|Berkeley|Palo Alto|Silicon Valley|Bay Area|Malibu|Pasadena|Santa Monica|"
                   "Santa Barbara|Orange County|Newsom|Warriors|Lakers|Clippers|Kings|Dodgers|Angels|Padres|"
-                  "Giants|49ers|Niners|Rams|Chargers|Sharks|Ducks|Bruins basketball|UCLA|USC Trojans|Stanford|"
+                  "49ers|Niners|Rams|Chargers|Sharks|Ducks|Bruins basketball|UCLA|USC Trojans|Stanford|"
                   "Cal Bears|LAFC|LA Galaxy",
     "Texas": "Houston|Dallas|Austin|San Antonio|Fort Worth|El Paso|Abbott|Cowboys|Texans|Rockets|Mavericks|"
              "Spurs|Astros|Rangers|Stars|Longhorns|Aggies",
@@ -82,8 +82,24 @@ def us_states(text):
     # "Washington" alone is usually the capital, not the state
     if found and all(f == "Washington" for f in found) and not re.search(r"Washington state|Seattle", text):
         found = []
+    if not found:
+        return []
+    top = max(found.count(f) for f in found)
     out = []
     for f in sorted(found, key=found.count, reverse=True):
-        if f not in out:
+        if f not in out and found.count(f) == top:     # only the main place, not every passing mention
             out.append(f)
+    return out[:2]
+
+
+def story_states(lead_text, titles):
+    """States named in the lead headline/summary, or in at least half of the story's headlines."""
+    out = list(us_states(lead_text))
+    counts = {}
+    for t in titles:
+        for st in us_states(t):
+            counts[st] = counts.get(st, 0) + 1
+    for st, n in sorted(counts.items(), key=lambda kv: -kv[1]):
+        if n >= max(2, 0.5 * len(titles)) and st not in out:
+            out.append(st)
     return out[:2]

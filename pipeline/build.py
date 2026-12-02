@@ -13,7 +13,7 @@ import numpy as np
 
 from . import config as C
 from .fetch import JUNK_RE
-from .places import us_states
+from .places import STATES, story_states
 from .store import from_blob
 
 CATEGORIES = {
@@ -149,7 +149,7 @@ def build(db, sources):
             "countries": countries,
             "coverage": cov,
             "logos": [s["domain"] for s in news[:4]],
-            "areas": us_states(" ".join([a["title"] for a in arts] + [lead["summary"] or ""]))
+            "areas": story_states(f'{lead["title"]} {lead["summary"] or ""}', [a["title"] for a in arts])
                      if "US" in countries else [],
             "regions": story_regions(news),
             "score": round(score, 4),
@@ -167,7 +167,20 @@ def build(db, sources):
 
 
 def card(s):
-    return {k: v for k, v in s.items() if not k.startswith("_") and k != "regions"}
+    c = {k: v for k, v in s.items() if not k.startswith("_") and k != "regions"}
+    c["areas"] = checked_areas(c.get("areas") or [], c.get("place"))
+    return c
+
+
+def checked_areas(areas, place):
+    """The AI's place wins over word matching: a story placed outside the US has no US state,
+    and one placed in a US state keeps only that state."""
+    if not isinstance(place, dict) or not place.get("country"):
+        return areas
+    if place["country"] != "US":
+        return []
+    named = [x for x in (place.get("region"), place.get("name")) if x in STATES]
+    return named[:1] or areas
 
 
 def index_card(s):
