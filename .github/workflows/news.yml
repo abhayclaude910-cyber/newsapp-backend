@@ -86,9 +86,11 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
-          STARTED: ${{ github.run_started_at }}
         run: |
-          start=$(date -d "$STARTED" +%s)
+          # When this run started (re-runs keep the first start), from the API.
+          started=$(gh api "repos/$GH_REPO/actions/runs/${{ github.run_id }}" -q .run_started_at)
+          start=$(date -d "$started" +%s)
+          echo "run started $started"
           wait=$(( start + 1800 - $(date +%s) ))
           if [ "$wait" -gt 0 ]; then echo "sleeping ${wait}s"; sleep "$wait"; fi
           # Skip when another run is already queued or running (for example a cron run).
