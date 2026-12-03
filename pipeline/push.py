@@ -51,6 +51,10 @@ class Sender:
                            "android": {"priority": "high",
                                        "notification": {"channel_id": "news"}},
                            "apns": {"payload": {"aps": {"sound": "default"}}}}}
+        tag = data.get("story") or data.get("recap")
+        if tag:  # the same story sent to two topics (world + region) replaces itself on the phone
+            msg["message"]["android"]["notification"]["tag"] = str(tag)
+            msg["message"]["apns"]["headers"] = {"apns-collapse-id": str(tag)[:64]}
         r = requests.post(FCM_URL.format(pid=self.pid), json=msg, timeout=20,
                           headers={"Authorization": f"Bearer {self.tok}"})
         ok = r.status_code == 200
