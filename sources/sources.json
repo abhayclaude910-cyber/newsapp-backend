@@ -1188,8 +1188,8 @@
   "owner_type": "independent",
   "owner": "",
   "paywall": false,
-  "feed_type": "gnews",
-  "feed_url": "https://news.google.com/rss/search?q=site%3Aamarujala.com+when%3A2d&hl=hi-IN&gl=IN&ceid=IN:hi"
+  "feed_type": "rss",
+  "feed_url": "https://www.amarujala.com/rss/breaking-news.xml"
  },
  {
   "id": "jagran_com",
@@ -1206,8 +1206,8 @@
   "owner_type": "corporate",
   "owner": "Jagran Prakashan",
   "paywall": false,
-  "feed_type": "gnews",
-  "feed_url": "https://news.google.com/rss/search?q=site%3Ajagran.com+when%3A2d&hl=hi-IN&gl=IN&ceid=IN:hi"
+  "feed_type": "rss",
+  "feed_url": "https://rss.jagran.com/rss/news/national.xml"
  },
  {
   "id": "navbharattimes_indiatimes_com",
@@ -1516,8 +1516,8 @@
   "owner_type": "official",
   "owner": "UK government",
   "paywall": false,
-  "feed_type": "gnews",
-  "feed_url": "https://news.google.com/rss/search?q=site%3Abankofengland.co.uk+when%3A2d&hl=en-GB&gl=GB&ceid=GB:en"
+  "feed_type": "rss",
+  "feed_url": "https://www.bankofengland.co.uk/rss/news"
  },
  {
   "id": "canada_ca",
@@ -1624,8 +1624,8 @@
   "owner_type": "official",
   "owner": "Government of India",
   "paywall": false,
-  "feed_type": "gnews",
-  "feed_url": "https://news.google.com/rss/search?q=site%3Arbi.org.in+when%3A2d&hl=en-IN&gl=IN&ceid=IN:en"
+  "feed_type": "rss",
+  "feed_url": "https://www.rbi.org.in/pressreleases_rss.xml"
  },
  {
   "id": "sci_gov_in",

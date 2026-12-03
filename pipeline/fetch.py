@@ -2,8 +2,9 @@
 
 RSS sources: one request each.  Google News sources: batched "site:a OR site:b" queries
 so ~180 sources cost ~35 requests instead of 180 (avoids rate limits)."""
-import calendar, hashlib, html, re, time
+import calendar, email.utils, hashlib, html, re, time
 from collections import defaultdict
+from datetime import datetime, timezone
 from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import quote_plus, urlparse
 
@@ -30,9 +31,32 @@ def host(url):
     return h[4:] if h.startswith("www.") else h
 
 
+LONG_DATE_RE = re.compile(r"([A-Z][a-z]+ \d{1,2}, \d{4}),? (\d{1,2}:\d{2})\s*(?:GMT)?\s*([+-])(\d{1,2}):?(\d{2})")
+
+
 def entry_time(e):
+    """Publish time, never in the future (a zone-less local time can read hours ahead)."""
+    return min(_entry_time(e), int(time.time()))
+
+
+def _entry_time(e):
     t = e.get("published_parsed") or e.get("updated_parsed")
-    return calendar.timegm(t) if t else int(time.time())
+    if t:
+        return calendar.timegm(t)
+    raw = e.get("published") or e.get("updated") or ""
+    # dates feedparser can't read, e.g. "Thu, 03 Dec 2026 12:15:00" (no zone: taken as UTC)
+    # or "Friday, October 30, 2026, 08:53 GMT +5:30"; an unread date must not make old news look new
+    try:
+        d = email.utils.parsedate_to_datetime(raw)
+        return int((d if d.tzinfo else d.replace(tzinfo=timezone.utc)).timestamp())
+    except (TypeError, ValueError, IndexError):
+        pass
+    m = LONG_DATE_RE.search(raw)
+    if m:
+        d = datetime.strptime(f"{m[1]} {m[2]}", "%B %d, %Y %H:%M").replace(tzinfo=timezone.utc)
+        off = (int(m[4]) * 60 + int(m[5])) * (1 if m[3] == "+" else -1)
+        return int(d.timestamp()) - off * 60
+    return int(time.time())
 
 
 def entry_image(e):

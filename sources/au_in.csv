@@ -64,8 +64,8 @@ Alt News,altnews.in,IN,in,en,L,VH,nonprofit,Pravda Media Foundation,N,
 BOOM,boomlive.in,IN,in,en,C,VH,independent,,N,
 Aaj Tak,aajtak.in,IN,in,hi,R,M,corporate,Living Media,N,
 Dainik Bhaskar,bhaskar.com,IN,in,hi,C,M,corporate,DB Corp,N,
-Amar Ujala,amarujala.com,IN,in,hi,C,M,independent,,N,
-Dainik Jagran,jagran.com,IN,in,hi,R,M,corporate,Jagran Prakashan,N,
+Amar Ujala,amarujala.com,IN,in,hi,C,M,independent,,N,https://www.amarujala.com/rss/breaking-news.xml
+Dainik Jagran,jagran.com,IN,in,hi,R,M,corporate,Jagran Prakashan,N,https://rss.jagran.com/rss/news/national.xml
 Navbharat Times,navbharattimes.indiatimes.com,IN,in,hi,LR,M,corporate,Bennett Coleman and Co,N,
 ABP Live,abplive.com,IN,in,hi,C,M,corporate,ABP Group,N,
 Anandabazar Patrika,anandabazar.com,IN,in,bn,C,M,corporate,ABP Group,N,

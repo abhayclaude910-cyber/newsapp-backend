@@ -10,13 +10,13 @@ CDC,cdc.gov,US,us,en,-,VH,official,US government,N,
 NASA,nasa.gov,US,us;global,en,-,VH,official,US government,N,https://www.nasa.gov/news-release/feed/
 GOV.UK,gov.uk,GB,uk,en,-,VH,official,UK government,N,https://www.gov.uk/search/news-and-communications.atom
 UK Parliament,parliament.uk,GB,uk,en,-,VH,official,UK Parliament,N,
-Bank of England,bankofengland.co.uk,GB,uk,en,-,VH,official,UK government,N,
+Bank of England,bankofengland.co.uk,GB,uk,en,-,VH,official,UK government,N,https://www.bankofengland.co.uk/rss/news
 Government of Canada,canada.ca,CA,ca,en,-,VH,official,Government of Canada,N,
 Prime Minister of Canada,pm.gc.ca,CA,ca,en,-,VH,official,Government of Canada,N,
 Prime Minister of Australia,pm.gov.au,AU,au,en,-,VH,official,Australian government,N,
 Australian Parliament,aph.gov.au,AU,au,en,-,VH,official,Australian Parliament,N,
 PIB India,pib.gov.in,IN,in,en,-,VH,official,Government of India,N,
-Reserve Bank of India,rbi.org.in,IN,in,en,-,VH,official,Government of India,N,
+Reserve Bank of India,rbi.org.in,IN,in,en,-,VH,official,Government of India,N,https://www.rbi.org.in/pressreleases_rss.xml
 Supreme Court of India,sci.gov.in,IN,in,en,-,VH,official,Government of India,N,
 European Commission,ec.europa.eu,BE,eu;global,en,-,VH,official,European Union,N,
 European Parliament,europarl.europa.eu,BE,eu,en,-,VH,official,European Union,N,
