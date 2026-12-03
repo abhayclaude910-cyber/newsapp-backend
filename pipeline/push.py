@@ -71,7 +71,15 @@ IMPORTANT_RE = re.compile(
     r"wars?|invasion|invades?|air ?strikes?|missiles?|drone strikes?|ceasefire|troops|terror\w*|attacks?|"
     r"explosions?|bomb\w*|mass shooting|coup|martial law|state of emergency|evacuat\w*|death toll|"
     r"plane crash|capsiz\w*|shipwreck|(dozens|hundreds|scores|\d+) (dead|killed)|national day|independence day|republic day|national holiday)\b", re.I)
-# the worst events reach every phone with less coverage (important_severe_min)
+# MAJOR: a huge event; alert from very few outlets (important_major_min) if one is highly factual
+MAJOR_RE = re.compile(
+    r"\b((hundreds|thousands|dozens) (of people )?(dead|killed|died|feared dead|missing)|"
+    r"deaths? of (hundreds|thousands)|"
+    r"(over|more than|at least) (\d{3,}|\d+,\d{3}|one hundred|a hundred|a thousand) (people )?(dead|killed|died|feared dead)|"
+    r"\d{3,} (people )?(dead|killed|died|feared dead)|kill(s|ed|ing)? (at least )?(\d{3,}|hundreds|thousands)|"
+    r"(magnitude|M) ?[6-9](\.\d)?|[6-9]\.\d[- ]magnitude|tsunami|makes? landfall|"
+    r"invasion|invades?|coup|plane crash|(jet|airliner|passenger plane) crash\w*)\b", re.I)
+# SERIOUS: deaths, disasters, attacks; alert from important_severe_min outlets
 SEVERE_RE = re.compile(
     r"\b(earthquakes?|quake|tsunami|hurricane|typhoon|cyclone|volcan\w*|eruption|floods?|flooding|landslides?|"
     r"invasion|invades?|air ?strikes?|terror attacks?|mass shooting|coup|martial law|death toll|plane crash|"
@@ -88,17 +96,44 @@ NOT_IMPORTANT_RE = re.compile(
 
 def important(st):
     """Judged on the headline only: a summary mentions wars and storms too often in passing."""
-    return bool(IMPORTANT_RE.search(st["title"])) and not NOT_IMPORTANT_RE.search(st["title"])
+    t = st["title"]
+    return bool(IMPORTANT_RE.search(t) or MAJOR_RE.search(t)) and not NOT_IMPORTANT_RE.search(t)
+
+
+def level(st):
+    """major / severe / other: how big the event is, from the headline."""
+    if MAJOR_RE.search(st["title"]):
+        return "major"
+    return "severe" if SEVERE_RE.search(st["title"]) else "other"
+
+
+def well_sourced(st):
+    """At least one outlet with high or very high factuality reports it (guards against early rumours)."""
+    return any(s.get("fact") in ("VH", "H") for s in st.get("_srcs") or [])
+
+
+def bar(st, s, normal_min):
+    """(min outlets, max age in hours, needs a highly factual outlet) for this story."""
+    lv = level(st)
+    if lv == "major":
+        return s["important_major_min"], s["important_severe_max_age_h"], True
+    if lv == "severe":
+        return min(s["important_severe_min"], normal_min), s["important_severe_max_age_h"], False
+    return normal_min, s["important_max_age_h"], False
+
+
+def qualifies(st, n, s, normal_min, now):
+    need, max_h, factual = bar(st, s, normal_min)
+    return (n >= need and now - st["first_seen"] <= max_h * 3600 and important(st)
+            and (not factual or well_sourced(st)))
 
 
 def send_important(db, feeds, out, s, now, done):
     """Breaking world / national events to every phone. Returns the story ids sent."""
     sent = set()
-    fresh = lambda st: now - st["first_seen"] <= s["important_max_age_h"] * 3600
     for st in feeds.get("global", []):
         topic, key = "important_all", f"imp:all:{st['id']}"
-        need = s["important_severe_min"] if SEVERE_RE.search(st["title"]) else s["important_global_min"]
-        if (not fresh(st) or st["sources"] < need or not important(st)
+        if (not qualifies(st, st["sources"], s, s["important_global_min"], now)
                 or key in done or sent_today(db, topic, now) >= s["important_caps"]["all"]):
             continue
         if out.send(topic, st["title"], st["summary"], {"story": st["id"], "region": "global"}):
@@ -109,8 +144,8 @@ def send_important(db, feeds, out, s, now, done):
         for st in feeds.get(reg, []):
             topic, key = f"important_{reg}", f"imp:{reg}:{st['id']}"
             n = st["_reg_n"].get(reg, 0)
-            need = s["important_holiday_min"] if HOLIDAY_RE.search(st["title"]) else s["important_region_min"]
-            if (st["id"] in sent or not fresh(st) or n < need or not important(st)
+            normal = s["important_holiday_min"] if HOLIDAY_RE.search(st["title"]) else s["important_region_min"]
+            if (st["id"] in sent or not qualifies(st, n, s, normal, now)
                     or key in done or sent_today(db, topic, now) >= s["important_caps"]["region"]):
                 continue
             if out.send(topic, st["title"], st["summary"], {"story": st["id"], "region": reg}):

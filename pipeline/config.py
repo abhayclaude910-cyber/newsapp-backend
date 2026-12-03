@@ -64,7 +64,10 @@ PUSH_DEFAULTS = {
     "important": True,
     "important_max_age_h": 3,
     "important_global_min": 15,          # sources, world-wide events (important_all)
-    "important_severe_min": 8,           # ...but deaths, disasters and wars go world-wide from 8 sources
+    "important_severe_min": 8,           # SERIOUS (deaths, disasters, attacks): from 8 sources
+    "important_major_min": 3,            # MAJOR (hundreds dead, quake 6+, tsunami, invasion, coup, plane crash):
+                                         #   from 3 sources, one of them high/very high factuality
+    "important_severe_max_age_h": 6,     # MAJOR and SERIOUS may still alert up to 6 h after first report
     "important_region_min": 6,           # region sources, national events (important_<region>)
     "important_holiday_min": 3,          # national / independence day stories
     "important_caps": {"all": 4, "region": 3},   # per 24 h
