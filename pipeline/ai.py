@@ -117,8 +117,23 @@ def chunks(lst, n):
         yield lst[i:i + n]
 
 
+def _safe(fn, what, default):
+    try:
+        return fn()
+    except Exception as e:  # noqa: BLE001
+        print(f"  AI {what} failed: {type(e).__name__}: {e}"[:300])
+        return default
+
+
 def by_id(result):
-    return {str(x.get("id")): x for x in (result or {}).get("stories", []) if isinstance(x, dict)}
+    """{id: item} from {"stories": [...]}; also takes a bare list (models sometimes drop the wrapper)."""
+    if isinstance(result, dict):
+        items = result.get("stories", [])
+    elif isinstance(result, list):
+        items = result
+    else:
+        items = []
+    return {str(x.get("id")): x for x in items if isinstance(x, dict)}
 
 
 # ---------------------------------------------------------------- passes
@@ -207,11 +222,12 @@ def enrich(db, stories, feeds, sources):
         todo = [x for x in ranked if x["id"] not in have or (
             x["sources"] >= max(have[x["id"]][0] * 1.5, have[x["id"]][0] + 3)
             and now - have[x["id"]][1] > 2 * 3600)]
+        # one bad AI answer must never stop a run (the feeds still have to be published)
         if s.get("basics", True):
-            stats["basics_new"] = run_basics(db, llm, s, todo, sources, now)
+            stats["basics_new"] = _safe(lambda: run_basics(db, llm, s, todo, sources, now), "basics", 0)
 
         if s["recap"]:
-            stats["recaps_made"] = run_recap(db, llm, s, feeds, sources, now)
+            stats["recaps_made"] = _safe(lambda: run_recap(db, llm, s, feeds, sources, now), "recap", [])
 
         if s["sides"]:
             have = {r[0]: r[1] for r in db.execute("SELECT story_id, n FROM ai_sides")}
@@ -220,7 +236,7 @@ def enrich(db, stories, feeds, sources):
                      and x["coverage"]["pct"]["left"] > 0 and x["coverage"]["pct"]["right"] > 0][: s["sides_top"]]
             todo = [x for x in cands if x["id"] not in have
                     or x["coverage"]["rated"] >= have[x["id"]] * 1.5]
-            stats["sides_new"] = run_sides(db, llm, s, todo, sources, now)
+            stats["sides_new"] = _safe(lambda: run_sides(db, llm, s, todo, sources, now), "sides", 0)
         stats["ai_usage"] = llm.usage
 
     attach(db, list(used.values()), now)
