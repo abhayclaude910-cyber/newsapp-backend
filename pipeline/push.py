@@ -71,6 +71,11 @@ IMPORTANT_RE = re.compile(
     r"wars?|invasion|invades?|air ?strikes?|missiles?|drone strikes?|ceasefire|troops|terror\w*|attacks?|"
     r"explosions?|bomb\w*|mass shooting|coup|martial law|state of emergency|evacuat\w*|death toll|"
     r"plane crash|capsiz\w*|shipwreck|(dozens|hundreds|scores|\d+) (dead|killed)|national day|independence day|republic day|national holiday)\b", re.I)
+# the worst events reach every phone with less coverage (important_severe_min)
+SEVERE_RE = re.compile(
+    r"\b(earthquakes?|quake|tsunami|hurricane|typhoon|cyclone|volcan\w*|eruption|floods?|flooding|landslides?|"
+    r"invasion|invades?|air ?strikes?|terror attacks?|mass shooting|coup|martial law|death toll|plane crash|"
+    r"(dozens|hundreds|thousands|scores|\d+) (dead|killed|died)|deaths? of (dozens|hundreds|thousands))\b", re.I)
 HOLIDAY_RE = re.compile(r"\b(national day|independence day|republic day|national holiday)\b", re.I)
 
 
@@ -92,7 +97,8 @@ def send_important(db, feeds, out, s, now, done):
     fresh = lambda st: now - st["first_seen"] <= s["important_max_age_h"] * 3600
     for st in feeds.get("global", []):
         topic, key = "important_all", f"imp:all:{st['id']}"
-        if (not fresh(st) or st["sources"] < s["important_global_min"] or not important(st)
+        need = s["important_severe_min"] if SEVERE_RE.search(st["title"]) else s["important_global_min"]
+        if (not fresh(st) or st["sources"] < need or not important(st)
                 or key in done or sent_today(db, topic, now) >= s["important_caps"]["all"]):
             continue
         if out.send(topic, st["title"], st["summary"], {"story": st["id"], "region": "global"}):
