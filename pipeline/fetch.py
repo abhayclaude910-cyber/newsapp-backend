@@ -166,6 +166,15 @@ def fetch_all(sources):
         for _ids, arts in ex.map(fetch_gnews_group, jobs):
             ok_src.update(a["source_id"] for a in arts)
             articles += arts
+    # Google News returns at most 100 items per query, so big outlets crowd small ones out of a
+    # group: ask again one outlet at a time for every Google News source that came back empty.
+    retry = [(s.get("lang") or "en", s.get("country") or "US", [s]) for s in gn if s["id"] not in ok_src]
+    with ThreadPoolExecutor(4) as ex:
+        for _ids, arts in ex.map(fetch_gnews_group, retry):
+            ok_src.update(a["source_id"] for a in arts)
+            articles += arts
+    jobs += retry
+
     by_host = {host(s["domain"]): s for s in sources if s.get("domain")}
     extra = extra_jobs(sources)
     with ThreadPoolExecutor(4) as ex:

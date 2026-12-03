@@ -17,10 +17,11 @@ KEEP_DAYS = 7               # prune db after this
 STORY_ACTIVE_H = 36         # new articles can join stories updated within this window
 FEED_MAX_AGE_H = 48         # stories shown in feeds
 FEED_SIZE = 150             # stories per region feed
-INDEX_SIZE = 3000           # stories in out/index.json (search), one-source stories included
+INDEX_SIZE = 6000           # stories in out/index.json (search), one-source stories included
 
 EMBED_MODEL = "minishlab/potion-base-32M"
 SIM_JOIN = 0.60             # article -> story centroid
+SIM_SURE = 0.80             # above this an article joins even without a shared key word
 SIM_MERGE = 0.84            # story <-> story merge on similarity alone
 SIM_MERGE_MIN = 0.72        # ...or this close AND >= 3 shared headline key words
 
@@ -59,6 +60,13 @@ PUSH_DEFAULTS = {
     "daily_cap": {"key": 3, "aware": 5, "all": 8},       # per region topic, 24 h
     "skip_categories": ["entertainment", "sports"],      # those go to followed topics only
     "topic_min_sources": 6, "topic_daily_cap": 3,
+    # important news goes to EVERY phone (app always subscribes to important_all + important_<region>)
+    "important": True,
+    "important_max_age_h": 3,
+    "important_global_min": 15,          # sources, world-wide events (important_all)
+    "important_region_min": 6,           # region sources, national events (important_<region>)
+    "important_holiday_min": 3,          # national / independence day stories
+    "important_caps": {"all": 4, "region": 3},   # per 24 h
     "recap_title": "Your daily recap is ready",
     "recap_body": "The 8 stories that mattered most, with every side.",
 }

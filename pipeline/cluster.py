@@ -53,26 +53,42 @@ def assign(db):
     counts = [r["n"] for r in srows]
     updated = [r["updated"] for r in srows]
 
-    arts = db.execute("SELECT id, vec, published FROM articles WHERE story_id IS NULL "
+    # title words per active story: an article only joins a story it shares a real key word with
+    words = [Counter() for _ in ids]
+    pos = {sid: i for i, sid in enumerate(ids)}
+    if ids:
+        for sid, t in db.execute("SELECT a.story_id, a.title FROM articles a JOIN stories s ON s.id = a.story_id "
+                                 "WHERE s.updated > ?", (now - C.STORY_ACTIVE_H * 3600,)):
+            words[pos[sid]].update(title_words(t))
+
+    arts = db.execute("SELECT id, vec, published, title FROM articles WHERE story_id IS NULL "
                       "AND vec IS NOT NULL ORDER BY published").fetchall()
     joined = created = 0
     for a in arts:
         v = from_blob(a["vec"])
+        aw = title_words(a["title"])
         best, sim = -1, 0.0
         if cents:
             mat = norm(np.stack(cents))
             sims = mat @ v
-            best = int(np.argmax(sims))
-            sim = float(sims[best])
+            for cand in np.argsort(-sims)[:3]:          # best similar story that also shares a key word
+                cs = float(sims[cand])
+                if cs < C.SIM_JOIN:
+                    break
+                if cs >= C.SIM_SURE or aw & set(words[cand]):
+                    best, sim = int(cand), cs
+                    break
         if best >= 0 and sim >= C.SIM_JOIN:
             cents[best] = cents[best] + v
             counts[best] += 1
             updated[best] = max(updated[best], a["published"])
             sid = ids[best]
+            words[best].update(aw)
             joined += 1
         else:
             sid = new_story_id(a["id"])
             ids.append(sid); cents.append(v.copy()); counts.append(1); updated.append(a["published"])
+            words.append(Counter(aw))
             sim = 1.0
             created += 1
         db.execute("UPDATE articles SET story_id=?, sim=? WHERE id=?", (sid, sim, a["id"]))
@@ -96,6 +112,16 @@ them then there these they this those three through today under until update upd
 what when where which while will with without would year years your 2025 2026 2027
 january february march april june july august september october november december
 monday tuesday wednesday thursday friday saturday sunday results week""".split())
+# words shared by unrelated stories ("House passes bill..."): they never prove two headlines are one event
+GENERIC = set("""bill bills pass passes passed passing house lower upper vote votes voted approve approves
+approved sign signs signed congress senate parliament lawmakers government state states national
+calls call back big major landmark historic plan plans deal says set sets make makes take takes
+amid ahead world global country people public police court judge case law first second third
+million billion percent dies dead death killed""".split())
+
+
+def title_words(t):
+    return {w.lower() for w in WORD_RE.findall(t or "")} - STOP - GENERIC
 WORD_RE = re.compile(r"[a-zA-ZÀ-ɏ]{4,}|\d{3,}")
 
 
@@ -104,7 +130,7 @@ def keywords(db, sid, cache):
     if sid not in cache:
         cnt = Counter()
         for (t,) in db.execute("SELECT title FROM articles WHERE story_id=?", (sid,)):
-            cnt.update({w.lower() for w in WORD_RE.findall(t)} - STOP)
+            cnt.update(title_words(t))
         cache[sid] = {w for w, _ in cnt.most_common(15)}
     return cache[sid]
 

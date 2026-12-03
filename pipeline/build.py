@@ -12,6 +12,7 @@ from collections import Counter, defaultdict
 import numpy as np
 
 from . import config as C
+from .cluster import title_words
 from .fetch import JUNK_RE
 from .places import STATES, story_states
 from .store import from_blob
@@ -106,6 +107,20 @@ def story_regions(srcs):
     return sorted(out)
 
 
+def coherent(arts):
+    """Drop articles that share no key word with the story's common words (fixes old over-merged
+    groups such as an India parliament bill inside a US 'House passes Epstein bill' story)."""
+    if len(arts) < 4:
+        return arts
+    sets = [title_words(a["title"]) for a in arts]
+    cnt = Counter(w for ws in sets for w in ws)
+    core = {w for w, n in cnt.items() if n >= max(2, 0.2 * len(arts))}
+    if not core:
+        return arts
+    keep = [a for a, ws in zip(arts, sets) if ws & core]
+    return keep if len(keep) >= 2 else arts
+
+
 def build(db, sources):
     now = int(time.time())
     rows = db.execute("SELECT a.*, s.updated AS s_updated, s.centroid FROM articles a "
@@ -118,6 +133,7 @@ def build(db, sources):
 
     stories = []
     for sid, arts in by_story.items():
+        arts = coherent(arts)
         src_ids = list(dict.fromkeys(a["source_id"] for a in sorted(arts, key=lambda a: a["published"])))
         srcs = [sources[i] for i in src_ids]
         news = [s for s in srcs if s["kind"] == "news"]
@@ -132,7 +148,8 @@ def build(db, sources):
         last = max(a["published"] for a in arts)
         age_h = (now - last) / 3600
         countries = sorted({s["country"] for s in news})
-        decay = math.exp(-age_h / 18)
+        # fresh updates keep a story up, but an old story slowly gives way to new ones
+        decay = math.exp(-age_h / 18) * math.exp(-(now - first) / 3600 / 48)
         score = math.log2(1 + n) * (1 + 0.15 * min(len(countries), 6)) * decay
         reg_n = Counter(r for x in news for r in x["regions"])
         stories.append({
@@ -186,7 +203,12 @@ def checked_areas(areas, place):
 def index_card(s):
     """Small card for search: enough to list and match (title, summary, topics, place, areas)."""
     c = card(s)
-    c["summary"] = (c.get("summary") or "")[:200]
+    c["summary"] = (c.get("summary") or "")[:140]
+    for k in ("countries", "primary", "lang", "score_reg"):
+        c.pop(k, None)
+    c["logos"] = c.get("logos", [])[:3]
+    if c.get("coverage"):
+        c["coverage"] = {"pct": c["coverage"]["pct"], "label": c["coverage"]["label"]}
     return c
 
 
